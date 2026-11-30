@@ -1,16 +1,291 @@
 {
-  "generatedAt": "2026-11-30T15:28:52.576Z",
+  "generatedAt": "2026-11-30T15:42:06.694Z",
   "mode": "daily",
   "events": [
     {
-      "id": "56f17dd8daca",
-      "headline": "Myanmar Military Airstrike on Wedding Venue Kills at Least 20 Amid Wider Deadly Air Attacks",
-      "summary": "A Myanmar military airstrike hit a wedding venue in the Moe Bye area of Shan State, killing about 20-21 people including children, part of a series of air attacks that killed at least 30 total on November 28-29. The strikes come one week after the ICJ ruled Myanmar committed genocide against the Rohingya and follow a separate strike the NUG said killed 29 people days earlier.",
+      "id": "b2b3d029f8cb",
+      "headline": "Capture of Cartel Boss 'El Chapo Isidro' Sparks Deadly Clashes in Sinaloa",
+      "summary": "Mexican authorities captured cartel leader Fausto Isidro Meza Flores, known as 'El Chapo Isidro,' in Guasave, Sinaloa, triggering violent clashes that killed 11 people including four soldiers. Officials say he will be tried domestically rather than extradited to the United States.",
+      "category": "society",
+      "severity": 4,
+      "lat": 25.57,
+      "lon": -108.47,
+      "locationName": "Guasave, Sinaloa, Mexico",
+      "countryCode": "MX",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/mexico-cartels-el-chapo-isidro-sinaloa-violence/124aa6ba-e5af-11f1-a99e-b3e3805c6b8b_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/chapo-isidro-capture-violence-arrests-mexico/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/21/nx-s1-6049672/cartel-boss-el-chapo-isidro-detained",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/mexico-detains-top-cartel-boss-el-chapo-isidro-setting-off-a-burst-of-violence-in-sinaloa",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/22/eleven-killed-in-burst-of-violence-during-mexican-cartel-leaders-capture",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 90,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "04b5b578bf52",
+      "headline": "Spain's PP-Vox Coalition Wins Snap Election; Sánchez Concedes, Feijóo Set to Become PM",
+      "summary": "Spain's conservative Popular Party and far-right Vox won a decisive majority in the country's snap general election, with Prime Minister Pedro Sánchez conceding defeat. PP leader Alberto Feijóo is now set to become prime minister, marking a major shift in Spanish politics.",
+      "category": "politics",
+      "severity": 4,
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "locationName": "Madrid, Spain",
+      "countryCode": "ES",
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+          "domain": "cnn.com",
+          "reliability": 75,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-23/spain-poll-shows-feijoo-on-track-to-oust-sanchez-as-premier",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/22/polls-put-spains-pp-ahead-of-psoe-a-week-before-29-november-election",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/amp/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 89,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "273f5939b9a9",
+      "headline": "Kim Jong Un to Make First State Visit to China Since 2011 at Xi's Invitation",
+      "summary": "North Korean leader Kim Jong Un has accepted an invitation from Chinese President Xi Jinping for a formal state visit to China, his first such visit since 2011. The upcoming trip signals deepening ties between Beijing and Pyongyang.",
+      "category": "politics",
+      "severity": 4,
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "locationName": "Beijing, China",
+      "countryCode": "CN",
+      "sources": [
+        {
+          "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk",
+          "domain": "cnn.com",
+          "reliability": 75,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/29/north-korea-china-kim-jong-un-xi-jinping/09c1b29e-ec5e-11f1-9a60-dca748881cec_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592",
+          "domain": "taipeitimes.com",
+          "reliability": 72,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/korea/spy-agency-monitoring-developments-on-kim-jonguns-possible-china-visit/12995306",
+          "domain": "koreajoongangdaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aa.com.tr/en/asia-pacific/south-korea-monitors-reports-of-possible-china-visit-by-north-korean-leader/4141152",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-presses-wider-nuclear-deployment-rcna611419",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/",
+          "domain": "nknews.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 84,
+      "firstSeen": "2026-11-26T06:08:57.022Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "40f9f8c03709",
+      "headline": "Third Tanker Reportedly Struck by Mine in Strait of Hormuz Near Ghanam Island",
+      "summary": "Iran's Revolutionary Guard reported that a third tanker was struck by a naval mine near Ghanam Island in the Strait of Hormuz, though Reuters and US Central Command could not independently verify the claim. Tensions in the strategic waterway remain high following a reported earlier US drone strike on a fishing boat off Sirik.",
       "category": "conflict",
       "severity": 4,
-      "lat": 20.4,
-      "lon": 97,
-      "locationName": "Moe Bye, Shan State, Myanmar",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "locationName": "Strait of Hormuz, Iran",
+      "countryCode": "IR",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452",
+          "domain": "arabnews.com",
+          "reliability": 64,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.iranintl.com/en/liveblog/202611214578",
+          "domain": "iranintl.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 83,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "3cbad5623e45",
+      "headline": "Hackers Breach US Air Force's Flagship Cloud One Computing Platform",
+      "summary": "A cyberattack breached the US Air Force's Cloud One cloud computing platform, affecting munitions-tracking systems across more than 200 bases. The Pentagon is investigating the scope of the intrusion and potential data exposure.",
+      "category": "society",
+      "severity": 4,
+      "lat": 38.91,
+      "lon": -77.04,
+      "locationName": "Washington, D.C., United States",
+      "countryCode": "US",
+      "subdivision": "US-DC",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 81,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "56f17dd8daca",
+      "headline": "Myanmar Military Air Raids Kill More Than 70 Civilians Over Three Days",
+      "summary": "A series of Myanmar military airstrikes killed more than 70 civilians over three days, including about 20 at a wedding venue in Le Kyi Lone, 24 in Mrauk-U, and 29 at a school and monastery in Magway. The attacks mark a sharp escalation in aerial attacks on civilian targets amid the country's civil conflict.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 19.63,
+      "lon": 97.25,
+      "locationName": "Magway Region, Myanmar",
       "countryCode": "MM",
       "sources": [
         {
@@ -76,130 +351,51 @@
       ],
       "trustScore": 78,
       "firstSeen": "2026-11-24T06:05:16.230Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-03T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "5d36418a6c65",
-      "headline": "Ethiopia Accuses Eritrea of Arming Hostile Forces as Drone and Artillery Exchanges Continue Near Badme",
-      "summary": "Ethiopian drone strikes on suspected Eritrean positions near Badme on Nov 12 were followed by Eritrean artillery fire, with both sides massing forces along the border. On Nov 26, PM Abiy Ahmed accused Eritrea of arming hostile forces and warned of 'grave consequences.'",
-      "category": "conflict",
+      "id": "bd65b193413e",
+      "headline": "El Niño Floods Kill 34, Displace Tens of Thousands in Peru and Ecuador",
+      "summary": "Powerful El Niño-driven rains have triggered flooding and landslides across Peru and Ecuador, killing at least 34 people and affecting more than 47,000 in Ecuador alone. Rivers have overflowed in cities including Piura, Peru, submerging neighborhoods and damaging infrastructure. Authorities warn the deluges could continue for weeks.",
+      "category": "disaster",
       "severity": 4,
-      "lat": 14.383,
-      "lon": 37,
-      "locationName": "Badme, Ethiopia-Eritrea border",
-      "countryCode": "ET",
+      "lat": -5.19,
+      "lon": -80.63,
+      "locationName": "Piura, Peru",
+      "countryCode": "PE",
       "sources": [
         {
-          "url": "https://www.yahoo.com/news/world/articles/ethiopias-abiy-accuses-eritrea-arming-152131016.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.al-monitor.com/originals/2026/11/ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say",
-          "domain": "al-monitor.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.timeslive.co.za/news/africa/2026-11-18-ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say/",
-          "domain": "timeslive.co.za",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-11-18/ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://addisstandard.com/overnight-drone-artillery-strikes-reported-around-badme-amid-ethiopian-eritrean-military-buildup/",
-          "domain": "addisstandard.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.channelstv.com/2026/10/30/drone-strikes-kill-at-least-14-including-children-at-ethiopia-displacement-camp/",
-          "domain": "channelstv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ibtimes.co.uk/ethiopia-amhara-camp-drone-strikes-kill-displaced-people-1829863",
-          "domain": "ibtimes.co.uk",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://allafrica.com/stories/202611030152.html",
-          "domain": "allafrica.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.military.africa/2026/11/ethiopian-drone-strikes-kill-at-least-62-civilians-in-nine-days/",
-          "domain": "military.africa",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://somaliatoday.com/east-africa/ethiopia-and-eritrea-mass-troops-on-border-as-war-fears-grow-2026-11-19/",
-          "domain": "somaliatoday.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 75,
-      "firstSeen": "2026-11-19T06:06:59.835Z",
-      "lastUpdated": "2026-11-27T06:12:54.043Z",
-      "expiresAt": "2026-12-01T06:12:54.043Z",
-      "isBreaking": false
-    },
-    {
-      "id": "04b5b578bf52",
-      "headline": "Spain Holds Decisive Snap General Election",
-      "summary": "Spain voted on November 29 in a snap election called by PM Sánchez after the defeat of a relief package and amid housing protests. Polling pointed to a win for Feijóo's PP, with a possible PP-Vox majority ending Sánchez's government; vote counting was underway with no final results yet.",
-      "category": "politics",
-      "severity": 4,
-      "lat": 40.4168,
-      "lon": -3.7038,
-      "locationName": "Madrid, Spain",
-      "countryCode": "ES",
-      "sources": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-23/spain-poll-shows-feijoo-on-track-to-oust-sanchez-as-premier",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.euronews.com/2026/11/22/polls-put-spains-pp-ahead-of-psoe-a-week-before-29-november-election",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.aljazeera.com/amp/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
+          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        },
+        {
+          "url": "https://weather.com/2026/11/29/news/weather/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-fuels-downpours",
+          "domain": "weather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
         }
       ],
-      "trustScore": 73,
+      "trustScore": 77,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-03T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -234,93 +430,6 @@
       ],
       "trustScore": 68,
       "firstSeen": "2026-11-27T06:12:54.043Z",
-      "lastUpdated": "2026-11-27T06:12:54.043Z",
-      "expiresAt": "2026-12-01T06:12:54.043Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6abeb6e6185b",
-      "headline": "RSF Drone Swarm Kills at Least 19 in Sudan's Ed Damazin; Army Strikes RSF HQ in Nyala",
-      "summary": "The RSF launched more than 40 suicide drones at Ed Damazin and Roseires on Nov 24-25, killing at least 19 civilians and hitting power, water infrastructure and a dam. Sudan's army separately struck an RSF command centre in Nyala, South Darfur.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 11.787,
-      "lon": 34.359,
-      "locationName": "Ed Damazin, Blue Nile State, Sudan",
-      "countryCode": "SD",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://sudantribune.com/article/321074",
-          "domain": "sudantribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.trtafrika.com/english/article/a424e3260ef7",
-          "domain": "trtafrika.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.timeslive.co.za/news/africa/2026-11-25-drone-strikes-kill-at-least-19-civilians-in-sudan-says-rights-group/",
-          "domain": "timeslive.co.za",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.dabangasudan.org/en/all-news/article/rsf-accused-of-executing-sudanese-army-prisoners-in-blue-nile",
-          "domain": "dabangasudan.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.radiotamazuj.org/en/news/article/rsf-splm-n-alliance-claims-capture-of-bau-as-fighting-escalates",
-          "domain": "radiotamazuj.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://eastleighvoice.co.ke/regional/426243/rsf-led-alliance-claims-capture-of-five-more-areas-in-sudans-blue-nile",
-          "domain": "eastleighvoice.co.ke",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://english.aawsat.com/arab-world/5343858-sudans-tasis-alliance-seizes-blue-nile%E2%80%99s-strategic-bau-district",
-          "domain": "aawsat.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-says-it-repelled-rsf-attacks-in-blue-nile-inflicted-heavy-losses-/4109114",
-          "domain": "aa.com.tr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/",
-          "domain": "thenationalnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 66,
-      "firstSeen": "2026-11-19T06:06:59.835Z",
       "lastUpdated": "2026-11-27T06:12:54.043Z",
       "expiresAt": "2026-12-01T06:12:54.043Z",
       "isBreaking": false
@@ -400,6 +509,30 @@
       "firstSeen": "2026-11-27T06:12:54.043Z",
       "lastUpdated": "2026-11-27T06:12:54.043Z",
       "expiresAt": "2026-12-01T06:12:54.043Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c32d01d11206",
+      "headline": "Rebranded M23 Offensive Displaces 500,000 in Eastern DRC, Disrupts Ebola Response",
+      "summary": "A renewed offensive by the rebranded M23/FRN armed group in Ituri province, eastern Democratic Republic of Congo, has displaced roughly 500,000 people. The violence is also disrupting efforts to contain an ongoing Ebola outbreak in the region.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 1.57,
+      "lon": 29.98,
+      "locationName": "Ituri Province, Democratic Republic of Congo",
+      "countryCode": "CD",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 40,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-04T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -538,6 +671,88 @@
       "isBreaking": false
     },
     {
+      "id": "41a8ece77ce0",
+      "headline": "Israeli Strike Kills Two More MSF Staff at Gaza City Clinic, Toll Reaches 17",
+      "summary": "An Israeli strike killed two watchmen employed by Médecins Sans Frontières at a clinic in Gaza City, bringing the total number of MSF staff killed to 17. The UN and aid organizations have condemned the continuing strikes on humanitarian facilities.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 31.5017,
+      "lon": 34.4668,
+      "locationName": "Gaza City, Gaza Strip",
+      "countryCode": "PS",
+      "sources": [
+        {
+          "url": "https://news.un.org/en/story/2026/11/1168896",
+          "domain": "un.org",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://edition.cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl",
+          "domain": "cnn.com",
+          "reliability": 75,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-11-28/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.haaretz.com/israel-news/israel-security/2026-11-28/ty-article/.premium/idf-says-it-killed-two-hamas-members-working-as-guards-at-gaza-msf-clinic/000001a2-1f55-d809-adef-7ffd06be0000",
+          "domain": "haaretz.com",
+          "reliability": 80,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-says-two-staff-killed-israeli-direct-hit-gaza",
+          "domain": "middleeasteye.net",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dawn.com/news/2047355/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
+          "domain": "dawn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.irishtimes.com/world/middle-east/2026/11/26/israeli-strikes-kill-nine-in-gaza-including-hamas-appointed-deputy-education-minister-officials-say/",
+          "domain": "irishtimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.brecorder.com/news/40450867/israel-kills-nine-in-gaza-including-a-hamas-appointed-minister-officials-say",
+          "domain": "brecorder.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 82,
+      "firstSeen": "2026-11-25T06:06:08.634Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
       "id": "27757eeeaddd",
       "headline": "New York Senate Majority Leader Andrea Stewart-Cousins Dies at 76; Sen. José Serrano Assumes Top Post Pending Caucus Vote",
       "summary": "NY State Senate Majority Leader Andrea Stewart-Cousins, 76, was found dead at her Yonkers home on the morning of Friday, Nov. 27, 2026, after a wellness check requested by her daughter; police say no foul play is suspected. Bronx Sen. José Serrano, whom she had named deputy majority leader earlier in November, now holds the chamber's top post but requires a formal caucus vote to make it permanent.",
@@ -597,99 +812,113 @@
       "isBreaking": false
     },
     {
-      "id": "41a8ece77ce0",
-      "headline": "Israeli Strike Kills Two More MSF Staff at Gaza City Clinic, Bringing Toll to 17",
-      "summary": "A second, distinct Israeli strike on November 27-28 killed two more Médecins Sans Frontières staff outside a Gaza City clinic, bringing MSF's Gaza staff death toll to 17 despite the ceasefire. The Israeli military claims those killed were militants posing as guards, a characterization MSF disputes.",
+      "id": "d2423b0e110d",
+      "headline": "Russian Strikes Kill Civilians and Hit Energy Grid Across Ukraine Overnight",
+      "summary": "Russia launched 139 drones and missiles at Ukraine overnight, killing at least three people and wounding dozens in Odesa, Kharkiv and Zaporizhzhia, while Ukraine downed 104 of the projectiles. Separate strikes hit energy substations in six regions including Dnipropetrovsk, cutting power in nine regions as Russia's winter campaign against the grid continues.",
       "category": "conflict",
       "severity": 3,
-      "lat": 31.5017,
-      "lon": 34.4668,
-      "locationName": "Gaza City, Gaza Strip",
-      "countryCode": "PS",
+      "lat": 46.4825,
+      "lon": 30.7233,
+      "locationName": "Odesa, Ukraine",
+      "countryCode": "UA",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
+          "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
         },
         {
-          "url": "https://www.cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl",
-          "domain": "cnn.com",
-          "reliability": 75,
-          "bias": "center-left"
+          "url": "https://censor.net/en/news/4036236/russia-attacked-ukraine-3-dead-and-at-least-35-injured-including-children",
+          "domain": "censor.net",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.usnews.com/news/world/articles/2026-11-28/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-30/russia-hits-energy-sites-in-six-ukrainian-regions-officials-say",
           "domain": "usnews.com",
           "reliability": 75,
           "bias": "center"
         },
         {
-          "url": "https://www.haaretz.com/israel-news/israel-security/2026-11-28/ty-article/.premium/idf-says-it-killed-two-hamas-members-working-as-guards-at-gaza-msf-clinic/000001a2-1f55-d809-adef-7ffd06be0000",
-          "domain": "haaretz.com",
-          "reliability": 80,
+          "url": "https://www.rte.ie/news/world/2026/1130/1601162-energy_facilities_struck_ukraine/",
+          "domain": "rte.ie",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aljazeera.com/amp/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+          "domain": "aljazeera.com",
+          "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-says-two-staff-killed-israeli-direct-hit-gaza",
-          "domain": "middleeasteye.net",
+          "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
+          "domain": "kyivindependent.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.dawn.com/news/2047355/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
-          "domain": "dawn.com",
+          "url": "https://united24media.com/war-in-ukraine/russian-drone-attack-on-kyiv-kills-woman-injures-5-year-old-boy-and-damages-kindergarten-24804",
+          "domain": "united24media.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.irishtimes.com/world/middle-east/2026/11/26/israeli-strikes-kill-nine-in-gaza-including-hamas-appointed-deputy-education-minister-officials-say/",
-          "domain": "irishtimes.com",
+          "url": "https://www.ukrinform.net/rubric-ato/4189402-death-toll-in-russian-strike-on-nizhyn-rises-to-three-seven-injured.html",
+          "domain": "ukrinform.net",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.brecorder.com/news/40450867/israel-kills-nine-in-gaza-including-a-hamas-appointed-minister-officials-say",
-          "domain": "brecorder.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.timesofisrael.com/liveblog-november-26-2026/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
+          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
+          "domain": "euronews.com",
+          "reliability": 80,
           "bias": "center"
         },
         {
-          "url": "https://vinnews.com/2026/11/26/israeli-airstrike-in-central-gaza-kills-hamas-deputy-education-minister-and-his-wife-palestinian-reports-say/",
-          "domain": "vinnews.com",
+          "url": "https://www.investing.com/news/world-news/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says-5051511",
+          "domain": "investing.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 80,
-      "firstSeen": "2026-11-25T06:06:08.634Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "trustScore": 79,
+      "firstSeen": "2026-11-26T06:08:57.022Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
       "id": "ea48291bb2ec",
-      "headline": "Houthis Claim Five Attacks on Saudi Arabia in 48 Hours, Hitting Riyadh, Jazan and Abha",
-      "summary": "Houthi forces claimed five operations within 48 hours including strikes near Riyadh airport, a radar site near Abha/Khamis Mushait, the Jazan refinery and the Hawiyah gas plant; the Saudi-led coalition intercepted several missiles. A Nepali worker was reportedly killed at the Jazan refinery, marking a sharp escalation of Houthi strikes on Saudi territory.",
+      "headline": "Houthis Escalate Attacks on Saudi Red Sea Ports and Riyadh Energy Sites",
+      "summary": "Houthi forces targeted Jeddah port and Riyadh-area energy facilities in a wave of attacks, which the Saudi-led coalition said it largely intercepted. The strikes come in apparent retaliation for Saudi strikes on Yemen's Ras Isa port.",
       "category": "conflict",
       "severity": 3,
-      "lat": 24.7136,
-      "lon": 46.6753,
-      "locationName": "Riyadh, Saudi Arabia",
+      "lat": 21.5433,
+      "lon": 39.1728,
+      "locationName": "Jeddah, Saudi Arabia",
       "countryCode": "SA",
       "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/gulf/2026/11/26/saudi-arabia-intercepts-wave-of-retaliatory-houthi-attacks/",
+          "domain": "thenationalnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
         {
           "url": "https://www.usnews.com/news/world/articles/2026-11-28/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
           "domain": "usnews.com",
@@ -730,95 +959,96 @@
           "unrated": true
         }
       ],
-      "trustScore": 78,
+      "trustScore": 79,
       "firstSeen": "2026-11-26T06:08:57.022Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "d2423b0e110d",
-      "headline": "Russian Drone and Missile Barrage Kills Civilians in Kyiv and Kharkiv, Nationwide Toll ~10",
-      "summary": "A Russian drone attack on November 28 killed a woman and injured a five-year-old boy in Kyiv, damaging a kindergarten and residential building, while a residential high-rise was also hit in Kharkiv. The combined nationwide strike toll reached roughly 10 dead, continuing Russia's intensified aerial campaign against Ukrainian cities.",
+      "id": "5d36418a6c65",
+      "headline": "Ethiopian Forces Capture Gual Gemhalo as Border Fighting With Eritrea Intensifies",
+      "summary": "Ethiopian federal forces captured the town of Gual Gemhalo near Badme amid intensifying fighting involving Eritrean-backed and Tigrayan forces along the contested border. Both sides have been massing troops, raising fears of a broader war.",
       "category": "conflict",
       "severity": 3,
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "locationName": "Kyiv, Ukraine",
-      "countryCode": "UA",
+      "lat": 14.43,
+      "lon": 37.85,
+      "locationName": "Badme, Ethiopia-Eritrea border",
+      "countryCode": "ET",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/amp/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
-          "domain": "kyivindependent.com",
+          "url": "https://www.al-monitor.com/originals/2026/11/ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say",
+          "domain": "al-monitor.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://united24media.com/war-in-ukraine/russian-drone-attack-on-kyiv-kills-woman-injures-5-year-old-boy-and-damages-kindergarten-24804",
-          "domain": "united24media.com",
+          "url": "https://www.ethiopiaobserver.com/2026/11/28/fighting-intensifies-near-eritrean-border-between-federal-forces-tigrayan-troops/",
+          "domain": "ethiopiaobserver.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.ukrinform.net/rubric-ato/4189402-death-toll-in-russian-strike-on-nizhyn-rises-to-three-seven-injured.html",
-          "domain": "ukrinform.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
-          "domain": "euronews.com",
-          "reliability": 80,
+          "url": "https://www.yahoo.com/news/world/articles/ethiopias-abiy-accuses-eritrea-arming-152131016.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://censor.net/en/news/4035949/russian-strike-on-a-business-in-nizhyn-three-dead-and-seven-wounded",
-          "domain": "censor.net",
+          "url": "https://www.timeslive.co.za/news/africa/2026-11-18-ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say/",
+          "domain": "timeslive.co.za",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.investing.com/news/world-news/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says-5051511",
-          "domain": "investing.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-18/ethiopia-and-eritrea-amass-forces-along-border-heightening-war-fears-sources-say",
           "domain": "usnews.com",
           "reliability": 75,
           "bias": "center"
         },
         {
-          "url": "https://euromaidanpress.com/2026/11/26/russia-hit-a-kyiv-shopping-center-with-ballistic-missiles-and-kryvyi-rih-with-jet-drones-strikes-also-killed-four-in-kharkiv-oblast-and-two-in-sloviansk/",
-          "domain": "euromaidanpress.com",
+          "url": "https://addisstandard.com/overnight-drone-artillery-strikes-reported-around-badme-amid-ethiopian-eritrean-military-buildup/",
+          "domain": "addisstandard.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.brecorder.com/news/40450823/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says",
-          "domain": "brecorder.com",
+          "url": "https://www.channelstv.com/2026/10/30/drone-strikes-kill-at-least-14-including-children-at-ethiopia-displacement-camp/",
+          "domain": "channelstv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/ethiopia-amhara-camp-drone-strikes-kill-displaced-people-1829863",
+          "domain": "ibtimes.co.uk",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://allafrica.com/stories/202611030152.html",
+          "domain": "allafrica.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.military.africa/2026/11/ethiopian-drone-strikes-kill-at-least-62-civilians-in-nine-days/",
+          "domain": "military.africa",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 77,
-      "firstSeen": "2026-11-26T06:08:57.022Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "trustScore": 75,
+      "firstSeen": "2026-11-19T06:06:59.835Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -868,82 +1098,66 @@
       "isBreaking": false
     },
     {
-      "id": "bd65b193413e",
-      "headline": "Powerful El Niño Floods Kill Dozens, Displace Thousands in Peru and Ecuador",
-      "summary": "Torrential rain linked to an extraordinarily strong El Niño has flooded coastal Peru and Ecuador, with Piura recording 143mm of rain in 24 hours. At least 34 people have died in Ecuador since August and thousands of families have been affected, prompting red alerts in Piura and Tumbes.",
-      "category": "disaster",
+      "id": "4494e903d0ce",
+      "headline": "IISS Report Finds Russian Sabotage Campaign in Europe Up 16%, Targeting Germany and Poland",
+      "summary": "A new report from the International Institute for Strategic Studies found Russian-linked sabotage incidents across Europe rose 16% in the past year, with Germany and Poland the most frequently targeted countries. The report describes an evolving but ultimately unsuccessful Russian 'hybrid war' strategy.",
+      "category": "conflict",
       "severity": 3,
-      "lat": -5.1945,
-      "lon": -80.6328,
-      "locationName": "Piura, Peru",
-      "countryCode": "PE",
+      "lat": 52.52,
+      "lon": 13.405,
+      "locationName": "Berlin, Germany",
+      "countryCode": "DE",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+          "url": "https://www.cnn.com/2026/11/26/europe/russias-europe-ukraine-iiss-report-intl-hnk-ml",
+          "domain": "cnn.com",
+          "reliability": 75,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
+          "url": "https://www.iiss.org/press/2026/11/russian-sabotage-in-europe-growing-more-capable-even-as-more-plots-are-foiled-iiss-finds/",
+          "domain": "iiss.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 73,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "3cbad5623e45",
-      "headline": "Hackers Breach US Air Force's Flagship Cloud One Computing Platform",
-      "summary": "Hackers exploited a vulnerability to breach Cloud One, a platform hosting applications for military operations, personnel and logistics. The breach was discovered during an upgrade and US Cyber Command is involved; officials say most critical systems were unaffected.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "locationName": "Washington, D.C., United States",
-      "countryCode": "US",
-      "subdivision": "US-DC",
-      "sources": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559",
+          "url": "https://nbcnews.com/world/russia/russian-sabotage-attacks-europe-16-ukraine-supply-lines-targeted-new-r-rcna611533",
           "domain": "nbcnews.com",
           "reliability": 81,
           "bias": "center-left"
         },
         {
-          "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
+          "url": "https://theins.press/en/news/300080",
+          "domain": "theins.press",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.pap.pl/en/news/poland-among-top-targets-russian-hybrid-attacks-europe-report-says",
+          "domain": "pap.pl",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 73,
+      "trustScore": 72,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
       "id": "7a62a56f6507",
-      "headline": "KMT's Chiang Wan-an Wins Re-Election as Taipei Mayor",
-      "summary": "KMT incumbent Chiang Wan-an won re-election as Taipei mayor on November 28, defeating the DPP's Puma Shen by 53.85% to 45.55%. The result, which caps a campaign marked by Chinese disinformation and cyberattacks, is being closely watched by Beijing given its cross-strait implications.",
+      "headline": "KMT's Chiang Wan-an Wins Re-Election as Taipei Mayor by Wide Margin",
+      "summary": "Taipei Mayor Chiang Wan-an of the Kuomintang won re-election, defeating challenger Puma Shen 53.7% to 45.7%. The result confirms the KMT's continued hold on the capital's mayoralty.",
       "category": "politics",
       "severity": 3,
       "lat": 25.033,
@@ -952,16 +1166,16 @@
       "countryCode": "TW",
       "sources": [
         {
-          "url": "https://focustaiwan.tw/politics/202611280023",
-          "domain": "focustaiwan.tw",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
           "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
+        },
+        {
+          "url": "https://focustaiwan.tw/politics/202611280023",
+          "domain": "focustaiwan.tw",
+          "reliability": 75,
+          "bias": "center"
         },
         {
           "url": "https://www.scmp.com/news/china/politics/article/3376140/kmt-holds-taipei-mayor-wayne-chiang-fends-fierce-dpp-challenge",
@@ -972,50 +1186,273 @@
       ],
       "trustScore": 70,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "b2b3d029f8cb",
-      "headline": "Capture of Cartel Boss 'El Chapo Isidro' Triggers Deadly Violence in Sinaloa, Mexico",
-      "summary": "Mexican forces captured Fausto Isidro Meza Flores, known as 'El Chapo Isidro,' on November 20 in Guasave, setting off a burst of cartel violence including blockades, burning vehicles and casualties among soldiers. On November 28 a judge resumed hearings, with over 60 pieces of evidence presented to determine whether he will be bound for trial.",
-      "category": "conflict",
+      "id": "9e4fc2b43174",
+      "headline": "EU Budget Summit Collapses Without Deal, Ukraine Loan Decision Pushed to December",
+      "summary": "EU leaders failed to reach agreement at a budget summit in Brussels, with disputes over funding priorities sidelining a proposed €45 billion loan for Ukraine. Leaders set a new deadline to resolve the impasse before Christmas.",
+      "category": "politics",
       "severity": 3,
-      "lat": 25.5692,
-      "lon": -108.4716,
-      "locationName": "Guasave, Sinaloa, Mexico",
-      "countryCode": "MX",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
       "sources": [
         {
-          "url": "https://www.pbs.org/newshour/world/mexico-detains-top-cartel-boss-el-chapo-isidro-setting-off-a-burst-of-violence-in-sinaloa",
+          "url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/a-ukraine-loan-is-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again",
           "domain": "pbs.org",
           "reliability": 87,
           "bias": "center"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/11/22/eleven-killed-in-burst-of-violence-during-mexican-cartel-leaders-capture",
+          "url": "https://www.intellinews.com/eu-summit-breaks-up-without-budget-deal-as-holdouts-stall-45bn-ukraine-loan-489028/",
+          "domain": "intellinews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 68,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5797c46b5bd7",
+      "headline": "Pakistan PM Shehbaz Sharif Departs for Four-Day Official Visit to Russia",
+      "summary": "Pakistani Prime Minister Shehbaz Sharif departed for a four-day official visit to Russia, his first as premier, with planned meetings with President Putin and Prime Minister Mishustin including a stop in St. Petersburg. The trip aims to strengthen bilateral ties between Islamabad and Moscow.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "locationName": "Moscow, Russia",
+      "countryCode": "RU",
+      "sources": [
+        {
+          "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+          "domain": "dawn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://tribune.com.pk/story/2643134/pm-shehbaz-departs-for-moscow-on-official-visit-to-strengthen-pakistan-russia-ties",
+          "domain": "tribune.com.pk",
+          "reliability": 68,
+          "bias": "center"
+        },
+        {
+          "url": "https://en.dailypakistan.com.pk/22-Nov-2026/pm-shehbaz-to-visit-russia-on-nov-30-for-key-talks-on-energy-trade-and-defence",
+          "domain": "dailypakistan.com.pk",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://pakobserver.net/pm-shehbaz-set-to-visit-russia-iran-for-key-meetings/",
+          "domain": "pakobserver.net",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://dailytimes.com.pk/1585472/pm-to-undertake-three-day-russia-visit-from-nov-30/",
+          "domain": "dailytimes.com.pk",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "f9108a03026d",
+      "headline": "Trump Tells Israel to Delay New Iran Strikes Until Government Stabilizes",
+      "summary": "President Trump privately urged Israeli leaders to hold off on any new strikes against Iran until Israel's government is more stable, according to reports. The request comes amid heightened regional tensions following recent incidents in the Strait of Hormuz.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "locationName": "Jerusalem, Israel",
+      "countryCode": "IL",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 66,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6abeb6e6185b",
+      "headline": "Sudanese Army Claims Destruction of 150 RSF Vehicles Amid Reported Senior Defections",
+      "summary": "Sudan's army said it destroyed roughly 150 Rapid Support Forces vehicles in operations across Kordofan, Blue Nile and Darfur, as reports emerged of senior RSF commanders defecting. The claims come amid continuing drone and artillery exchanges in the civil war.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 13.18,
+      "lon": 30.22,
+      "locationName": "Kordofan, Sudan",
+      "countryCode": "SD",
+      "sources": [
+        {
+          "url": "https://sudantribune.com/article/321779",
+          "domain": "sudantribune.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://english.aawsat.com/features/5347201-tide-shifts-sudan%E2%80%99s-war-commanders-defect-rsf",
+          "domain": "aawsat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.washingtonpost.com/world/2026/11/21/mexico-cartels-el-chapo-isidro-sinaloa-violence/124aa6ba-e5af-11f1-a99e-b3e3805c6b8b_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
+          "url": "https://www.trtafrika.com/english/article/a424e3260ef7",
+          "domain": "trtafrika.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.timeslive.co.za/news/africa/2026-11-25-drone-strikes-kill-at-least-19-civilians-in-sudan-says-rights-group/",
+          "domain": "timeslive.co.za",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dabangasudan.org/en/all-news/article/rsf-accused-of-executing-sudanese-army-prisoners-in-blue-nile",
+          "domain": "dabangasudan.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.radiotamazuj.org/en/news/article/rsf-splm-n-alliance-claims-capture-of-bau-as-fighting-escalates",
+          "domain": "radiotamazuj.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://eastleighvoice.co.ke/regional/426243/rsf-led-alliance-claims-capture-of-five-more-areas-in-sudans-blue-nile",
+          "domain": "eastleighvoice.co.ke",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-says-it-repelled-rsf-attacks-in-blue-nile-inflicted-heavy-losses-/4109114",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/",
+          "domain": "thenationalnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
       "trustScore": 66,
+      "firstSeen": "2026-11-19T06:06:59.835Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "42d09d67879b",
+      "headline": "Colombian ELN Hostage Anyi Jácome Found Dead After 101 Days in Captivity",
+      "summary": "The body of Anyi Jácome, held captive by ELN rebels for 101 days along with three police officers, was found near Ábrego in Norte de Santander, Colombia. Her death has drawn condemnation from authorities amid ongoing concerns over the fate of other hostages.",
+      "category": "society",
+      "severity": 3,
+      "lat": 8.08,
+      "lon": -73.23,
+      "locationName": "Ábrego, Norte de Santander, Colombia",
+      "countryCode": "CO",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/anyi-jacome-found-dead-eln-colombia/",
+          "domain": "riotimesonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.elheraldo.co/colombia/2026/11/26/anyi-jacome-es-hallada-sin-vida-tras-ser-secuestrada-por-el-eln-junto-a-tres-policias-en-norte-de-santander/",
+          "domain": "elheraldo.co",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/encuentran-cuerpo-de-anyi-jacome-secuestrada-junto-a-tres-agentes-de-la-dijin-por-el-eln-en-norte-de-santander-llevaba-mas-de-100-dias-en-cautiverio-3604694",
+          "domain": "eltiempo.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.infobae.com/colombia/2026/11/27/hermana-de-anyi-jacome-afirmo-que-la-joven-secuestrada-y-asesinada-por-el-eln-fue-obligada-a-trabajar-como-informante-de-la-policia-en-muchas-ocasiones-nos-llamo-llorando",
+          "domain": "infobae.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.semana.com/nacion/cucuta/articulo/tension-en-norte-de-santander-explosion-contra-la-policia-deja-dos-uniformados-heridos-en-los-patios/202622/",
+          "domain": "semana.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 65,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
       "id": "7a5697351467",
-      "headline": "Violent Anti-Government Protests Rock Albania on Independence Day",
-      "summary": "Thousands clashed with police in Tirana on November 28 demanding PM Edi Rama's resignation, coinciding with Independence Day. Protesters threw stones and Molotov cocktails, police used tear gas and water cannon, and injuries ranged from 8 to 35 people.",
+      "headline": "Albania Protests Enter Second Day as Clashes Injure Dozens; Rama Refuses to Resign",
+      "summary": "Violent clashes between police and anti-government protesters continued for a second day in Tirana, injuring about a dozen people. Prime Minister Edi Rama has rejected calls to resign despite the escalating unrest around Independence Day.",
       "category": "society",
       "severity": 3,
       "lat": 41.3275,
@@ -1023,6 +1460,12 @@
       "locationName": "Tirana, Albania",
       "countryCode": "AL",
       "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/28/albania-antigovernment-protest-rama/88bb3260-eb27-11f1-8db0-6f1e3c389e7c_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
         {
           "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
           "domain": "aljazeera.com",
@@ -1034,18 +1477,87 @@
           "domain": "france24.com",
           "reliability": 84,
           "bias": "center"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/11/28/albania-antigovernment-protest-rama/88bb3260-eb27-11f1-8db0-6f1e3c389e7c_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
         }
       ],
       "trustScore": 65,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b53ceeecaa1f",
+      "headline": "China's Factory Activity Contracts for Second Straight Month",
+      "summary": "China's official manufacturing PMI came in at 49.4 in November, below the 50-point growth threshold for a second consecutive month, as weak domestic and export demand weighed on factories. The data adds to concerns about the pace of China's economic recovery.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "locationName": "Beijing, China",
+      "countryCode": "CN",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://asia.nikkei.com/economy/china-s-factory-sector-stays-in-reverse-contracts-for-4th-time-in-5-months",
+          "domain": "nikkei.com",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "afa4e0b3b1a8",
+      "headline": "Tens of Thousands Rally in Tbilisi on Second Anniversary of Pro-EU Protests",
+      "summary": "An estimated 170,000-200,000 people rallied in Tbilisi marking two years since Georgia's pro-EU protest movement began. Demonstrators called for a return to the country's EU accession path amid ongoing political tensions with the ruling Georgian Dream party.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 41.7151,
+      "lon": 44.8271,
+      "locationName": "Tbilisi, Georgia",
+      "countryCode": "GE",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.malaymail.com/news/world/2026/11/29/tens-of-thousands-rally-in-georgia-for-eu/245219",
+          "domain": "malaymail.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/tens-of-thousands-attend-pro-eu-rally-in-georgia",
+          "domain": "freemalaysiatoday.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://georgiatoday.ge/protesters-gather-in-tbilisi-to-mark-second-anniversary-of-continuous-pro-european-demonstrations/",
+          "domain": "georgiatoday.ge",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -1184,37 +1696,68 @@
       "isBreaking": false
     },
     {
-      "id": "40f9f8c03709",
-      "headline": "Iran Says US Drone Struck Fishing Boat Off Sirik in Strait of Hormuz",
-      "summary": "Iran's army said a US drone struck a fishing boat carrying three people near Sirik, Hormozgan Province, at around 3:30am on November 29. Two people were hospitalized and a search continued for the boat's owner, amid an ongoing US-Iran standoff over Strait of Hormuz shipping.",
-      "category": "conflict",
+      "id": "eb098a9f020e",
+      "headline": "United States Loses Measles Elimination Status After 26 Years",
+      "summary": "The Pan American Health Organization confirmed the United States has lost its measles elimination status after 26 years, following sustained transmission in 2026. More than 6,000 cases and about 10 deaths have been recorded this year amid declining vaccination rates.",
+      "category": "health",
       "severity": 3,
-      "lat": 26.45,
-      "lon": 57.07,
-      "locationName": "Sirik, Hormozgan Province, Iran",
-      "countryCode": "IR",
+      "lat": 38,
+      "lon": -97,
+      "locationName": "United States",
+      "countryCode": "US",
+      "subdivision": "US-KS",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+          "url": "https://www.aljazeera.com/news/2026/11/17/us-officially-loses-measles-free-status-after-26-years-amid-outbreak",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452",
-          "domain": "arabnews.com",
-          "reliability": 64,
+          "url": "https://www.nbcnews.com/health/health-news/measles-no-longer-eliminated-us-rcna607920",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 56,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d81ae019117b",
+      "headline": "Armed Attackers Kill 13 National Guard Members in Western Niger",
+      "summary": "At least 13 Nigerien National Guard members were killed and 20 wounded in an attack on a guard post in Sanam, near the Mali border, around 5am local time. Niger's defence ministry called it a terrorist attack, though no group has claimed responsibility.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 14.98,
+      "lon": 1.33,
+      "locationName": "Sanam, Tillabéri Region, Niger",
+      "countryCode": "NE",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/least-13-niger-soldiers-killed-040652358.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://www.iranintl.com/en/liveblog/202611214578",
-          "domain": "iranintl.com",
+          "url": "https://www.africanews.com/2026/11/27/armed-men-kill-13-guards-in-terrorist-attack-in-western-niger/",
+          "domain": "africanews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 56,
+      "trustScore": 55,
       "firstSeen": "2026-11-29T06:04:39.492Z",
       "lastUpdated": "2026-11-29T06:04:39.492Z",
       "expiresAt": "2026-12-01T06:04:39.492Z",
@@ -1261,43 +1804,6 @@
       "isBreaking": false
     },
     {
-      "id": "d81ae019117b",
-      "headline": "Armed Attackers Kill 13 National Guard Members in Western Niger",
-      "summary": "At least 13 Nigerien National Guard members were killed and 20 wounded in an attack on a guard post in Sanam, near the Mali border, around 5am local time. Niger's defence ministry called it a terrorist attack, though no group has claimed responsibility.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 14.98,
-      "lon": 1.33,
-      "locationName": "Sanam, Tillabéri Region, Niger",
-      "countryCode": "NE",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/least-13-niger-soldiers-killed-040652358.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.africanews.com/2026/11/27/armed-men-kill-13-guards-in-terrorist-attack-in-western-niger/",
-          "domain": "africanews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
       "id": "bc24fdaedefa",
       "headline": "Ukraine Strikes Saratov Oil Refinery and Saky Airbase in Occupied Crimea",
       "summary": "Ukrainian forces struck Russia's Saratov refinery overnight, causing fires and explosions, while simultaneously hitting the Saky airbase in occupied Crimea on November 28, destroying drone and air-defense storage and reportedly damaging Su-30 hangars. The strikes are part of Ukraine's ongoing deep-strike campaign against Russian military and energy infrastructure.",
@@ -1330,81 +1836,6 @@
         }
       ],
       "trustScore": 54,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4494e903d0ce",
-      "headline": "Report Finds Intensifying Russian 'Hybrid War' of Sabotage and Cyberattacks Across Europe",
-      "summary": "A new IISS report found Russian-linked sabotage attacks across Europe rose 16% in the year to September 2026, with Poland and Germany the top targets. Poland recorded roughly 20-29 incidents including arson, explosives and cyberattacks targeting logistics that support Ukraine.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 52.2297,
-      "lon": 21.0122,
-      "locationName": "Warsaw, Poland",
-      "countryCode": "PL",
-      "sources": [
-        {
-          "url": "https://nbcnews.com/world/russia/russian-sabotage-attacks-europe-16-ukraine-supply-lines-targeted-new-r-rcna611533",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://theins.press/en/news/300080",
-          "domain": "theins.press",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.pap.pl/en/news/poland-among-top-targets-russian-hybrid-attacks-europe-report-says",
-          "domain": "pap.pl",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 54,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "e576435bd34b",
-      "headline": "Rubio to Skip NATO Foreign Ministers Meeting Amid US-Ukraine Peace Plan Friction",
-      "summary": "US Secretary of State Rubio plans to skip the December 3 NATO foreign ministers meeting in Brussels as European diplomats voice concern about being excluded from US-Ukraine peace-plan talks. Deputy Secretary Landau is expected to attend in his place.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2025/11/29/russia-ukraine-war-list-of-key-events-day-1374",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.investing.com/news/world-news/rubio-plans-to-skip-nato-meeting-at-key-moment-for-ukraine-sources-say-4382223",
-          "domain": "investing.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://tass.com/world/2050975",
-          "domain": "tass.com",
-          "reliability": 40,
-          "bias": "unknown"
-        }
-      ],
-      "trustScore": 52,
       "firstSeen": "2026-11-29T06:04:39.492Z",
       "lastUpdated": "2026-11-29T06:04:39.492Z",
       "expiresAt": "2026-12-01T06:04:39.492Z",
@@ -1491,6 +1922,76 @@
       "isBreaking": false
     },
     {
+      "id": "c9cc9cf772d0",
+      "headline": "Estonia to Close All Russia Border Crossings After Foiled Sabotage Plot",
+      "summary": "Estonia announced it will close all border crossings with Russia starting December 1, after authorities foiled a GRU-linked sabotage attempt targeting drone maker Threod Systems. The move marks a significant escalation in tensions between Tallinn and Moscow.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 59.3777,
+      "lon": 28.1903,
+      "locationName": "Narva, Estonia",
+      "countryCode": "EE",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/16/nato-estonia-russia-border-ukraine-war.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.themoscowtimes.com/2026/11/16/estonia-to-close-border-crossings-with-russia-after-foiled-sabotage-attempt-a94269",
+          "domain": "themoscowtimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "7ea717836e3e",
+      "headline": "Argentina's Senate Votes to Suspend 2027 Primary Elections Backed by Milei",
+      "summary": "Argentina's Senate voted 43-29 on November 26 to suspend the PASO primary elections ahead of the 2027 vote, a Milei-backed reform that now moves to the Chamber of Deputies. The move comes as the wholesale peso trades above 1,600 per US dollar.",
+      "category": "politics",
+      "severity": 3,
+      "lat": -34.6037,
+      "lon": -58.3816,
+      "locationName": "Buenos Aires, Argentina",
+      "countryCode": "AR",
+      "sources": [
+        {
+          "url": "https://en.mercopress.com/2026/11/27/milei-wins-senate-approval-to-suspend-primaries-with-debates-mandatory-only-in-a-run-off",
+          "domain": "mercopress.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/senado-argentino-aprueba-suspender-las-paso-y-el-proyecto-pasa-a-diputados/",
+          "domain": "bloomberglinea.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.rionegro.com.ar/politica/en-vivo-sesion-del-senado-hoy-jueves-26-de-noviembre-de-2026-suspension-de-las-paso-reforma-electoral-y-ludopatia-4814034/",
+          "domain": "rionegro.com.ar",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-29T06:04:39.492Z",
+      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "isBreaking": false
+    },
+    {
       "id": "29cf58e83cb2",
       "headline": "North Carolina Budget-Correction Bill Becomes Law Without Governor Stein's Signature",
       "summary": "A 62-page North Carolina budget-corrections bill took effect Nov. 30 without Gov. Josh Stein's signature after he said he would let it become law despite criticizing the GOP-led legislature. It allocates about $40 million for school transportation fuel, $31 million for the Film and Entertainment Grant Fund, Hurricane Helene recovery funds, and UNC System enrollment funding.",
@@ -1573,151 +2074,66 @@
       "isBreaking": false
     },
     {
-      "id": "42d09d67879b",
-      "headline": "Colombian ELN Hostage Found Dead Near Cúcuta After 101 Days in Captivity",
-      "summary": "Anyi Jácome, kidnapped by the ELN on August 16, was found dead on November 26 in Ábrego, Norte de Santander, with the cause of death under investigation. Separately, an explosive device wounded several police officers on November 27 in Los Patios near Cúcuta.",
-      "category": "conflict",
+      "id": "aafa9e523a01",
+      "headline": "Cairo Fuel Tanker Fire Death Toll Rises to 34",
+      "summary": "The death toll from a fuel tanker fire on Cairo's Warraq Ring Road rose to 34, Egyptian health officials said, days after the November 25 blaze. Authorities are investigating the cause of the collision and resulting explosion.",
+      "category": "disaster",
       "severity": 3,
-      "lat": 7.8939,
-      "lon": -72.5078,
-      "locationName": "Cúcuta, Colombia",
-      "countryCode": "CO",
+      "lat": 30.07,
+      "lon": 31.19,
+      "locationName": "Cairo, Egypt",
+      "countryCode": "EG",
       "sources": [
         {
-          "url": "https://www.eltiempo.com/colombia/otras-ciudades/encuentran-cuerpo-de-anyi-jacome-secuestrada-junto-a-tres-agentes-de-la-dijin-por-el-eln-en-norte-de-santander-llevaba-mas-de-100-dias-en-cautiverio-3604694",
-          "domain": "eltiempo.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://edition.cnn.com/2026/11/25/middleeast/cairo-egypt-tanker-fire-latam-intl",
+          "domain": "cnn.com",
+          "reliability": 75,
+          "bias": "center-left"
         },
         {
-          "url": "https://www.infobae.com/colombia/2026/11/27/hermana-de-anyi-jacome-afirmo-que-la-joven-secuestrada-y-asesinada-por-el-eln-fue-obligada-a-trabajar-como-informante-de-la-policia-en-muchas-ocasiones-nos-llamo-llorando",
-          "domain": "infobae.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.semana.com/nacion/cucuta/articulo/tension-en-norte-de-santander-explosion-contra-la-policia-deja-dos-uniformados-heridos-en-los-patios/202622/",
-          "domain": "semana.com",
+          "url": "https://english.ahram.org.eg/News/583680.aspx",
+          "domain": "ahram.org.eg",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "trustScore": 47,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "7ea717836e3e",
-      "headline": "Argentina's Senate Votes to Suspend 2027 Primary Elections Backed by Milei",
-      "summary": "Argentina's Senate voted 43-29 on November 26 to suspend the PASO primary elections ahead of the 2027 vote, a Milei-backed reform that now moves to the Chamber of Deputies. The move comes as the wholesale peso trades above 1,600 per US dollar.",
-      "category": "politics",
+      "id": "fa310c251221",
+      "headline": "South Korea Reports 'Triple Decline' in Output, Retail Sales and Investment",
+      "summary": "South Korea's industrial output, retail sales, and facility investment all fell in October, prompting President Lee to warn of a potential housing market crash. The government is preparing a buyback plan to stabilize the property sector.",
+      "category": "economy",
       "severity": 3,
-      "lat": -34.6037,
-      "lon": -58.3816,
-      "locationName": "Buenos Aires, Argentina",
-      "countryCode": "AR",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "locationName": "Seoul, South Korea",
+      "countryCode": "KR",
       "sources": [
         {
-          "url": "https://en.mercopress.com/2026/11/27/milei-wins-senate-approval-to-suspend-primaries-with-debates-mandatory-only-in-a-run-off",
-          "domain": "mercopress.com",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869067",
+          "domain": "sbs.co.kr",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/senado-argentino-aprueba-suspender-las-paso-y-el-proyecto-pasa-a-diputados/",
-          "domain": "bloomberglinea.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.rionegro.com.ar/politica/en-vivo-sesion-del-senado-hoy-jueves-26-de-noviembre-de-2026-suspension-de-las-paso-reforma-electoral-y-ludopatia-4814034/",
-          "domain": "rionegro.com.ar",
+          "url": "https://www.koreaherald.com/article/10953657",
+          "domain": "koreaherald.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9e4fc2b43174",
-      "headline": "EU Budget Summit Ends in Disarray; €45bn Ukraine Loan Sidelined to December",
-      "summary": "An extraordinary EU summit broke up on November 27 without a budget agreement or a deal on a €45 billion loan for Ukraine. Slovakia, Hungary and Czechia refused to back the loan, pushing the decision to the December 17-18 European Council meeting.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/11/27/a-lot-of-political-theatre-eu-summit-ends-in-disarray-as-leaders-cling-to-red-lines",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.intellinews.com/eu-summit-breaks-up-without-budget-deal-as-holdouts-stall-45bn-ukraine-loan-489028/",
-          "domain": "intellinews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "afa4e0b3b1a8",
-      "headline": "Tens of Thousands Rally in Tbilisi Marking Second Anniversary of Pro-EU Protests",
-      "summary": "Tens of thousands rallied at Freedom Square in Tbilisi on November 28-29, marking two years since Georgian Dream froze EU accession talks. Demonstrators demanded new elections and the release of detained protesters.",
-      "category": "society",
-      "severity": 3,
-      "lat": 41.7151,
-      "lon": 44.8271,
-      "locationName": "Tbilisi, Georgia",
-      "countryCode": "GE",
-      "sources": [
-        {
-          "url": "https://www.malaymail.com/news/world/2026/11/29/tens-of-thousands-rally-in-georgia-for-eu/245219",
-          "domain": "malaymail.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/29/tens-of-thousands-attend-pro-eu-rally-in-georgia",
-          "domain": "freemalaysiatoday.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://georgiatoday.ge/protesters-gather-in-tbilisi-to-mark-second-anniversary-of-continuous-pro-european-demonstrations/",
-          "domain": "georgiatoday.ge",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-12-01T06:04:39.492Z",
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -1755,78 +2171,126 @@
       "isBreaking": false
     },
     {
-      "id": "273f5939b9a9",
-      "headline": "South Korea Monitoring Reports That Kim Jong Un May Visit China Next Week",
-      "summary": "South Korea's National Intelligence Service confirmed on November 28 it is monitoring reports that Kim Jong Un could visit China soon, possibly next week. This follows Kim's October visit to Dandong and a discussion of the matter between Xi Jinping and South Korean President Lee.",
+      "id": "74cb888229a9",
+      "headline": "Victoria's Liberal-National Coalition Wins State Election, Ending 12 Years of Labor Rule",
+      "summary": "The Liberal-National Coalition won a majority in Victoria's state election, ending 12 years of Labor government in the Australian state. The result includes Coalition gains in previously Labor-held seats such as Bendigo.",
       "category": "politics",
-      "severity": 2,
-      "lat": 37.5665,
-      "lon": 126.978,
-      "locationName": "Seoul, South Korea",
-      "countryCode": "KR",
+      "severity": 3,
+      "lat": -36.757,
+      "lon": 144.2794,
+      "locationName": "Melbourne, Victoria, Australia",
+      "countryCode": "AU",
       "sources": [
         {
-          "url": "https://www.taipeitimes.com/News/world/archives/2026/11/29/2003868592",
-          "domain": "taipeitimes.com",
-          "reliability": 72,
+          "url": "https://www.abc.net.au/news/2026-11-30/central-victoria-local-news-briefing/107419604",
+          "domain": "abc.net.au",
+          "reliability": 86,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 40,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e5ac4abf689d",
+      "headline": "Palestinian Authority Says Elections Could Move to Early-Mid 2027",
+      "summary": "The Palestinian Authority said elections could be pushed to the first half of 2027, if Israeli-imposed obstacles are removed, following criticism from eight countries urging early 2027 polls. The announcement reflects continuing uncertainty over Palestinian governance reform.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 31.9073,
+      "lon": 35.204,
+      "locationName": "Ramallah, West Bank",
+      "countryCode": "PS",
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/facing-criticism-pa-says-election-could-be-held-in-first-half-of-2027-if-conditions-met/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
           "bias": "center"
         },
         {
-          "url": "https://www.koreajoongangdaily.com/korea/spy-agency-monitoring-developments-on-kim-jonguns-possible-china-visit/12995306",
-          "domain": "koreajoongangdaily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aa.com.tr/en/asia-pacific/south-korea-monitors-reports-of-possible-china-visit-by-north-korean-leader/4141152",
+          "url": "https://www.aa.com.tr/en/politics/palestinian-authority-says-ready-to-move-elections-to-1st-half-of-2027-if-israeli-obstacles-removed/4142199",
           "domain": "aa.com.tr",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-          "domain": "npr.org",
-          "reliability": 87,
+          "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
+          "domain": "aljazeera.com",
+          "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-          "domain": "pbs.org",
-          "reliability": 87,
+          "url": "https://www.bernama.com/en/world/news.php?id=2641012",
+          "domain": "bernama.com",
+          "reliability": 68,
           "bias": "center"
         },
         {
-          "url": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-presses-wider-nuclear-deployment-rcna611419",
-          "domain": "nbcnews.com",
-          "reliability": 81,
+          "url": "https://www.yahoo.com/news/world/articles/eight-european-countries-call-palestinian-044010667.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 81,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8c3856e5fb0d",
+      "headline": "Magnitude 5.0 Earthquake and 100+ Aftershocks Rattle Los Angeles Area",
+      "summary": "A magnitude 5.0 earthquake struck near Manhattan Beach, California, triggering more than 100 aftershocks and causing minor damage at LAX. It is the largest quake to hit the Los Angeles area since 2014, though no major injuries were reported.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 33.88,
+      "lon": -118.41,
+      "locationName": "Manhattan Beach, California, United States",
+      "countryCode": "US",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/11/28/us/earthquake-california",
+          "domain": "cnn.com",
+          "reliability": 75,
           "bias": "center-left"
         },
         {
-          "url": "https://www.cnbc.com/2026/11/26/north-korea-kim-nuclear-weapons-expansion.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
+          "url": "https://www.cbsnews.com/losangeles/news/los-angeles-area-earthquakes-continue-overnight/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/",
-          "domain": "nknews.org",
+          "url": "https://abc7.com/post/47-magnitude-earthquake-strike-manhattan-beach-area-usgs-says/20095830/",
+          "domain": "abc7.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.euronews.com/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
+          "url": "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
         }
       ],
-      "trustScore": 83,
-      "firstSeen": "2026-11-26T06:08:57.022Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
+      "trustScore": 77,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -1898,17 +2362,24 @@
     {
       "id": "d61a2f6a28d5",
       "headline": "H5N9 Avian Flu Spreads Further in South Korea and Japan With New Outbreaks",
-      "summary": "South Korea confirmed its 9th H5N9 outbreak by November 27, with 1.3 million-plus poultry affected since early November, prompting Gyeongsangbuk-do to restrict six migratory-bird sites on November 29. Japan confirmed a third outbreak of the season in Aichi/Toyohashi on November 27, following earlier outbreaks in Kyoto and Chiba.",
+      "summary": "South Korea reported its ninth H5N9 outbreak affecting more than 1.3 million birds, while Japan confirmed its first-ever H5N9 outbreaks at three farms in Kyoto, Chiba and Aichi. Both countries have culled affected flocks to contain the spread.",
       "category": "health",
       "severity": 2,
-      "lat": 37.5665,
-      "lon": 126.978,
+      "lat": 37.4,
+      "lon": 127,
       "locationName": "Seoul, South Korea",
       "countryCode": "KR",
       "sources": [
         {
           "url": "https://www.thepoultrysite.com/news/2026/11/south-korea-reports-h5n9-bird-flu-outbreak-on-gyeonggi-farm",
           "domain": "thepoultrysite.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://afludiary.blogspot.com/2026/11/south-korea-mafra-reports-2-outbreaks.html",
+          "domain": "blogspot.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
@@ -1963,81 +2434,57 @@
       ],
       "trustScore": 76,
       "firstSeen": "2026-11-22T06:10:30.703Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "e5ac4abf689d",
-      "headline": "Eight Countries Call on Palestinian Authority to Hold Elections in Early 2027",
-      "summary": "Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK issued a joint statement on November 29 calling on the Palestinian Authority to hold elections in the first quarter of 2027, tying support to democratic reform. The call follows President Abbas's October postponement of planned November 28 legislative elections to September 2027.",
+      "id": "e576435bd34b",
+      "headline": "Rubio Confirms Attendance at NATO Foreign Ministers Meeting in Brussels",
+      "summary": "Secretary of State Marco Rubio is now confirmed to attend the NATO foreign ministers meeting in Brussels on December 2, reversing earlier reports he would skip the session, and plans bilateral talks with NATO chief Mark Rutte. The meeting comes amid friction over the US-brokered Ukraine peace plan.",
       "category": "politics",
       "severity": 2,
-      "lat": 31.9038,
-      "lon": 35.2034,
-      "locationName": "Ramallah, West Bank",
-      "countryCode": "PS",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.bernama.com/en/world/news.php?id=2641012",
-          "domain": "bernama.com",
-          "reliability": 68,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/eight-european-countries-call-palestinian-044010667.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 66,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8c3856e5fb0d",
-      "headline": "Magnitude 5.0 Earthquake Rattles Los Angeles Area, Triggers Dozens of Aftershocks",
-      "summary": "An M5.0 earthquake struck off Manhattan Beach at 9:30am on November 28 at 10km depth, followed by 12 or more aftershocks including an M4.8. Shaking shattered windows at LAX Terminal 7 but no deaths or serious injuries were reported.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 33.8847,
-      "lon": -118.4109,
-      "locationName": "Manhattan Beach, California, United States",
-      "countryCode": "US",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/11/28/50-magnitude-earthquake-shakes-southern-california/",
-          "domain": "washingtonpost.com",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/",
+          "domain": "state.gov",
           "reliability": 85,
-          "bias": "center-left"
+          "bias": "center"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+          "url": "https://www.nbcnews.com/world/ukraine/nato-meeting-rubio-ukraine-peace-talks-putin-rcna247130",
           "domain": "nbcnews.com",
           "reliability": 81,
           "bias": "center-left"
         },
         {
-          "url": "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
+          "url": "https://www.aljazeera.com/news/2025/11/29/russia-ukraine-war-list-of-key-events-day-1374",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.investing.com/news/world-news/rubio-plans-to-skip-nato-meeting-at-key-moment-for-ukraine-sources-say-4382223",
+          "domain": "investing.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://tass.com/world/2050975",
+          "domain": "tass.com",
+          "reliability": 40,
+          "bias": "unknown"
         }
       ],
-      "trustScore": 65,
+      "trustScore": 73,
       "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -2169,6 +2616,52 @@
       "firstSeen": "2026-11-30T15:28:52.576Z",
       "lastUpdated": "2026-11-30T15:28:52.576Z",
       "expiresAt": "2026-12-02T03:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e3355025d7ef",
+      "headline": "Somalia's Intelligence Agency Kills Two Al-Shabaab Commanders in Hiiraan Region",
+      "summary": "Somalia's National Intelligence and Security Agency confirmed it killed two al-Shabaab commanders and wounded two others in an operation in Shaw, Hiiraan region. The operation is part of ongoing counter-insurgency efforts in central Somalia.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 4.74,
+      "lon": 45.2,
+      "locationName": "Shaw, Hiiraan Region, Somalia",
+      "countryCode": "SO",
+      "sources": [
+        {
+          "url": "https://www.hiiraan.com/security4/2026/Nov/206880/somali_intelligence_agency_kills_two_alshabab_commanders_wounds_two_others_in_hiiraan_region.aspx",
+          "domain": "hiiraan.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dawan.africa/news/somali-intelligence-says-two-al-shabaab-commanders-killed-in-hiran-operation",
+          "domain": "dawan.africa",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.garoweonline.com/en/news/somalia/somalia-targets-al-shabaab-leadership-in-twin-operations-in-hiraan-region",
+          "domain": "garoweonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aa.com.tr/en/africa/airstrikes-in-somalia-s-hiran-region-kill-2-al-shabaab-members-wound-3/4128101",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-11-29T06:04:39.492Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -2999,81 +3492,162 @@
       "isBreaking": false
     },
     {
-      "id": "e3355025d7ef",
-      "headline": "Somalia's Intelligence Agency Kills Two Al-Shabaab Commanders in Hiiraan Region",
-      "summary": "Somalia's National Intelligence and Security Agency said a planned operation in Shaw, Hiiraan region, killed two al-Shabaab field commanders, including one known as 'Abu Khalid,' and wounded two others on November 26. Officials said the targets were allegedly planning activity threatening farmers and civilians.",
-      "category": "conflict",
+      "id": "6652032e34c3",
+      "headline": "Argentina's Senate Unanimously Bans Online Gambling Advertising",
+      "summary": "Argentina's Senate voted 72-0 to ban advertising for online betting platforms, including in football stadiums and on social media, after years of delay. The law responds to concerns over rising gambling addiction, particularly among young people.",
+      "category": "politics",
       "severity": 2,
-      "lat": 4.74,
-      "lon": 45.2,
-      "locationName": "Shaw, Hiiraan Region, Somalia",
-      "countryCode": "SO",
+      "lat": -34.61,
+      "lon": -58.38,
+      "locationName": "Buenos Aires, Argentina",
+      "countryCode": "AR",
       "sources": [
         {
-          "url": "https://www.hiiraan.com/security4/2026/Nov/206880/somali_intelligence_agency_kills_two_alshabab_commanders_wounds_two_others_in_hiiraan_region.aspx",
-          "domain": "hiiraan.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
         },
         {
-          "url": "https://www.garoweonline.com/en/news/somalia/somalia-targets-al-shabaab-leadership-in-twin-operations-in-hiraan-region",
-          "domain": "garoweonline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aa.com.tr/en/africa/airstrikes-in-somalia-s-hiran-region-kill-2-al-shabaab-members-wound-3/4128101",
-          "domain": "aa.com.tr",
+          "url": "https://en.mercopress.com/2026/11/27/argentina-bans-online-betting-advertising-including-in-football-and-on-social-media",
+          "domain": "mercopress.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
+      "trustScore": 48,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
-      "id": "5797c46b5bd7",
-      "headline": "Pakistan PM Shehbaz Sharif to Visit Moscow for First Time as Premier",
-      "summary": "Pakistan PM Shehbaz Sharif is scheduled for a three-day official visit to Russia starting November 30, his first as prime minister, to meet President Putin on energy, trade, defense and investment, including reviving the Pakistan Steel Mills. He is expected to proceed afterward to Iran's ECO Summit on December 3-4.",
-      "category": "politics",
+      "id": "8de4cbff44ef",
+      "headline": "Russia Strikes Two Greek-Managed Grain Ships Near Odesa in Black Sea",
+      "summary": "Russian forces struck two Greek-managed grain carriers, Gladiator and Virtuous Striker, near Odesa overnight, causing damage but no casualties. The attack raises fresh concerns about the safety of Ukraine's Black Sea grain export corridor.",
+      "category": "conflict",
       "severity": 2,
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "locationName": "Moscow, Russia",
-      "countryCode": "RU",
+      "lat": 46.3,
+      "lon": 30.9,
+      "locationName": "Odesa, Ukraine",
+      "countryCode": "UA",
       "sources": [
         {
-          "url": "https://en.dailypakistan.com.pk/22-Nov-2026/pm-shehbaz-to-visit-russia-on-nov-30-for-key-talks-on-energy-trade-and-defence",
-          "domain": "dailypakistan.com.pk",
+          "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+          "domain": "marineinsight.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://pakobserver.net/pm-shehbaz-set-to-visit-russia-iran-for-key-meetings/",
-          "domain": "pakobserver.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://dailytimes.com.pk/1585472/pm-to-undertake-three-day-russia-visit-from-nov-30/",
-          "domain": "dailytimes.com.pk",
+          "url": "https://www.hellenicshippingnews.com/russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery/",
+          "domain": "hellenicshippingnews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-29T06:04:39.492Z",
-      "lastUpdated": "2026-11-29T06:04:39.492Z",
-      "expiresAt": "2026-11-30T18:04:39.492Z",
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "388256209c02",
+      "headline": "Serbian Bank Owner Arrested Over Alleged €383 Million Vault Embezzlement",
+      "summary": "The owner of Serbia's Alta Banka was arrested over an alleged €383 million embezzlement scheme involving the bank's vault, prompting bankruptcy proceedings. The collapse has raised questions about financial oversight tied to Serbia's outgoing political establishment.",
+      "category": "society",
+      "severity": 2,
+      "lat": 44.7866,
+      "lon": 20.4489,
+      "locationName": "Belgrade, Serbia",
+      "countryCode": "RS",
+      "sources": [
+        {
+          "url": "https://www.intellinews.com/serbia-arrests-alta-bank-owner-over-alleged-383mn-embezzlement-481099/",
+          "domain": "intellinews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.occrp.org/en/news/serbian-bank-tied-to-outgoing-regime-collapses-after-internal-vault-theft",
+          "domain": "occrp.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "378bccdae0a9",
+      "headline": "Falling Trees Kill at Least Eight During Storm in Lubumbashi, DR Congo",
+      "summary": "A violent storm in Lubumbashi, Democratic Republic of Congo, caused trees to collapse, killing at least eight to nine people and injuring several others. Heavy seasonal rains have raised concerns about further storm damage in the region.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": -11.6609,
+      "lon": 27.4794,
+      "locationName": "Lubumbashi, Democratic Republic of Congo",
+      "countryCode": "CD",
+      "sources": [
+        {
+          "url": "https://www.radiookapi.net/2026/11/29/actualite/societe/lubumbashi-8-morts-apres-lecroulement-des-arbres-sous-la-pluie",
+          "domain": "radiookapi.net",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://actualite.cd/2026/11/29/haut-katanga-neuf-morts-et-plusieurs-blesses-graves-apres-des-pluies-torrentielles",
+          "domain": "actualite.cd",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "534ce025709a",
+      "headline": "Landslides and Floods in Indonesia's Central Java Kill Several, Leave Two Missing",
+      "summary": "Heavy rains triggered landslides and flooding in Banjarnegara and Cilacap, Central Java, Indonesia, killing at least five people with two others missing. Rescue operations are ongoing as authorities warn of continued wet weather.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": -7.37,
+      "lon": 109.69,
+      "locationName": "Banjarnegara, Central Java, Indonesia",
+      "countryCode": "ID",
+      "sources": [
+        {
+          "url": "https://www.malaymail.com/news/world/2026/11/29/four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesias-central-java/245260",
+          "domain": "malaymail.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://english.news.cn/asiapacific/20261129/e3b68a8db406438fb3f7da8ff443f51e/c.html",
+          "domain": "news.cn",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T03:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -3229,13 +3803,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 71,
-    "carried": 45,
-    "updated": 0,
-    "expired": 30,
+    "multiSource": 82,
+    "carried": 47,
+    "updated": 24,
+    "expired": 0,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 4.88,
-    "budgetUsd": 8
+    "costUsd": 6.1,
+    "budgetUsd": 12
   }
 }
