@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:08:21.919Z",
+  "generatedAt": "2026-12-01T15:26:03.007Z",
   "mode": "daily",
   "events": [
     {
@@ -751,39 +751,70 @@
       "isBreaking": false
     },
     {
-      "id": "37fa8775850d",
-      "headline": "Trump Envoys Kushner and Witkoff Meet Putin in Moscow, Agree in Principle to Largest Prisoner Swap of War",
-      "summary": "Trump envoys Jared Kushner and Steve Witkoff met President Putin in Moscow following earlier talks in Abu Dhabi. The sides agreed in principle to a new prisoner exchange of roughly 1,500 people per side and planned further talks on postwar European security.",
-      "category": "politics",
+      "id": "bd0d717df3d3",
+      "headline": "Eastern Shore Community of Virginia Landing Devastated by Thanksgiving Nor'easter; Statewide Emergency, 900,000+ Regional Outages",
+      "summary": "New reporting on the already-tracked Thanksgiving nor'easter shows the storm also devastated homes in the small Eastern Shore community of Virginia Landing in Northampton County, closed the Chesapeake Bay Bridge-Tunnel and Chincoteague Causeway, and prompted Gov. Spanberger to declare a statewide emergency Nov 27. Regional outages topped 900,000 across Virginia, Maryland and Pennsylvania, with Virginia alone over 150,000.",
+      "category": "disaster",
       "severity": 4,
-      "lat": 55.75,
-      "lon": 37.62,
-      "locationName": "Moscow, Russia",
-      "countryCode": "RU",
+      "lat": 37.3,
+      "lon": -75.95,
+      "locationName": "Virginia Landing, Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VA",
       "sources": [
         {
-          "url": "https://abcnews.com/International/witkoff-kushner-arrive-moscow-meet-putin-discuss-ukraine/story?id=138070892",
-          "domain": "abcnews.com",
-          "reliability": 82,
+          "url": "https://www.yahoo.com/news/weather-news/articles/eastern-shore-va-community-virginia-100832361.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://www.usnews.com/news/world/articles/2026-11-12/kushner-says-us-working-toward-largest-prisoner-exchange-of-russias-war-in-ukraine",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
+          "url": "https://www.wboc.com/news/power-outages-and-road-restrictions-persist-following-thanksgiving-day-noreaster/article_204fd1b1-933e-4277-845e-538580fab233.html",
+          "domain": "wboc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.washingtontimes.com/news/2026/nov/26/trump-tells-putin-pull-back-military-aggression-europe-negotiate-deal/",
+          "url": "https://www.washingtontimes.com/news/2026/nov/29/spanberger-delayed-declaring-storm-emergency-virginias-coastal/",
           "domain": "washingtontimes.com",
           "reliability": 58,
           "bias": "right"
+        },
+        {
+          "url": "https://www.alxnow.com/2026/11/27/thanksgiving-flooding-closes-streets-shops-in-old-town/",
+          "domain": "alxnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thezebra.org/2026/11/27/lower-king-street-flooding-video-november-27-2026/",
+          "domain": "thezebra.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wtkr.com/news/in-the-community/outer-banks/n-c-12-to-reopen-sunday-after-thanksgiving-storm-damage-nov-28-2026",
+          "domain": "wtkr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wral.com/news/state/sections-nc-12-closed-outer-banks-november-2026/",
+          "domain": "wral.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 68,
-      "firstSeen": "2026-11-27T06:12:54.043Z",
-      "lastUpdated": "2026-11-27T06:12:54.043Z",
-      "expiresAt": "2026-12-01T06:12:54.043Z",
+      "trustScore": 66,
+      "firstSeen": "2026-11-29T15:24:03.080Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-05T15:26:03.007Z",
       "isBreaking": false
     },
     {
@@ -982,141 +1013,6 @@
       "isBreaking": false
     },
     {
-      "id": "b979fc780f7f",
-      "headline": "Regulators Confirm Evansville's United Fidelity Bank Was Biggest US Bank Failure in Two Years, Cost FDIC $1.83 Billion",
-      "summary": "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville on Nov. 27, 2026, after finding it in unsafe/unsound condition; the bank held about $5.9 billion in assets. First-Citizens Bank assumed substantially all deposits and assets, and the FDIC estimates the failure will cost the Deposit Insurance Fund roughly $1.83 billion — the seventh US bank failure of 2026.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 37.9716,
-      "lon": -87.5711,
-      "locationName": "Evansville, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb",
-          "domain": "fdic.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-          "domain": "cnn.com",
-          "reliability": 75,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.14news.com/2026/11/28/evansville-based-united-fidelity-bank-closes-deposits-transferred-first-citizens/",
-          "domain": "14news.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 86,
-      "firstSeen": "2026-11-28T15:25:12.309Z",
-      "lastUpdated": "2026-11-29T15:24:03.080Z",
-      "expiresAt": "2026-12-01T15:24:03.080Z",
-      "isBreaking": false
-    },
-    {
-      "id": "3b2e8cab3505",
-      "headline": "Thanksgiving Nor'easter Downs Nearly 1,000 Trees in NYC, Knocks Out Power on Long Island and in Connecticut; EF1 Tornado Hits NJ",
-      "summary": "The Nov. 26, 2026 nor'easter downed nearly 1,000 trees across NYC's five boroughs and caused Long Island power outages that peaked above 58,000 customers; Connecticut outages peaked above 17,000. An EF1 tornado with 100 mph winds tracked through Chesterfield, NJ, collapsing a farm building's walls; no injuries reported.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 40.7891,
-      "lon": -73.135,
-      "locationName": "New York, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.longislandpress.com/2026/11/26/thanksgiving-noreaster/",
-          "domain": "longislandpress.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.fox5ny.com/news/crews-clean-up-downed-trees-flooding-power-outages-across-nyc-long-island-nj-after-storm",
-          "domain": "fox5ny.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc7ny.com/post/nyc-noreaster-impact-cleanup-begins-storm-downs-trees-queens-brooklyn/19884479/",
-          "domain": "abc7ny.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ctpost.com/connecticut/article/ct-power-outages-thanksgiving-storm-eversource-ui-22551486.php",
-          "domain": "ctpost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/news/nycha-employee-killed-fallen-tree-brooklyn/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.nbcnews.com/weather/storms/norester-storm-flooding-rcna599961",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.governor.ny.gov/news/governor-hochul-declares-state-emergency-ahead-thanksgiving-coastal-storm",
-          "domain": "ny.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://thehill.com/homenews/state-watch/6243923-nj-governor-declares-emergency/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        },
-        {
-          "url": "https://abcnews.com/US/new-york-declares-emergency-thanksgiving-storm-threatens-east/story?id=138464273",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 83,
-      "firstSeen": "2026-11-26T15:27:26.364Z",
-      "lastUpdated": "2026-11-29T15:24:03.080Z",
-      "expiresAt": "2026-12-01T15:24:03.080Z",
-      "isBreaking": false
-    },
-    {
       "id": "41a8ece77ce0",
       "headline": "Israeli Strikes Kill Palestinians in Khan Younis and Al-Zawayda Amid Ceasefire Violations",
       "summary": "Israeli shelling killed a woman and her 3-year-old daughter in Khan Younis on December 1, while a separate drone strike killed a 14-year-old in Al-Zawayda. AFP's running tally puts Palestinian deaths since the October 2025 ceasefire at more than 1,700.",
@@ -1196,65 +1092,6 @@
       "firstSeen": "2026-11-25T06:06:08.634Z",
       "lastUpdated": "2026-12-01T06:08:21.919Z",
       "expiresAt": "2026-12-03T06:08:21.919Z",
-      "isBreaking": false
-    },
-    {
-      "id": "27757eeeaddd",
-      "headline": "New York Senate Majority Leader Andrea Stewart-Cousins Dies at 76; Sen. José Serrano Assumes Top Post Pending Caucus Vote",
-      "summary": "NY State Senate Majority Leader Andrea Stewart-Cousins, 76, was found dead at her Yonkers home on the morning of Friday, Nov. 27, 2026, after a wellness check requested by her daughter; police say no foul play is suspected. Bronx Sen. José Serrano, whom she had named deputy majority leader earlier in November, now holds the chamber's top post but requires a formal caucus vote to make it permanent.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 40.9312,
-      "lon": -73.8988,
-      "locationName": "Yonkers, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://cbsnews.com/newyork/news/andrea-stewart-cousins-dead-ny-senate-majority-leader",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://gothamist.com/news/ny-senate-leader-andrea-stewart-cousins-death-leaves-dems-scrambling-to-figure-out-whats-next",
-          "domain": "gothamist.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc7ny.com/post/andrea-stewart-cousins-first-black-woman-lead-ny-senate-dies/20091332/",
-          "domain": "abc7ny.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://midhudsonnews.com/2026/11/28/senate-majority-leader-andrea-stewart-cousins-dies-at-76-2/",
-          "domain": "midhudsonnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/new-york-senate-majority-leader-andrea-stewart-cousins-dies",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://thehill.com/homenews/state-watch/6245597-new-york-state-senate-majority-leader-andrea-stewart-cousins-dies-at-76/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 81,
-      "firstSeen": "2026-11-28T15:25:12.309Z",
-      "lastUpdated": "2026-11-29T15:24:03.080Z",
-      "expiresAt": "2026-12-01T15:24:03.080Z",
       "isBreaking": false
     },
     {
@@ -1552,49 +1389,6 @@
       "isBreaking": false
     },
     {
-      "id": "c010cc985d30",
-      "headline": "Lebanon Arrests Former Syrian General Wanted by France Over 2013 Ghouta Attack",
-      "summary": "Lebanese authorities arrested Bassam al-Hassan, a former strategic-affairs adviser to Bashar al-Assad, on a French Interpol warrant related to the 2013 chemical attack on Ghouta, Syria. It is the first such arrest and he may face extradition to France.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 33.9,
-      "lon": 35.5,
-      "locationName": "Beirut, Lebanon",
-      "countryCode": "LB",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/amp/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.dawn.com/news/2048234/lebanon-arrests-former-syrian-general-wanted-by-france",
-          "domain": "dawn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.arabnews.com/middle-east/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-3014627",
-          "domain": "arabnews.com",
-          "reliability": 64,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 74,
-      "firstSeen": "2026-12-01T06:08:21.919Z",
-      "lastUpdated": "2026-12-01T06:08:21.919Z",
-      "expiresAt": "2026-12-03T06:08:21.919Z",
-      "isBreaking": false
-    },
-    {
       "id": "8d8c91de048e",
       "headline": "King Tides and Storm Surge Collapse Section of Pacifica Pier, Force Evacuations",
       "summary": "A combination of king tides and waves estimated at 20-30 feet tore a section off the 1,140-foot Pacifica Municipal Pier around Nov. 25. At least 14 beachfront homes were evacuated or placed under evacuation warning amid the worst coastal flooding in the California city in over 20 years.",
@@ -1638,6 +1432,49 @@
       "firstSeen": "2026-11-30T15:28:52.576Z",
       "lastUpdated": "2026-11-30T15:28:52.576Z",
       "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c010cc985d30",
+      "headline": "Lebanon Arrests Former Syrian General Wanted by France Over 2013 Ghouta Attack",
+      "summary": "Lebanese authorities arrested Bassam al-Hassan, a former strategic-affairs adviser to Bashar al-Assad, on a French Interpol warrant related to the 2013 chemical attack on Ghouta, Syria. It is the first such arrest and he may face extradition to France.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 33.9,
+      "lon": 35.5,
+      "locationName": "Beirut, Lebanon",
+      "countryCode": "LB",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/amp/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.dawn.com/news/2048234/lebanon-arrests-former-syrian-general-wanted-by-france",
+          "domain": "dawn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-3014627",
+          "domain": "arabnews.com",
+          "reliability": 64,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 74,
+      "firstSeen": "2026-12-01T06:08:21.919Z",
+      "lastUpdated": "2026-12-01T06:08:21.919Z",
+      "expiresAt": "2026-12-03T06:08:21.919Z",
       "isBreaking": false
     },
     {
@@ -2006,6 +1843,44 @@
       "isBreaking": false
     },
     {
+      "id": "9a200a551de2",
+      "headline": "Federal Judge Stays Execution of Fort Hood Shooter Nidal Hasan Days Before Scheduled Firing Squad",
+      "summary": "U.S. District Judge Tony Mattivi stayed the Dec 3 firing-squad execution of Nidal Hasan, the former Army psychiatrist convicted of killing 13 in the 2009 Fort Hood shooting, giving him until June 1, 2027 to file a habeas petition. It would have been the U.S. military's first execution since 1961 and first ever by firing squad; Trump had approved it in October on Hegseth's recommendation.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 31.1382,
+      "lon": -97.7266,
+      "locationName": "Killeen, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058239/federal-judge-delays-execution-of-fort-hood-shooter",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 66,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
       "id": "4d2418691db1",
       "headline": "JNIM Claims More Than 40 Russian Africa Corps Mercenaries Killed or Wounded in Mali",
       "summary": "Al-Qaeda-linked JNIM claims to have killed or wounded more than 40 Russian Africa Corps mercenaries across eight locations in Mali over a two-week period, reported November 29, 2026. The claim is unverified; a separate report puts cumulative mercenary deaths at 349 over three years.",
@@ -2172,6 +2047,45 @@
       "isBreaking": false
     },
     {
+      "id": "8ddee1272b0e",
+      "headline": "MTA Floats 4% Fare and Toll Hikes for 2027 and 2029",
+      "summary": "The MTA's new preliminary financial plan calls for roughly 4% increases to subway, bus, and bridge/tunnel toll fares in both 2027 and 2029, with the first hike proposed for March 2027. Congestion pricing is separately projected to rise from $9 to $12 in 2028, drawing pushback from riders ahead of a December board vote.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationName": "New York, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://pix11.com/news/transit/mta-fare-and-toll-increases-draw-pushback-from-riders-advocates/",
+          "domain": "pix11.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/news/mta-2027-subway-fare-toll-hike/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/mta-fare-toll-increases-draw-232940335.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
       "id": "eb098a9f020e",
       "headline": "US Measles Cases Reach 6,039 as CDC Confirms Ninth Death, States Report More",
       "summary": "The US has recorded 6,039 confirmed measles cases across 47 jurisdictions as of November 24, the highest total in over 30 years, after losing its measles elimination status. The CDC has confirmed nine deaths under revised methodology, while states have separately reported 14 deaths, including nine in Pennsylvania.",
@@ -2262,6 +2176,45 @@
       "isBreaking": false
     },
     {
+      "id": "e24bf729af77",
+      "headline": "Magnitude 7.4 Earthquake Rattles Western Aleutians, Triggers Then-Cancelled Tsunami Warning",
+      "summary": "A shallow magnitude 7.4 earthquake struck the western Aleutian Islands the evening of Nov. 29, prompting a tsunami warning for the Aleutian and Pribilof Islands. The warning was downgraded and fully cancelled by around 8 p.m. with no damaging wave observed, though aftershocks up to magnitude 6.0 followed.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 64,
+      "lon": -152,
+      "locationName": "Attu Station, Alaska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AK",
+      "sources": [
+        {
+          "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/",
+          "domain": "adn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/72-earthquake-alaska-coast-triggers-brief-tsunami-advisory-rcna94503",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-11-30T15:28:52.576Z",
+      "lastUpdated": "2026-11-30T15:28:52.576Z",
+      "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
       "id": "9216c1975118",
       "headline": "Guinea-Bissau Junta Postpones Elections by Two Years to November 2028",
       "summary": "Guinea-Bissau's military junta postponed presidential elections originally scheduled for December 2026 to November 2028, citing a lack of technical and financial conditions. The move extends military rule by roughly two years and keeps ousted former president Embaló barred from returning.",
@@ -2299,42 +2252,42 @@
       "isBreaking": false
     },
     {
-      "id": "e24bf729af77",
-      "headline": "Magnitude 7.4 Earthquake Rattles Western Aleutians, Triggers Then-Cancelled Tsunami Warning",
-      "summary": "A shallow magnitude 7.4 earthquake struck the western Aleutian Islands the evening of Nov. 29, prompting a tsunami warning for the Aleutian and Pribilof Islands. The warning was downgraded and fully cancelled by around 8 p.m. with no damaging wave observed, though aftershocks up to magnitude 6.0 followed.",
+      "id": "ae570487750a",
+      "headline": "Rare Level 4 Flash Flood Risk Hits Los Angeles as Atmospheric River Slams Southern California",
+      "summary": "The NWS issued a rare Level 4-of-4 'High Risk' flash-flood designation for Los Angeles as an atmospheric river brought 3-5 inches of rain to the metro and up to 10 inches to the mountains, threatening debris flows on fire-scarred hillsides. The city declared a local emergency and ordered evacuations in burn areas including Palisades, Sunset/Runyon Canyon and Hurst/Sylmar.",
       "category": "disaster",
       "severity": 3,
-      "lat": 64,
-      "lon": -152,
-      "locationName": "Attu Station, Alaska, USA",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "locationName": "Los Angeles, California, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-AK",
+      "subdivision": "US-CA",
       "sources": [
         {
-          "url": "https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/",
-          "domain": "adn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://www.washingtonpost.com/weather/2026/12/01/drenching-rains-lash-los-angeles-with-high-risk-flash-flooding/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
         },
         {
-          "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
-          "domain": "abcnews.com",
-          "reliability": 82,
+          "url": "https://www.usnews.com/news/us/articles/2026-12-01/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding",
+          "domain": "usnews.com",
+          "reliability": 75,
           "bias": "center"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/72-earthquake-alaska-coast-triggers-brief-tsunami-advisory-rcna94503",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
+          "url": "https://weather.com/2026/12/01/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
+          "domain": "weather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 60,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-02T15:28:52.576Z",
+      "trustScore": 59,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
       "isBreaking": false
     },
     {
@@ -2429,102 +2382,6 @@
       "isBreaking": false
     },
     {
-      "id": "bd0d717df3d3",
-      "headline": "Thanksgiving Nor'easter Floods Old Town Alexandria to Six Feet, Cuts Power to 175,000+ Virginians; Washes Out NC Highway 12",
-      "summary": "Floodwater reached roughly six feet at its peak on Alexandria's lower King and Union Streets; statewide Virginia outages topped 175,000 customers. In North Carolina, the storm breached dunes and closed NC Highway 12 on Pea Island, Hatteras, and Ocracoke, cutting those islands off from the mainland until phased reopening began Nov 29.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 38.8048,
-      "lon": -77.0469,
-      "locationName": "Alexandria, Virginia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-VA",
-      "sources": [
-        {
-          "url": "https://www.alxnow.com/2026/11/27/thanksgiving-flooding-closes-streets-shops-in-old-town/",
-          "domain": "alxnow.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://thezebra.org/2026/11/27/lower-king-street-flooding-video-november-27-2026/",
-          "domain": "thezebra.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wtkr.com/news/in-the-community/outer-banks/n-c-12-to-reopen-sunday-after-thanksgiving-storm-damage-nov-28-2026",
-          "domain": "wtkr.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wral.com/news/state/sections-nc-12-closed-outer-banks-november-2026/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-11-29T15:24:03.080Z",
-      "lastUpdated": "2026-11-29T15:24:03.080Z",
-      "expiresAt": "2026-12-01T15:24:03.080Z",
-      "isBreaking": false
-    },
-    {
-      "id": "5cbf3f48a5ee",
-      "headline": "Texas Supreme Court Unanimously Dismisses Five-Year Legal Challenge to Heartbeat Act, Leaving Six-Week Abortion Ban Intact",
-      "summary": "The Texas Supreme Court dismissed, on mootness grounds, a case consolidating 14 lawsuits challenging the enforcement mechanism of the 2021 Heartbeat Act (SB8). Planned Parenthood of Greater Texas and other plaintiffs had sued Texas Right to Life; the plaintiffs themselves asked for dismissal, arguing no provider has performed a banned abortion since 2021. The ruling leaves the ban and its private-enforcement structure unchanged.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 30.2672,
-      "lon": -97.7431,
-      "locationName": "Austin, Texas, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-TX",
-      "sources": [
-        {
-          "url": "https://www.texastribune.org/2026/11/23/texas-abortion-lawsuit-dismissal-heartbeat-act/",
-          "domain": "texastribune.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kera.org/2026/11/23/state-supreme-court-dismisses-case-related-to-texas-heartbeat-act/",
-          "domain": "kera.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.houstonpublicmedia.org/articles/news/health-science/healthcare/2026/11/23/567681/state-supreme-court-dismisses-case-related-to-texas-heartbeat-act/",
-          "domain": "houstonpublicmedia.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kut.org/health/2026-11-20/texas-supreme-court-heartbeat-act-dismissal-abortion-lawsuit",
-          "domain": "kut.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-11-29T15:24:03.080Z",
-      "lastUpdated": "2026-11-29T15:24:03.080Z",
-      "expiresAt": "2026-12-01T15:24:03.080Z",
-      "isBreaking": false
-    },
-    {
       "id": "a6ec11d98dfc",
       "headline": "Health Research Inc. to Lay Off 760 Workers at Buffalo Campus",
       "summary": "Health Research Inc., a nonprofit tied to New York state health research, filed a WARN notice for 760 layoffs at its Buffalo campus effective around Dec. 24, 2026. The closure coincides with legislation transferring the nonprofit's Buffalo Division to Roswell Park Cancer Research Corporation.",
@@ -2562,6 +2419,126 @@
       "firstSeen": "2026-11-30T15:28:52.576Z",
       "lastUpdated": "2026-11-30T15:28:52.576Z",
       "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8995e3fdd9f7",
+      "headline": "Florida Carries Out Record 21st Execution of 2026",
+      "summary": "Florida executed Ricardo Gonzalez, 56, by lethal injection at Florida State Prison for the 1992 murder of off-duty Miami police officer Steven Bauer during a bank robbery. It is Florida's 21st execution of the year, a modern-era state record, and the 40th nationwide in 2026, surpassing the prior national record of 19 set in 2025.",
+      "category": "society",
+      "severity": 3,
+      "lat": 30.0725,
+      "lon": -82.2234,
+      "locationName": "Raiford, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/miami/news/florida-execution-ricardo-gonzalez-december-2026/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wlrn.org/law-justice/2026-12-01/florida-is-set-for-its-21st-execution-this-year-as-ricardo-gonzalez-faces-lethal-injection",
+          "domain": "wlrn.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wtop.com/national/2026/12/florida-is-set-for-its-21st-execution-this-year-as-ricardo-gonzalez-faces-lethal-injection/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c6377ae0ab25",
+      "headline": "Hand Recount Underway in Minnesota's 1st Congressional District After 324-Vote Margin",
+      "summary": "A mandatory hand recount of roughly 326,000 ballots began in Minnesota's 1st Congressional District after Democrat Jake Johnson was certified winner over GOP Rep. Brad Finstad by 324 votes. Twenty-one southern Minnesota counties are recounting by hand, with the State Canvassing Board set to meet Dec 8.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 44.1636,
+      "lon": -93.9994,
+      "locationName": "Mankato, Minnesota, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MN",
+      "sources": [
+        {
+          "url": "https://www.mprnews.org/story/2026/11/30/recount-in-race-between-gop-rep-brad-finstad-and-democrat-jake-johnson-in-cd1",
+          "domain": "mprnews.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://kstp.com/kstp-news/top-news/recount-begins-in-minnesotas-1st-congressional-district-race-where-johnson-leads-finstad/",
+          "domain": "kstp.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cbsnews.com/minnesota/news/hand-recount-begins-monday-in-tight-minnesotas-1st-district-race/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d992748f4155",
+      "headline": "Kentucky Measles Outbreak Reaches 243 Cases, 26 Hospitalized, Largest Since 1991",
+      "summary": "Kentucky's Department for Public Health confirmed 14 new measles cases, bringing the 2026 total to 243 across 16 counties, with 26 hospitalizations. The vast majority of cases are in unvaccinated people, and officials call it the state's largest measles outbreak since 1991.",
+      "category": "health",
+      "severity": 3,
+      "lat": 38.2009,
+      "lon": -84.8733,
+      "locationName": "Frankfort, Kentucky, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-KY",
+      "sources": [
+        {
+          "url": "https://www.wkyt.com/2026/12/01/number-confirmed-measles-cases-kentucky-reaches-243/",
+          "domain": "wkyt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/measles-outbreaks-span-several-kentucky-115002730.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wbko.com/2026/11/24/number-confirmed-measles-cases-kentucky-reaches-229/",
+          "domain": "wbko.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
       "isBreaking": false
     },
     {
@@ -2639,6 +2616,170 @@
         }
       ],
       "trustScore": 51,
+      "firstSeen": "2026-11-30T15:28:52.576Z",
+      "lastUpdated": "2026-11-30T15:28:52.576Z",
+      "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a96e77af2600",
+      "headline": "Georgia House District 151 Runoff Could Widen Democrats' New, Narrow Majority",
+      "summary": "GOP incumbent Mike Cheokas and Democrat Ethan Wolfe faced a runoff for Georgia House District 151, the last undecided seat from November's elections that flipped the Georgia House to Democratic control for the first time since 2004. A Wolfe win would grow the Democrats' majority to 93 seats.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 32.0724,
+      "lon": -84.2327,
+      "locationName": "Americus, Georgia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-GA",
+      "sources": [
+        {
+          "url": "https://roughdraftatlanta.com/2026/12/01/georgia-house-district-151-runoff-democrats-majority/",
+          "domain": "roughdraftatlanta.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://georgiarecorder.com/2026/12/01/house-democrats-majority-in-georgia-could-depend-on-the-outcome-of-tuesdays-legislative-runoff/",
+          "domain": "georgiarecorder.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.gpb.org/news/2026/11/23/voters-head-the-polls-in-southwest-georgia-for-state-house-runoff",
+          "domain": "gpb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d3d0876deb5c",
+      "headline": "Louisiana Regulators Fast-Track Entergy's Multibillion-Dollar Gas Buildout for Meta Data Center Ahead of Dec. 16 Vote",
+      "summary": "The Louisiana Public Service Commission is on track to vote Dec 16 on Entergy's roughly $12.9-21 billion plan for seven new gas plants (5,000+ MW) and new transmission lines to power Meta's 'Hyperion' data center in Richland Parish. Costs have already risen sharply, fueling consumer-advocate opposition.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 30.4515,
+      "lon": -91.1871,
+      "locationName": "Baton Rouge, Louisiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-LA",
+      "sources": [
+        {
+          "url": "https://www.wwno.org/investigations/2026-11-19/entergys-meta-gas-plant-costs-soar-as-utility-seeks-approval-for-seven-more",
+          "domain": "wwno.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wbrz.com/news/public-service-commission-reviews-entergy-request-for-seven-gas-facilities-for-meta-data-center/",
+          "domain": "wbrz.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thelensnola.org/2026/08/18/meta-louisiana-data-center-ratepayer-costs/",
+          "domain": "thelensnola.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T15:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "29cf58e83cb2",
+      "headline": "North Carolina Budget-Correction Bill Becomes Law Without Governor Stein's Signature",
+      "summary": "A 62-page North Carolina budget-corrections bill took effect Nov. 30 without Gov. Josh Stein's signature after he said he would let it become law despite criticizing the GOP-led legislature. It allocates about $40 million for school transportation fuel, $31 million for the Film and Entertainment Grant Fund, Hurricane Helene recovery funds, and UNC System enrollment funding.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 35.7796,
+      "lon": -78.6382,
+      "locationName": "Raleigh, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
+      "sources": [
+        {
+          "url": "https://wcti12.com/news/local/nc-senate-bill-177-becomes-law-without-governor-steins-signature",
+          "domain": "wcti12.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ncpoliticalnews.com/news/stein-senate-bill-177-law-without-signature/",
+          "domain": "ncpoliticalnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thecentersquare.com/north_carolina/article_66b3c928-b17d-4c4b-9a5b-a84026a907ae.html",
+          "domain": "thecentersquare.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-11-30T15:28:52.576Z",
+      "lastUpdated": "2026-11-30T15:28:52.576Z",
+      "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "f4d10c33026f",
+      "headline": "St. Johns River Flooding Swamps More Than 500 Homes in Seminole County, Florida",
+      "summary": "Near-record St. Johns River levels have flooded more than 500 homes in Seminole County, Florida, with the St. Johns River Estates neighborhood seeing water up to four feet deep. The Sanford courthouse and sections of Seminole Boulevard were closed, and officials said the river may not crest until early December.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 28.8028,
+      "lon": -81.2731,
+      "locationName": "Sanford, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
+      "sources": [
+        {
+          "url": "https://www.wftv.com/news/local/seminole-county/seminole-county-issue-flood-update-rivers-near-record-levels/BRWPOBYPQZADNMFG4BGH4FWJNA/",
+          "domain": "wftv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://mynews13.com/fl/orlando/news/2026/11/25/residents-in-the-st-johns-river-estates-neighborhood-in-sanford-facing-flooding-concerns-as-water-levels-continue-to-rise",
+          "domain": "mynews13.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cfpublic.org/text/environment/2026-11-25/historic-flooding-damages-homes-closes-roads-seminole-county",
+          "domain": "cfpublic.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
       "firstSeen": "2026-11-30T15:28:52.576Z",
       "lastUpdated": "2026-11-30T15:28:52.576Z",
       "expiresAt": "2026-12-02T15:28:52.576Z",
@@ -2762,88 +2903,6 @@
       "isBreaking": false
     },
     {
-      "id": "29cf58e83cb2",
-      "headline": "North Carolina Budget-Correction Bill Becomes Law Without Governor Stein's Signature",
-      "summary": "A 62-page North Carolina budget-corrections bill took effect Nov. 30 without Gov. Josh Stein's signature after he said he would let it become law despite criticizing the GOP-led legislature. It allocates about $40 million for school transportation fuel, $31 million for the Film and Entertainment Grant Fund, Hurricane Helene recovery funds, and UNC System enrollment funding.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 35.7796,
-      "lon": -78.6382,
-      "locationName": "Raleigh, North Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NC",
-      "sources": [
-        {
-          "url": "https://wcti12.com/news/local/nc-senate-bill-177-becomes-law-without-governor-steins-signature",
-          "domain": "wcti12.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ncpoliticalnews.com/news/stein-senate-bill-177-law-without-signature/",
-          "domain": "ncpoliticalnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://thecentersquare.com/north_carolina/article_66b3c928-b17d-4c4b-9a5b-a84026a907ae.html",
-          "domain": "thecentersquare.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-02T15:28:52.576Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f4d10c33026f",
-      "headline": "St. Johns River Flooding Swamps More Than 500 Homes in Seminole County, Florida",
-      "summary": "Near-record St. Johns River levels have flooded more than 500 homes in Seminole County, Florida, with the St. Johns River Estates neighborhood seeing water up to four feet deep. The Sanford courthouse and sections of Seminole Boulevard were closed, and officials said the river may not crest until early December.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 28.8028,
-      "lon": -81.2731,
-      "locationName": "Sanford, Florida, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-FL",
-      "sources": [
-        {
-          "url": "https://www.wftv.com/news/local/seminole-county/seminole-county-issue-flood-update-rivers-near-record-levels/BRWPOBYPQZADNMFG4BGH4FWJNA/",
-          "domain": "wftv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://mynews13.com/fl/orlando/news/2026/11/25/residents-in-the-st-johns-river-estates-neighborhood-in-sanford-facing-flooding-concerns-as-water-levels-continue-to-rise",
-          "domain": "mynews13.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cfpublic.org/text/environment/2026-11-25/historic-flooding-damages-homes-closes-roads-seminole-county",
-          "domain": "cfpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-02T15:28:52.576Z",
-      "isBreaking": false
-    },
-    {
       "id": "aafa9e523a01",
       "headline": "Cairo Fuel Tanker Fire Death Toll Rises to 34",
       "summary": "The death toll from a fuel tanker fire on Cairo's Warraq Ring Road rose to 34, Egyptian health officials said, days after the November 25 blaze. Authorities are investigating the cause of the collision and resulting explosion.",
@@ -2869,38 +2928,6 @@
         }
       ],
       "trustScore": 47,
-      "firstSeen": "2026-11-30T15:42:06.694Z",
-      "lastUpdated": "2026-11-30T15:42:06.694Z",
-      "expiresAt": "2026-12-02T15:42:06.694Z",
-      "isBreaking": false
-    },
-    {
-      "id": "fa310c251221",
-      "headline": "South Korea Reports 'Triple Decline' in Output, Retail Sales and Investment",
-      "summary": "South Korea's industrial output, retail sales, and facility investment all fell in October, prompting President Lee to warn of a potential housing market crash. The government is preparing a buyback plan to stabilize the property sector.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 37.5665,
-      "lon": 126.978,
-      "locationName": "Seoul, South Korea",
-      "countryCode": "KR",
-      "sources": [
-        {
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869067",
-          "domain": "sbs.co.kr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10953657",
-          "domain": "koreaherald.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
       "firstSeen": "2026-11-30T15:42:06.694Z",
       "lastUpdated": "2026-11-30T15:42:06.694Z",
       "expiresAt": "2026-12-02T15:42:06.694Z",
@@ -2938,6 +2965,38 @@
       "firstSeen": "2026-11-30T15:28:52.576Z",
       "lastUpdated": "2026-11-30T15:28:52.576Z",
       "expiresAt": "2026-12-02T15:28:52.576Z",
+      "isBreaking": false
+    },
+    {
+      "id": "fa310c251221",
+      "headline": "South Korea Reports 'Triple Decline' in Output, Retail Sales and Investment",
+      "summary": "South Korea's industrial output, retail sales, and facility investment all fell in October, prompting President Lee to warn of a potential housing market crash. The government is preparing a buyback plan to stabilize the property sector.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 37.5665,
+      "lon": 126.978,
+      "locationName": "Seoul, South Korea",
+      "countryCode": "KR",
+      "sources": [
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869067",
+          "domain": "sbs.co.kr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10953657",
+          "domain": "koreaherald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-11-30T15:42:06.694Z",
+      "lastUpdated": "2026-11-30T15:42:06.694Z",
+      "expiresAt": "2026-12-02T15:42:06.694Z",
       "isBreaking": false
     },
     {
@@ -3547,6 +3606,126 @@
       "isBreaking": false
     },
     {
+      "id": "25195d908a4e",
+      "headline": "New Jersey Senate Panel Advances Bill to Route Tenants to Eviction-Prevention Aid Before Landlords Can File",
+      "summary": "The NJ Senate Community and Urban Affairs Committee advanced S391/A3481, which would let low-income tenants facing eviction access the state's Homelessness Prevention Program before landlords file. The bill also raises the eviction-filing fee from $50 to $125 for larger landlords.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 40.2206,
+      "lon": -74.7597,
+      "locationName": "Trenton, New Jersey, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NJ",
+      "sources": [
+        {
+          "url": "https://jerseyvindicator.org/2026/12/01/bill-would-help-tenants-in-nj-get-rental-assistance-before-facing-eviction-proceedings/",
+          "domain": "jerseyvindicator.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://jbiznews.com/nj-senate-panel-advances-bill-to-give-tenants-eviction-aid-before-landlords-file-and-raise-filing-fee-from-50-to-125/",
+          "domain": "jbiznews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://pub.njleg.gov/Bills/2026/A3500/3481_I1.HTM",
+          "domain": "njleg.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "253e4cd57acb",
+      "headline": "West Virginia Auditor Mark Hunt Pleads Not Guilty in Federal Corruption Case; Trial Set for February 2027",
+      "summary": "State Auditor Mark Hunt and two associates pleaded not guilty to federal theft-of-property and bank-fraud charges accusing Hunt of improperly transferring nine tax-deeded properties in Kanawha and Boone counties to a business associate. Hunt was released on $10,000 unsecured bond, remains state auditor, and trial is set for Feb. 2, 2027.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 38.3498,
+      "lon": -81.6326,
+      "locationName": "Charleston, West Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WV",
+      "sources": [
+        {
+          "url": "https://wvmetronews.com/2026/11/30/trial-date-set-for-february-2027-for-state-auditor-mark-hunt-associates-accused-in-fraud-corruption-scheme/",
+          "domain": "wvmetronews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wdtv.com/2026/11/30/wva-state-auditor-mark-hunt-pleads-not-guilty-federal-fraud-charges/",
+          "domain": "wdtv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.justice.gov/usao-sdwv/pr/federal-grand-jury-indicts-west-virginia-state-auditor-mark-hunt-and-office-employees",
+          "domain": "justice.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "dc79773bc2ec",
+      "headline": "Gov. Ferguson Moves to End Washington's Last Data Center Tax Break, Vows Toughest Regulations in Nation",
+      "summary": "Gov. Bob Ferguson announced he will propose eliminating Washington's last remaining data-center tax exemption in his 2027-2029 budget, projected to raise $25 million-plus per year. He also proposed new rules requiring data centers to cover their own power costs and meet strict water-use and transparency standards, among the strictest in the country.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 47.0379,
+      "lon": -122.9007,
+      "locationName": "Olympia, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://governor.wa.gov/news/2026/governor-ferguson-announces-plan-end-data-center-tax-breaks-establish-most-comprehensive-regulations",
+          "domain": "wa.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://washingtonstatestandard.com/2026/12/01/more-regulation-end-tax-breaks-wa-gov-and-lawmakers-target-data-centers/",
+          "domain": "washingtonstatestandard.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.geekwire.com/2026/wash-gov-ferguson-vows-most-comprehensive-data-center-regulations-in-the-country/",
+          "domain": "geekwire.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
       "id": "594357eb4a3c",
       "headline": "Bridgeport Mayor Unveils Plan to Boost State and City Funding for Public Schools",
       "summary": "Bridgeport Mayor Joe Ganim and city council leaders announced a funding package adding about $15 million in state Educational Cost Sharing aid, $10 million from the state's Mohegan-Pequot Fund, and extra city contributions for Bridgeport Public Schools. The plan follows sustained advocacy from students and educators over a nearly $400 million schools budget.",
@@ -3707,6 +3886,86 @@
       "isBreaking": false
     },
     {
+      "id": "787834b8599b",
+      "headline": "Nashville Judge Blocks Tennessee's Immigration-Status Checks in HIV/AIDS Program",
+      "summary": "A Nashville judge issued an injunction barring Tennessee from requiring proof of citizenship or legal immigration status for patients in the federally funded Ryan White HIV/AIDS program and the companion HOPWA housing program. The ruling extends an October emergency restraining order won by Nashville CARES.",
+      "category": "health",
+      "severity": 2,
+      "lat": 36.1627,
+      "lon": -86.7816,
+      "locationName": "Nashville, Tennessee, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TN",
+      "sources": [
+        {
+          "url": "https://tennesseelookout.com/2026/12/01/judge-blocks-immigration-checks-in-tennessee-hiv-program/",
+          "domain": "tennesseelookout.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/judge-blocks-immigration-checks-tennessee-105952097.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.timesfreepress.com/news/2026/oct/24/nashville-judge-temporarily-blocks-immigration/",
+          "domain": "timesfreepress.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b254d14be852",
+      "headline": "Oklahoma Reports First Pediatric Flu Death of Season as Tulsa Girl, 11, Dies of Flu-Linked Pneumonia",
+      "summary": "Natalie Truong, 11, of Tulsa died the night before Thanksgiving after flu progressed to pneumonia. The Oklahoma State Department of Health confirmed it as the state's first pediatric flu death of the 2026-27 season and placed influenza in a 'high-risk' category after reporting 6,099 cases and 126 hospitalizations since September.",
+      "category": "health",
+      "severity": 2,
+      "lat": 36.154,
+      "lon": -95.9928,
+      "locationName": "Tulsa, Oklahoma, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OK",
+      "sources": [
+        {
+          "url": "https://www.newson6.com/health/oklahoma-first-pediatric-flu-death-2026-2027",
+          "domain": "newson6.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news9.com/health/oklahoma-first-pediatric-flu-death-2026-2027",
+          "domain": "news9.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/oklahoma-reports-first-pediatric-flu-205616696.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
       "id": "2e5e480be106",
       "headline": "Utah Truck Driver Extradited to Wyoming on Homicide Charges in Deadly Tunnel Pileup",
       "summary": "Riaz Ahmad Noori, 26, of Midvale, Utah, was extradited and booked into the Sweetwater County, Wyoming jail on two counts of aggravated homicide by vehicle and aggravated assault. The charges stem from a 27-vehicle pileup in I-80's Green River tunnels on Feb. 14, 2025, that killed three people.",
@@ -3778,81 +4037,85 @@
       "isBreaking": false
     },
     {
-      "id": "5210355273c0",
-      "headline": "Intentional Homicides in São Paulo City Double Year-on-Year in October",
-      "summary": "Intentional homicides in São Paulo city rose 104% year-on-year in October, from 28 to 57 cases. Police are investigating 24 cases involving bodies found in public areas, having identified 10 suspects and arrested three, while ruling out a serial killer. Cumulative homicides for the year through October fell 6.6%, the lowest level since 2001.",
-      "category": "society",
+      "id": "65f3c38f4c5e",
+      "headline": "Missouri Governor Kehoe Proposes Income and Grocery Tax Cuts Amid $3 Billion Budget Gap",
+      "summary": "Gov. Mike Kehoe announced legislative priorities for 2027 including cutting Missouri's top income tax rate from 4.7% to 4.5% and eliminating the state's 1.225% grocery sales tax, even as the state faces a roughly $3 billion budget shortfall. Democratic lawmakers criticized the plan as unaffordable.",
+      "category": "economy",
       "severity": 2,
-      "lat": -23.55,
-      "lon": -46.63,
-      "locationName": "São Paulo, Brazil",
-      "countryCode": "BR",
+      "lat": 38.5767,
+      "lon": -92.1735,
+      "locationName": "Jefferson City, Missouri, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MO",
       "sources": [
         {
-          "url": "https://www.riotimesonline.com/sao-paulo-murders-double-in-october-2026/",
-          "domain": "riotimesonline.com",
+          "url": "https://missouriindependent.com/2026/12/01/missouri-governor-tax-cuts-budget/",
+          "domain": "missouriindependent.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://crimesite.com/en/br/homicidios-dolosos-sobem-104-em-outubro-em-sao-paulo-24-casos-investigados-56574924",
-          "domain": "crimesite.com",
+          "url": "https://www.stlpr.org/government-politics-issues/2026-12-01/missouri-governor-grocery-income-tax-cuts",
+          "domain": "stlpr.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.beloud.com/news/150086082",
-          "domain": "beloud.com",
+          "url": "https://www.kfvs12.com/2026/12/01/missouri-faces-3-billion-budget-shortfall-governor-outlines-tax-priorities/",
+          "domain": "kfvs12.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-01T06:08:21.919Z",
-      "lastUpdated": "2026-12-01T06:08:21.919Z",
-      "expiresAt": "2026-12-02T18:08:21.919Z",
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
       "isBreaking": false
     },
     {
-      "id": "47eab94ace92",
-      "headline": "South Korea School Stabbing Suspect Faces Murder Charge After Victim Dies",
-      "summary": "A 35-year-old former education official with a prior stalking case stabbed staff at a middle school in Sejong on November 30, 2026; a 43-year-old administrative worker died early the next morning and a health teacher was seriously injured. The suspect's charge has been upgraded to murder, and the education minister ordered a nationwide school safety review.",
-      "category": "society",
+      "id": "c911534ed675",
+      "headline": "Nevada Judicial Discipline Commission Permanently Bars Michele Fiore, Suspends Her Without Pay",
+      "summary": "Nevada's Commission on Judicial Discipline voted 7-0 to suspend Pahrump Justice of the Peace Michele Fiore without pay and permanently bar her from future judicial office. The commission cited an 'appearance of impropriety' from her 2024 federal wire-fraud conviction even after a 2025 Trump pardon; she plans to appeal to the state Supreme Court.",
+      "category": "politics",
       "severity": 2,
-      "lat": 36.48,
-      "lon": 127.289,
-      "locationName": "Sejong, South Korea",
-      "countryCode": "KR",
+      "lat": 36.2083,
+      "lon": -115.9839,
+      "locationName": "Pahrump, Nevada, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NV",
       "sources": [
         {
-          "url": "https://www.koreaherald.com/article/10955317",
-          "domain": "koreaherald.com",
+          "url": "https://www.reviewjournal.com/news/politics-and-government/nevada/michele-fiore-barred-from-future-judicial-office-in-nevada-board-decides-3920954/",
+          "domain": "reviewjournal.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871481",
-          "domain": "sbs.co.kr",
+          "url": "https://www.fox5vegas.com/2026/12/01/michele-fiore-suspended-without-pay-barred-serving-nevada-judge/",
+          "domain": "fox5vegas.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.koreajoongangdaily.com/korea/victim-of-sejong-school-knife-attack-dies-in-hospital-suspect-faces-murder-charge/12999040",
-          "domain": "koreajoongangdaily.com",
+          "url": "https://news3lv.com/news/local/nevada-judicial-commission-bars-michele-fiore-from-serving-as-judge",
+          "domain": "news3lv.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-01T06:08:21.919Z",
-      "lastUpdated": "2026-12-01T06:08:21.919Z",
-      "expiresAt": "2026-12-02T18:08:21.919Z",
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
       "isBreaking": false
     },
     {
@@ -4143,6 +4406,84 @@
       "isBreaking": false
     },
     {
+      "id": "5210355273c0",
+      "headline": "Intentional Homicides in São Paulo City Double Year-on-Year in October",
+      "summary": "Intentional homicides in São Paulo city rose 104% year-on-year in October, from 28 to 57 cases. Police are investigating 24 cases involving bodies found in public areas, having identified 10 suspects and arrested three, while ruling out a serial killer. Cumulative homicides for the year through October fell 6.6%, the lowest level since 2001.",
+      "category": "society",
+      "severity": 2,
+      "lat": -23.55,
+      "lon": -46.63,
+      "locationName": "São Paulo, Brazil",
+      "countryCode": "BR",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/sao-paulo-murders-double-in-october-2026/",
+          "domain": "riotimesonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://crimesite.com/en/br/homicidios-dolosos-sobem-104-em-outubro-em-sao-paulo-24-casos-investigados-56574924",
+          "domain": "crimesite.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.beloud.com/news/150086082",
+          "domain": "beloud.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-01T06:08:21.919Z",
+      "lastUpdated": "2026-12-01T06:08:21.919Z",
+      "expiresAt": "2026-12-02T18:08:21.919Z",
+      "isBreaking": false
+    },
+    {
+      "id": "47eab94ace92",
+      "headline": "South Korea School Stabbing Suspect Faces Murder Charge After Victim Dies",
+      "summary": "A 35-year-old former education official with a prior stalking case stabbed staff at a middle school in Sejong on November 30, 2026; a 43-year-old administrative worker died early the next morning and a health teacher was seriously injured. The suspect's charge has been upgraded to murder, and the education minister ordered a nationwide school safety review.",
+      "category": "society",
+      "severity": 2,
+      "lat": 36.48,
+      "lon": 127.289,
+      "locationName": "Sejong, South Korea",
+      "countryCode": "KR",
+      "sources": [
+        {
+          "url": "https://www.koreaherald.com/article/10955317",
+          "domain": "koreaherald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871481",
+          "domain": "sbs.co.kr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/korea/victim-of-sejong-school-knife-attack-dies-in-hospital-suspect-faces-murder-charge/12999040",
+          "domain": "koreajoongangdaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-01T06:08:21.919Z",
+      "lastUpdated": "2026-12-01T06:08:21.919Z",
+      "expiresAt": "2026-12-02T18:08:21.919Z",
+      "isBreaking": false
+    },
+    {
       "id": "6652032e34c3",
       "headline": "Argentina's Senate Unanimously Bans Online Gambling Advertising",
       "summary": "Argentina's Senate voted 72-0 to ban advertising for online betting platforms, including in football stadiums and on social media, after years of delay. The law responds to concerns over rising gambling addiction, particularly among young people.",
@@ -4171,6 +4512,74 @@
       "firstSeen": "2026-11-30T15:42:06.694Z",
       "lastUpdated": "2026-11-30T15:42:06.694Z",
       "expiresAt": "2026-12-02T03:42:06.694Z",
+      "isBreaking": false
+    },
+    {
+      "id": "42e5ecb4a1b6",
+      "headline": "Maine Children's Alliance Report Finds Steep Declines in Child Reading, Health Coverage and Food Security",
+      "summary": "A new Maine Children's Alliance report finds Maine has the highest childhood food insecurity and lowest 4th-grade reading proficiency in New England, more than 10,000 uninsured children, and a 41% rise since 2024 in children sent to residential behavioral-health treatment. It builds on national Kids Count data showing Maine's child well-being rank fell to 21st, its steepest decline since 2019.",
+      "category": "society",
+      "severity": 2,
+      "lat": 44.3106,
+      "lon": -69.7795,
+      "locationName": "Augusta, Maine, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ME",
+      "sources": [
+        {
+          "url": "https://www.centralmaine.com/2026/12/01/report-child-well-being-declines-in-maine-tied-to-health-education/",
+          "domain": "centralmaine.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.mainepublic.org/health/2026-11-30/new-report-on-child-wellbeing-finds-maine-has-highest-food-insecurity-lowest-reading-proficiency-in-region",
+          "domain": "mainepublic.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
+      "isBreaking": false
+    },
+    {
+      "id": "168be409f75c",
+      "headline": "Vermont State Employees Ordered Back to Office Three Days a Week Starting Jan. 10, 2027",
+      "summary": "Gov. Phil Scott's administration confirmed that all roughly 6,000 unionized state employees must return to in-person work at least three days a week starting Jan. 10, 2027, voiding existing remote-work agreements. The move follows a yearlong legal fight the state won at the Vermont Supreme Court in September.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 44.2601,
+      "lon": -72.5754,
+      "locationName": "Montpelier, Vermont, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VT",
+      "sources": [
+        {
+          "url": "https://vnews.com/2026/12/01/vermont-employees-return-in-person/",
+          "domain": "vnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.benningtonbanner.com/statenews/after-yearlong-dispute-vermont-state-employees-required-to-return-to-the-office-in-january/5686201",
+          "domain": "benningtonbanner.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-01T15:26:03.007Z",
+      "lastUpdated": "2026-12-01T15:26:03.007Z",
+      "expiresAt": "2026-12-03T03:26:03.007Z",
       "isBreaking": false
     },
     {
@@ -4335,74 +4744,6 @@
       "isBreaking": false
     },
     {
-      "id": "53324d16bc9f",
-      "headline": "Emails Reveal Flock Safety's Close Outreach to Connecticut Police Amid Camera Backlash",
-      "summary": "Newly reported emails show license-plate-reader company Flock Safety maintained sustained outreach to Connecticut police departments, including gifts and messaging coaching, as towns like Manchester, Windsor and Killingworth moved to remove the cameras amid privacy protests. The ACLU of Connecticut called the company's involvement 'concerning.'",
-      "category": "society",
-      "severity": 2,
-      "lat": 41.7658,
-      "lon": -72.6734,
-      "locationName": "Hartford, Connecticut, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CT",
-      "sources": [
-        {
-          "url": "https://ctmirror.org/2026/11/30/emails-show-flock-stayed-close-to-ct-police-as-camera-backlash-grew/",
-          "domain": "ctmirror.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ctpublic.org/news/investigative/2026-11-30/flock-stayed-close-to-ct-police-as-camera-backlash-grew",
-          "domain": "ctpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-02T03:28:52.576Z",
-      "isBreaking": false
-    },
-    {
-      "id": "878b1324ffba",
-      "headline": "New Hampshire and Vermont Debate Nuclear Power's Future Amid Plant Expiration, SMR Talk",
-      "summary": "New England officials are weighing the region's nuclear future: New Hampshire's Seabrook Station, licensed through 2050, is seen as a candidate for expansion, while Vermont's public service commissioner floated a small modular reactor at the former Vermont Yankee site in Vernon, estimated 7-8 years away. Anti-nuclear advocates renewed opposition.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 42.8995,
-      "lon": -70.8614,
-      "locationName": "Seabrook, New Hampshire, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NH",
-      "sources": [
-        {
-          "url": "https://www.concordmonitor.com/2026/11/30/nuclear-new-hampshire-what-happens-when-a-power-plant-reaches-its-expiration-date/",
-          "domain": "concordmonitor.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://vtdigger.org/2026/10/22/could-nuclear-power-return-to-vernon/",
-          "domain": "vtdigger.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-02T03:28:52.576Z",
-      "isBreaking": false
-    },
-    {
       "id": "2ed88129811f",
       "headline": "Peru's Chamber of Deputies Grants Fujimori Temporary Decree Powers on Security, El Niño",
       "summary": "Peru's Chamber of Deputies voted 66-34 to grant President Fujimori 90 days of decree powers covering security and El Niño response, approving 20 of 66 proposed items; the measure now goes to the Senate. Separately, regional runoff elections have been confirmed for December 6 in 15 regions. Note: reporting on this story currently relies on a single outlet.",
@@ -4425,46 +4766,6 @@
       "firstSeen": "2026-12-01T06:08:21.919Z",
       "lastUpdated": "2026-12-01T06:08:21.919Z",
       "expiresAt": "2026-12-02T18:08:21.919Z",
-      "isBreaking": false
-    },
-    {
-      "id": "e2dec9bad411",
-      "headline": "Wind Advisory Knocks Out Power to Over 10,000 in Southeast Louisiana",
-      "summary": "A wind advisory for southeast Louisiana and southern Mississippi was in effect Nov. 29 with gusts up to 40 mph, leading to more than 10,000 Louisiana customers losing power. Entergy reported the largest share of the outages.",
-      "category": "disaster",
-      "severity": 1,
-      "lat": 30.4515,
-      "lon": -91.1871,
-      "locationName": "Baton Rouge, Louisiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-LA",
-      "sources": [
-        {
-          "url": "https://www.kalb.com/2026/11/29/power-outages-central-louisiana-nov-29/",
-          "domain": "kalb.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wisevoter.com/world/us/la/2026/11/29/louisiana-power-outages-central-parishes-november-29",
-          "domain": "wisevoter.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/strong-winds-affect-southeast-louisiana-130221764.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-01T15:28:52.576Z",
       "isBreaking": false
     },
     {
@@ -4536,59 +4837,18 @@
       "lastUpdated": "2026-12-01T06:08:21.919Z",
       "expiresAt": "2026-12-02T06:08:21.919Z",
       "isBreaking": false
-    },
-    {
-      "id": "b67b5ee716f0",
-      "headline": "Vandalism Spree Prompts Two Minnesota Police Agencies to Hide License-Plate Camera Locations",
-      "summary": "Of nearly 90 Minnesota law enforcement agencies that report Flock automated license-plate-reader camera locations to the state, Edina Police and the Crow Wing County Sheriff's Office withheld theirs after repeated vandalism. Edina removed its 34 camera locations in August, and Crow Wing County reported cut wires on some of its 11 cameras.",
-      "category": "society",
-      "severity": 1,
-      "lat": 44.8897,
-      "lon": -93.3499,
-      "locationName": "Edina, Minnesota, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MN",
-      "sources": [
-        {
-          "url": "https://www.startribune.com/minnesota-reveals-flock-camera-locations-except-in-these-two-places/601919006",
-          "domain": "startribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.fox9.com/news/edina-plymouth-among-minnesota-cities-hit-license-plate-camera-vandalism",
-          "domain": "fox9.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://kstp.com/kstp-news/top-news/some-minnesota-police-departments-hide-locations-of-flock-cameras-citing-security-concerns/",
-          "domain": "kstp.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-11-30T15:28:52.576Z",
-      "lastUpdated": "2026-11-30T15:28:52.576Z",
-      "expiresAt": "2026-12-01T15:28:52.576Z",
-      "isBreaking": false
     }
   ],
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 98,
-    "carried": 45,
-    "updated": 29,
-    "expired": 10,
+    "multiSource": 106,
+    "carried": 89,
+    "updated": 1,
+    "expired": 9,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 7.67,
-    "budgetUsd": 12
+    "costUsd": 4.4,
+    "budgetUsd": 8
   }
 }
