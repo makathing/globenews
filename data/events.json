@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:10:52.435Z",
+  "generatedAt": "2026-12-10T15:25:54.348Z",
   "mode": "daily",
   "events": [
     {
@@ -1016,44 +1016,124 @@
       "isBreaking": false
     },
     {
-      "id": "1c96742b06de",
-      "headline": "Wisconsin Measles Outbreak Reaches Fourth Death as Infant Dies of Congenital Measles",
-      "summary": "Wisconsin health officials confirmed a Grant County infant died of congenital measles, the outbreak's fourth death and reportedly the first congenital-measles death reported nationally in decades. As of Dec 1 the state had 1,141 confirmed cases and 26 hospitalizations across 28 counties since August 2026, with 99.2% of cases among the unvaccinated; the CDC is assisting the response.",
+      "id": "77e04894a2f3",
+      "headline": "New York Measles Outbreak Grows to 365 Cases Statewide, Second Child Dies",
+      "summary": "New York's Department of Health reported 365 confirmed measles cases statewide, with 53 hospitalizations and Seneca County accounting for about 159 cases. A second unvaccinated child has died from the disease. Gov. Hochul extended the state's disaster emergency and expanded MMR-vaccination authority to midwives.",
       "category": "health",
       "severity": 4,
-      "lat": 43.0731,
-      "lon": -89.4012,
-      "locationName": "Madison, Wisconsin, USA",
+      "lat": 42.6526,
+      "lon": -73.7562,
+      "locationName": "Albany, New York, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-WI",
+      "subdivision": "US-NY",
       "sources": [
         {
-          "url": "https://www.wpr.org/news/infant-dies-congenital-measles-growing-wisconsin-outbreak",
-          "domain": "wpr.org",
+          "url": "https://www.medicaldaily.com/new-york-measles-cases-emergency-mmr-vaccination-482179",
+          "domain": "medicaldaily.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://wisconsinwatch.org/2026/12/wisconsin-infant-dies-congenital-measles-growing-outbreak-grant-county/",
-          "domain": "wisconsinwatch.org",
+          "url": "https://wset.com/news/nation-world/second-child-in-new-york-state-dies-from-measles-outbreak",
+          "domain": "wset.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.ibtimes.com.au/wisconsin-measles-outbreak-exceeds-1100-cases-1879790",
-          "domain": "ibtimes.com.au",
+          "url": "https://www.upi.com/Top_News/US/2026/12/04/ny-measles-outbreak-death/1241796429046",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-14T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "70671a8b8867",
+      "headline": "EF3 Tornado Devastates Siloam Springs, Arkansas; Governor Declares State of Emergency",
+      "summary": "An EF3 tornado with winds of 136-165 mph struck Siloam Springs on December 6, damaging or destroying more than 200 structures and injuring 36 people. Gov. Sarah Huckabee Sanders declared a state of emergency, toured the damage on December 9, and authorized $250,000 in disaster funding.",
+      "category": "disaster",
+      "severity": 4,
+      "lat": 36.1881,
+      "lon": -94.5405,
+      "locationName": "Siloam Springs, Arkansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AR",
+      "sources": [
+        {
+          "url": "https://arkansasadvocate.com/2026/12/06/arkansas-governor-declares-emergency-after-siloam-springs-tornado-storms/",
+          "domain": "arkansasadvocate.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.accuweather.com/en/severe-weather/arkansas-ef3-tornado-damages-more-than-200-buildings-injures-dozens/1969793",
+          "domain": "accuweather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.upi.com/Top_News/US/2026/12/06/arkansas-tornado-severe-weather/4041796583489",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-14T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "aa3067cfe1e4",
+      "headline": "Southern California's Largest Water Agency Votes to Cut Colorado River Use by Half Through 2028",
+      "summary": "The Metropolitan Water District's board voted to forgo up to 818,000 acre-feet of Colorado River deliveries in 2027-2028, absorbing about 90% of California's share of a Lower Basin cut deal with Arizona and Nevada. The Imperial and Palo Verde irrigation districts did not join the agreement.",
+      "category": "climate",
+      "severity": 4,
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "locationName": "Los Angeles, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://wisevoter.com/world/us/ca/2026/12/09/metropolitan-water-district-colorado-river-cuts",
+          "domain": "wisevoter.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.archyde.com/metropolitan-water-district-approves-draft-colorado-river-deal-with-arizona-nevada-to-meet-federal-deadline/",
+          "domain": "archyde.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://bytewire.news/metropolitan-water-district-board-votes-to-absorb-90-of-californias-colorado-river-cut/",
+          "domain": "bytewire.news",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-06T15:24:53.018Z",
-      "lastUpdated": "2026-12-06T15:24:53.018Z",
-      "expiresAt": "2026-12-10T15:24:53.018Z",
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-14T15:25:54.348Z",
       "isBreaking": false
     },
     {
@@ -1278,78 +1358,6 @@
       "firstSeen": "2026-12-07T06:07:31.335Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "107f27801d36",
-      "headline": "ICE Lodges Detainer in Minnesota Police Chief's Killing as Incoming DFL Trifecta Vows Gun Law Push",
-      "summary": "ICE lodged an immigration detainer Dec. 7 against Jesdel Nicholas-Rodriguez, charged in the fatal shooting of an off-duty Minneapolis-area police chief. Incoming Senate Majority Leader Erin Murphy said gun-safety legislation will be an early priority for Minnesota's incoming Democratic trifecta under Gov.-elect Amy Klobuchar.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 44.9778,
-      "lon": -93.265,
-      "locationName": "Minneapolis, Minnesota, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MN",
-      "sources": [
-        {
-          "url": "https://www.dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota",
-          "domain": "dhs.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.fox9.com/news/elko-new-market-police-chief-shooting-latest-dec-7-2026",
-          "domain": "fox9.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cbsnews.com/minnesota/news/minnesota-republicans-democrats-priorities-2026-legislative-session/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.mprnews.org/story/2026/12/04/off-duty-officer-wounded-shooting-in-south-minneapolis",
-          "domain": "mprnews.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.axios.com/local/twin-cities/2026/12/04/elko-new-market-police-chief-craig-bell-killed-outside-minneapolis-home",
-          "domain": "axios.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/two-custody-minnesota-police-chief-234038987.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://kstp.com/kstp-news/top-news/off-duty-elko-new-market-police-chief-dead-after-minneapolis-shooting-shelter-in-place-lifted/",
-          "domain": "kstp.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.startribune.com/slaying-of-small-town-police-chief-outside-his-minneapolis-home-rattles-the-state/601936884",
-          "domain": "startribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 80,
-      "firstSeen": "2026-12-05T15:24:33.672Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
       "isBreaking": false
     },
     {
@@ -1739,81 +1747,6 @@
       "isBreaking": false
     },
     {
-      "id": "dde9f7e7081e",
-      "headline": "Northeast Windstorm Hits New York Hardest, Leaves ~178,000 Without Power",
-      "summary": "An overnight windstorm Dec. 6-7 with gusts up to 55 mph knocked out power to roughly 178,000 customers from Pennsylvania to New England, with New York hit hardest at more than 60,000 outages. National Grid and NYSEG reported tens of thousands of outages in the Catskills and Southern Tier, and the storm disrupted flights at Boston Logan and LaGuardia airports.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 42.6526,
-      "lon": -73.7562,
-      "locationName": "Albany, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.wbng.com/2026/12/07/thousands-without-power-after-overnight-storm-brings-strong-winds-southern-tier/",
-          "domain": "wbng.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://13wham.com/news/local/crews-brought-in-from-out-of-state-as-wind-damage-complicates-power-restoration-in-ny-national-grid-rge-nyseg-power-outage-downed-trees-power-lines-utilities",
-          "domain": "13wham.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://rollingout.com/2026/12/07/flight-delay-power-outage-grip-northeast/",
-          "domain": "rollingout.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wwnytv.com/2026/12/07/strong-winds-knocked-out-power-toppled-trees-overnight/",
-          "domain": "wwnytv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/flight-delays-power-outage-map-235145167.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://turnto10.com/news/local/hundreds-of-rhode-island-energy-customers-lose-power-during-the-storm",
-          "domain": "turnto10.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wpri.com/weather/severe-weather/new-bedford-hurricane-barrier-closes-due-to-weather/",
-          "domain": "wpri.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://patch.com/rhode-island/across-ri/rhode-island-flood-advisory",
-          "domain": "patch.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 66,
-      "firstSeen": "2026-12-07T15:25:57.395Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
       "id": "d7d8a5fc3ff2",
       "headline": "US Supreme Court Hears Arguments on Trump's Third-Country Deportation Policy",
       "summary": "The Supreme Court heard oral arguments December 9 in DHS v. D.V.D. over the Trump administration's practice of deporting migrants to third countries, affecting roughly 30,000 people. A ruling is expected by June.",
@@ -2028,97 +1961,81 @@
       "isBreaking": false
     },
     {
-      "id": "42100ae737ad",
-      "headline": "Louisiana Remains No. 1 in US for Flu Activity as Season Death Toll Rises to 10",
-      "summary": "Louisiana has led the nation in flu activity for six straight weeks, and the state health department now reports 10 flu deaths this season, up from six, including a confirmed pediatric death. Hospitalizations continue to rise statewide.",
-      "category": "health",
+      "id": "aee4cd8ef640",
+      "headline": "Fatal Shooting at Normandale Community College Leaves Man Dead, Juvenile in Custody",
+      "summary": "A man was fatally shot in the neck in a parking lot at Normandale Community College on Wednesday night and died at the scene. A juvenile male later surrendered to police and is now in custody.",
+      "category": "society",
       "severity": 3,
-      "lat": 30.4515,
-      "lon": -91.1871,
-      "locationName": "Baton Rouge, Louisiana, USA",
+      "lat": 44.8408,
+      "lon": -93.2983,
+      "locationName": "Bloomington, Minnesota, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-LA",
+      "subdivision": "US-MN",
       "sources": [
         {
-          "url": "https://lailluminator.com/2026/12/01/louisiana-still-first-in-nation-for-flu-rate-10-deaths-in-state-blamed-on-virus/",
-          "domain": "lailluminator.com",
+          "url": "https://www.cbsnews.com/minnesota/news/bloomington-police-investigate-fatal-shooting-at-normandale-community-college/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.fox9.com/news/normandale-bloomington-fatal-shooting-dec-9-2026",
+          "domain": "fox9.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://ldh.la.gov/assets/docs/SurveillanceReports/InfluenzaSurveillance/Weekly25_26/2552.pdf",
-          "domain": "la.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/louisiana-still-first-nation-flu-165043697.html",
+          "url": "https://www.yahoo.com/news/articles/man-dead-teen-arrested-shooting-034051639.html",
           "domain": "yahoo.com",
           "reliability": 60,
           "bias": "center"
         }
       ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
+      "trustScore": 64,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
       "isBreaking": false
     },
     {
-      "id": "39e68f245d60",
-      "headline": "Jonathan Kreiss-Tomkins Sworn In as Alaska's Youngest-Ever Governor, Finalizes Cabinet",
-      "summary": "Jonathan Kreiss-Tomkins, 37, was inaugurated Dec. 7 in Sitka as Alaska's youngest-ever governor and first Democratic governor since 1998. His \"blended\" cabinet retains five Dunleavy-era appointees alongside new picks finalized days before taking office, shaping how a threatened purge of the AIDEA board over the Ambler Road dispute proceeds.",
-      "category": "politics",
+      "id": "d5a67f35b948",
+      "headline": "About 800 Michigan Auto-Supply Jobs Cut as Four Plants Shut or Shrink",
+      "summary": "WARN notices filed in Michigan show roughly 806 layoffs across four auto-supplier facilities: Dakkota Integrated Systems in Detroit and near Lansing, Autokiniton/Euclid Manufacturing, Detroit Chassis on Lynch Road, and ADAC Automotive in Ionia County. The cuts are scheduled to run from December 2026 through mid-2027.",
+      "category": "economy",
       "severity": 3,
-      "lat": 64,
-      "lon": -152,
-      "locationName": "Sitka, Alaska, USA",
+      "lat": 42.3314,
+      "lon": -83.0458,
+      "locationName": "Detroit, Michigan, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-AK",
+      "subdivision": "US-MI",
       "sources": [
         {
-          "url": "https://www.adn.com/politics/2026/12/06/gov-elect-kreiss-tomkins-names-final-commissioner-picks-as-he-prepares-to-take-office/",
-          "domain": "adn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://www.cbsnews.com/detroit/news/michigan-automotive-layoffs-detroit-lansing-warn-act/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
         },
         {
-          "url": "https://alaskapublic.org/news/politics/alaska-legislature/2026-12-01/alaska-gov-elect-kreiss-tomkins-continues-rollout-of-cabinet-appointments",
-          "domain": "alaskapublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://finance.yahoo.com/economy/articles/stack-11-michigan-layoff-notices-020000125.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
         },
         {
-          "url": "https://www.ktoo.org/2026/12/07/watch-live-alaska-gubernatorial-inauguration-in-sitka/",
-          "domain": "ktoo.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://alaskabeacon.com/2026/12/04/in-last-act-departing-aidea-managers-decline-to-advance-arctic-refuge-oil-development/",
-          "domain": "alaskabeacon.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://thealaskastory.com/there-go-the-jobs-kreiss-tomkins-to-replace-all-five-public-members-of-aidea-board/",
-          "domain": "thealaskastory.com",
+          "url": "https://www.cbtnews.com/nearly-800-michigan-layoffs/",
+          "domain": "cbtnews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-06T15:24:53.018Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
+      "trustScore": 64,
+      "firstSeen": "2026-12-09T15:25:06.381Z",
+      "lastUpdated": "2026-12-09T15:25:06.381Z",
+      "expiresAt": "2026-12-11T15:25:06.381Z",
       "isBreaking": false
     },
     {
@@ -2196,39 +2113,78 @@
       "isBreaking": false
     },
     {
-      "id": "d5a67f35b948",
-      "headline": "About 800 Michigan Auto-Supply Jobs Cut as Four Plants Shut or Shrink",
-      "summary": "WARN notices filed in Michigan show roughly 806 layoffs across four auto-supplier facilities: Dakkota Integrated Systems in Detroit and near Lansing, Autokiniton/Euclid Manufacturing, Detroit Chassis on Lynch Road, and ADAC Automotive in Ionia County. The cuts are scheduled to run from December 2026 through mid-2027.",
-      "category": "economy",
+      "id": "acb89dc82280",
+      "headline": "Mississippi Legislature Reviews New Redistricting Maps in Second Special Session",
+      "summary": "Gov. Tate Reeves convened a second special legislative session on December 9 to redraw Mississippi's state House and Senate maps ahead of the 2027 elections. Republicans say the new maps are more compact, while critics warn the mid-decade redraw could dilute Black voters' influence.",
+      "category": "politics",
       "severity": 3,
-      "lat": 42.3314,
-      "lon": -83.0458,
-      "locationName": "Detroit, Michigan, USA",
+      "lat": 32.2988,
+      "lon": -90.1848,
+      "locationName": "Jackson, Mississippi, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-MI",
+      "subdivision": "US-MS",
       "sources": [
         {
-          "url": "https://www.cbsnews.com/detroit/news/michigan-automotive-layoffs-detroit-lansing-warn-act/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://finance.yahoo.com/economy/articles/stack-11-michigan-layoff-notices-020000125.html",
+          "url": "https://www.yahoo.com/news/politics/articles/ms-legislature-redraw-house-senate-195015254.html",
           "domain": "yahoo.com",
           "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://www.cbtnews.com/nearly-800-michigan-layoffs/",
-          "domain": "cbtnews.com",
+          "url": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        },
+        {
+          "url": "https://mississippitoday.org/2026/12/09/redistricting-mississippi-legislature-republicans/",
+          "domain": "mississippitoday.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 64,
+      "trustScore": 63,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a838730959a2",
+      "headline": "Hochul Expands National Guard to 35 More NYC Subway Stations After Fatal Beating of Chef",
+      "summary": "New York City chef Liang Jie Cai, 42, died days after being beaten by three minors on a Brooklyn subway platform. Gov. Kathy Hochul responded by expanding National Guard deployment to 35 additional subway stations, bringing the total above 200, while the NYPD added 100 extra officers daily to patrols.",
+      "category": "society",
+      "severity": 3,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationName": "New York City, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/nation/2026/12/08/100-more-police-officers-patrol-ny-subway-after-man-beaten-death/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+          "domain": "fox5ny.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 61,
       "firstSeen": "2026-12-09T15:25:06.381Z",
       "lastUpdated": "2026-12-09T15:25:06.381Z",
       "expiresAt": "2026-12-11T15:25:06.381Z",
@@ -2292,92 +2248,6 @@
       "firstSeen": "2026-12-09T06:08:55.341Z",
       "lastUpdated": "2026-12-09T06:08:55.341Z",
       "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "a838730959a2",
-      "headline": "Hochul Expands National Guard to 35 More NYC Subway Stations After Fatal Beating of Chef",
-      "summary": "New York City chef Liang Jie Cai, 42, died days after being beaten by three minors on a Brooklyn subway platform. Gov. Kathy Hochul responded by expanding National Guard deployment to 35 additional subway stations, bringing the total above 200, while the NYPD added 100 extra officers daily to patrols.",
-      "category": "society",
-      "severity": 3,
-      "lat": 40.7128,
-      "lon": -74.006,
-      "locationName": "New York City, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/12/08/100-more-police-officers-patrol-ny-subway-after-man-beaten-death/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
-          "domain": "fox5ny.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T15:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "ddde7cb0e240",
-      "headline": "More Than 267 Animals Killed in Levee-Breach Flooding at Ventura County Ranch",
-      "summary": "Ventura County Animal Services confirmed at least 267 animals died when a levee breached near South Lewis Road during a Dec. 1 Southern California storm, flooding the Grand Topham Ranch, which housed about 1,772 animals. Camarillo received 4.74 inches of rain, and officials say the death toll could rise.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 34.2164,
-      "lon": -118.9449,
-      "locationName": "Camarillo, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://ktla.com/news/california/hundreds-animals-dead-ventura-county/",
-          "domain": "ktla.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/200-animals-found-dead-after-storm-hits-camarillo/3978015/",
-          "domain": "nbclosangeles.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc7.com/post/more-260-animals-killed-flooding-hits-grand-topham-ranch-camarillo/20112767/",
-          "domain": "abc7.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/more-than-260-animals-found-dead-camarillo-property-flooding-south-lewis-road/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
       "isBreaking": false
     },
     {
@@ -2460,53 +2330,6 @@
       "firstSeen": "2026-12-07T06:07:31.335Z",
       "lastUpdated": "2026-12-09T06:08:55.341Z",
       "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "57bd626fca60",
-      "headline": "Arkansas Supreme Court Suspends Licenses of Attorneys Whose Bar Exam Scores Were Altered",
-      "summary": "The Arkansas Supreme Court ruled that 82 bar exam scores were improperly raised to passing between 2020 and 2025, implicating former employee Nancie Givens, who was arrested Nov. 5 on 65 counts of records tampering. Affected attorneys, including Chief Justice Karen Baker's son, had their licenses suspended and must retake the exam or challenge the ruling.",
-      "category": "society",
-      "severity": 3,
-      "lat": 34.7465,
-      "lon": -92.2896,
-      "locationName": "Little Rock, Arkansas, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AR",
-      "sources": [
-        {
-          "url": "https://arkansasadvocate.com/2026/12/07/arkansas-court-suspends-licenses-of-attorneys-whose-bar-scores-were-altered/",
-          "domain": "arkansasadvocate.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://katv.com/news/local/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-raised-to-passing",
-          "domain": "katv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://news.bloomberglaw.com/business-and-practice/arkansas-chief-justices-son-falsely-given-passing-bar-score",
-          "domain": "bloomberglaw.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/us/articles/2026-12-07/arkansas-will-suspend-attorneys-whose-bar-exam-scores-were-manipulated-in-a-grade-changing-scandal",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 60,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
       "isBreaking": false
     },
     {
@@ -2767,83 +2590,83 @@
       "isBreaking": false
     },
     {
-      "id": "a39afdfdd7a5",
-      "headline": "Broward County Schools Tally $18 Million in Damage From November Flooding",
-      "summary": "Broward County Public Schools estimates $18 million in damage from historic November flooding that significantly damaged 12 to 14 campuses and forced a three-day closure. The district is coordinating claims with insurers and FEMA.",
-      "category": "disaster",
+      "id": "774963e4a925",
+      "headline": "Trump Administration Suspends Federal Funding for California Coastal Management Program",
+      "summary": "NOAA found California's coastal management program out of compliance, citing its opposition to offshore drilling, penalties against Sable Offshore, and a settlement involving a SpaceX-linked commissioner, and suspended about $3.2 million in annual federal funding. California officials fear the program could be decertified as early as January.",
+      "category": "politics",
       "severity": 3,
-      "lat": 26.1224,
-      "lon": -80.1373,
-      "locationName": "Fort Lauderdale, Florida, USA",
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-FL",
+      "subdivision": "US-CA",
       "sources": [
         {
-          "url": "https://cbs12.com/news/local/broward-schools-tally-an-estimated-18-million-damage-historic-november-flooding-12-schools-significantly-damaged-boulevard-heights-elementary-collins-elementary-federal-emergency-agency-florida-news",
-          "domain": "cbs12.com",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-says-california-coastal-agency-biased-against-spacex-oil-suspends-funding",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://keyt.com/news/california/2026/12/09/trump-administration-halts-all-future-federal-funding-for-californias-coastal-management-program-wednesday/",
+          "domain": "keyt.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.cbsnews.com/miami/news/bcps-public-schools-flooding-operations-11-28-2026/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://focalnews.org/miami-fl/local/broward-county-schools-to-reopen-monday-after-flood-damage-at-14-campuses",
-          "domain": "focalnews.org",
+          "url": "https://gvwire.com/2026/12/09/us-says-california-coastal-agency-biased-against-spacex-oil-suspends-funding/",
+          "domain": "gvwire.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
+      "trustScore": 53,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
       "isBreaking": false
     },
     {
-      "id": "8fded82bcd23",
-      "headline": "Texas Governor-Elect Gina Hinojosa Vows ERCOT Overhaul, Electricity Rate Freeze Ahead of Winter",
-      "summary": "Incoming Gov. Gina Hinojosa said she will direct ERCOT to prioritize grid reliability and financial relief and pledged to freeze residential electricity rates once in office in January. ERCOT's winter outlook shows about a 3% chance of an energy emergency alert, and analysts note rates are largely set by private retail providers rather than the governor.",
-      "category": "politics",
+      "id": "ba4766e76dee",
+      "headline": "Minnesota Health Officials Warn of Measles Exposure at Mall of America",
+      "summary": "Minnesota health officials confirmed an infectious measles case was present at the Mall of America on November 25, the day before Thanksgiving. The state's 2026 measles outbreak has reached 245 cases, its highest total in 36 years, with about 99% of cases in unvaccinated people.",
+      "category": "health",
       "severity": 3,
-      "lat": 30.2672,
-      "lon": -97.7431,
-      "locationName": "Austin, Texas, USA",
+      "lat": 44.8548,
+      "lon": -93.2422,
+      "locationName": "Bloomington, Minnesota, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-TX",
+      "subdivision": "US-MN",
       "sources": [
         {
-          "url": "https://www.yahoo.com/news/us/articles/gina-hinojosa-puts-ercot-notice-110000899.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.marfapublicradio.org/news/2026-11-23/gov-elect-gina-hinojosa-promised-to-freeze-electric-rates-can-she-follow-through",
-          "domain": "marfapublicradio.org",
+          "url": "https://www.mprnews.org/story/2026/12/09/measles-exposure-confirmed-at-mall-of-america-the-day-before-thanksgiving",
+          "domain": "mprnews.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.energychoicematters.com/news/in-texas-hinojosa-who-promised-to-freeze-electric-rates-wins-governor-race-also",
-          "domain": "energychoicematters.com",
+          "url": "https://www.yahoo.com/news/us/articles/alert-over-measles-exposure-mall-194721052.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.northernnewsnow.com/2026/12/09/warning-issued-after-possible-measles-exposure-mall-america/",
+          "domain": "northernnewsnow.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 51,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
       "isBreaking": false
     },
     {
@@ -2875,6 +2698,375 @@
       "firstSeen": "2026-12-10T06:10:52.435Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-12T06:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "093f8da655c5",
+      "headline": "North Carolina Hemp Industry Braces as Federal THC Ban Takes Effect Friday",
+      "summary": "A federal rule taking effect December 11 caps hemp THC content at about 0.3% and 0.4mg per container, effectively reclassifying most intoxicating hemp products as marijuana under federal law. North Carolina's roughly $3 billion hemp industry, which supports about 16,000 jobs, is at risk despite a state law permitting the products.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 35.7796,
+      "lon": -78.6382,
+      "locationName": "Raleigh, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
+      "sources": [
+        {
+          "url": "https://www.wral.com/news/local/hemp-thc-ban-looms-friday-north-carolina-december-2026/",
+          "domain": "wral.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ncnewsline.com/2026/12/08/north-carolina-farmers-push-to-protect-hemp-industry-as-federal-ban-looms/",
+          "domain": "ncnewsline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.theassemblync.com/news/politics/federal-hemp-ban-december-11-north-carolina/",
+          "domain": "theassemblync.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "bc43fe918d54",
+      "headline": "Ohio Senate Republicans Advance Bill to Restrict Governor-Elect Acton's Budget and Medicaid Authority",
+      "summary": "Ohio Senate Republicans added a floor amendment to HB 645 capping future state budget growth at 3.5%, requiring legislative pre-approval for Medicaid waivers, and freezing optional Medicaid services. The move aims to curb incoming Democratic Gov.-elect Amy Acton's authority before her January 11, 2027 inauguration.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 39.9612,
+      "lon": -82.9988,
+      "locationName": "Columbus, Ohio, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OH",
+      "sources": [
+        {
+          "url": "https://ohiocapitaljournal.com/2026/12/09/ohio-state-senators-tee-up-bill-restricting-governor-authority-on-state-budget-medicaid-childcare/",
+          "domain": "ohiocapitaljournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.mahoningmatters.com/news/state/article318475078.html",
+          "domain": "mahoningmatters.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://bgindependentmedia.org/ohio-republican-state-senators-tee-up-bill-restricting-governor-power-on-budget-medicaid-childcare/",
+          "domain": "bgindependentmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8c4f8e37a8e5",
+      "headline": "Missouri Attorney General Sues Fertilizer Manufacturers Over Alleged Price-Fixing",
+      "summary": "Missouri AG Catherine Hanaway filed a federal antitrust lawsuit against Nutrien, Mosaic, CF Industries, Koch, Yara, Canpotex and related industry groups, alleging collusion to fix nitrogen, phosphate and potash fertilizer prices. It is described as the first such lawsuit filed nationally.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 38.5767,
+      "lon": -92.1735,
+      "locationName": "Jefferson City, Missouri, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MO",
+      "sources": [
+        {
+          "url": "https://abc17news.com/news/missouri/2026/12/09/hanaway-accuses-fertilizer-companies-of-price-fixing-files-anti-trust-lawsuit/",
+          "domain": "abc17news.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ky3.com/2026/12/09/your-side-missouri-attorney-general-sues-fertilizer-companies-over-alleged-price-fixing/",
+          "domain": "ky3.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ksat.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/",
+          "domain": "ksat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "88e8ec60362f",
+      "headline": "Louisiana Shrimp Industry Nears Collapse as Licensed Fleet Shrinks From 16,000 to 1,600",
+      "summary": "The Louisiana Shrimp Association reports the state's licensed shrimping fleet has shrunk roughly 90% over about 18 years, driven by cheap imports, high fuel costs and wholesaler consolidation. The industry is now seeking federal aid to survive.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 30.2241,
+      "lon": -92.0198,
+      "locationName": "Lafayette, Louisiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-LA",
+      "sources": [
+        {
+          "url": "https://www.acadiananewsfirst.com/2026/12/09/louisiana-shrimpers-face-uncertain-future-amid-imports-high-fuel-costs/",
+          "domain": "acadiananewsfirst.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://lailluminator.com/2026/12/08/louisiana-shrimp/",
+          "domain": "lailluminator.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thelensnola.org/2026/12/06/louisiana-shrimp-industry-uncertain-future/",
+          "domain": "thelensnola.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6c41111b45b6",
+      "headline": "Texas 988 Crisis Line Answer Rate Falls to 74% Amid Funding Shortfall as Call Volume Jumps 34%",
+      "summary": "Texas Health and Human Services data show 988 crisis line call volume rose about 34% in fiscal 2026 while the in-state answer rate dropped roughly nine points to 74%, amid an approximately $15 million funding gap. Texas provides no dedicated state funding for the 988 suicide and crisis line.",
+      "category": "health",
+      "severity": 3,
+      "lat": 30.2672,
+      "lon": -97.7431,
+      "locationName": "Austin, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.ksat.com/news/texas/2026/12/09/more-calls-to-the-suicide-hotline-are-going-unanswered-in-texas-amid-funding-shortage/",
+          "domain": "ksat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.texastribune.org/2026/12/09/texas-988-suicide-hotline-funding-shortage/",
+          "domain": "texastribune.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.krgv.com/news/more-calls-to-the-suicide-hotline-are-going-unanswered-in-texas-amid-funding-shortage",
+          "domain": "krgv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6255d2dbb7b6",
+      "headline": "Full Ninth Circuit Upholds California's Open-Carry Ban in 9-2 En Banc Ruling",
+      "summary": "The en banc Ninth Circuit Court of Appeals ruled 9-2 in Baird v. Bonta that California may bar open carry of firearms in counties with populations over 200,000, given the state's broader concealed-carry licensing system. The ruling reverses a January panel decision, and challengers are expected to appeal to the Supreme Court.",
+      "category": "society",
+      "severity": 3,
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "locationName": "San Francisco, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://news.bloomberglaw.com/litigation/california-open-carry-ban-upheld-by-full-federal-appeals-court",
+          "domain": "bloomberglaw.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://gvwire.com/2026/12/08/california-open-carry-ban-upheld-by-appeals-court/",
+          "domain": "gvwire.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.seattletimes.com/nation-world/california-open-carry-ban-upheld-by-appeals-court/",
+          "domain": "seattletimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6fcd2447f38c",
+      "headline": "U.S. Energy Department Issues $3 Billion Financing Package to Hawaiian Electric for Waiau Power Plant Repower",
+      "summary": "The U.S. Department of Energy announced $3 billion in financing for Hawaiian Electric, including $1.4 billion for the Waiau Repower Project replacing oil-fired turbines with new simple-cycle combustion turbines, plus $120 million for the Waena Battery Storage project. Hawaii's Public Utilities Commission will allow $847 million in ratepayer recovery, with the financing projected to save about $2.25 billion in interest over 30 years versus conventional loans.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 21.3972,
+      "lon": -157.9752,
+      "locationName": "Pearl City, Hawaii, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-HI",
+      "sources": [
+        {
+          "url": "https://www.hawaiipublicradio.org/local-news/2026-12-09/heco-set-to-receive-3-billion-in-federal-loans-for-energy-projects",
+          "domain": "hawaiipublicradio.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/09/hawaii-news/feds-pledge-3b-in-loans-to-heco-for-energy-projects/",
+          "domain": "staradvertiser.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://alohastatedaily.com/2026/12/09/heco-receives-3-billion-federal-loan-for-waiau-other-projects/",
+          "domain": "alohastatedaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "63239b696536",
+      "headline": "Florida Measles Cases Top 160 for 2026 as Vaccine-Mandate Court Fight Nears Hearing",
+      "summary": "Florida recorded roughly 163 measles cases through early November 2026, compared with just 90 cases over the prior 25 years combined, with new clusters emerging in Duval and St. Johns counties. An administrative-court challenge to the state's move to drop four school and daycare vaccine mandates is set for a hearing starting Dec. 14.",
+      "category": "health",
+      "severity": 3,
+      "lat": 30.3322,
+      "lon": -81.6557,
+      "locationName": "Jacksonville, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
+      "sources": [
+        {
+          "url": "https://floridaphoenix.com/2026/10/20/proposed-school-daycare-vaccine-changes-are-challenged-in-administrative-court/",
+          "domain": "floridaphoenix.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wusf.org/health-news-florida/2026-10-21/floridas-proposed-school-daycare-vaccine-changes-challenged-administrative-court",
+          "domain": "wusf.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wlrn.org/health/2026-10-20/proposed-school-daycare-vaccine-changes-challenged-in-administrative-court",
+          "domain": "wlrn.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-09T15:25:06.381Z",
+      "lastUpdated": "2026-12-09T15:25:06.381Z",
+      "expiresAt": "2026-12-11T15:25:06.381Z",
+      "isBreaking": false
+    },
+    {
+      "id": "328e2539d802",
+      "headline": "Oregon Supreme Court Upholds Core of Gun Measure 114, Strikes Safety-Class Rule",
+      "summary": "In Arnold v. Kotek on Dec. 3, the Oregon Supreme Court upheld Measure 114's permit-to-purchase requirement and large-capacity magazine ban but struck down the mandatory firearm safety class and in-person proficiency test as unconstitutionally vague. More than a dozen Oregon sheriffs, including Columbia County's Brian Pixley, have signaled they won't prioritize enforcing the magazine limits.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 44.9429,
+      "lon": -123.0351,
+      "locationName": "Salem, Oregon, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OR",
+      "sources": [
+        {
+          "url": "https://www.opb.org/article/2026/12/08/oregon-court-upholds-measure-114-sheriffs-enforcement-gun-magazine-size-not-priority/",
+          "domain": "opb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ktvz.com/news/government-politics/2026/12/03/oregon-supreme-court-rules-mandatory-firearm-safety-courses-and-in-person-proficiency-tests-are-unconstitutional-states-ban-on-large-capacity-magazines-upheld/",
+          "domain": "ktvz.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://columbiacountyspotlight.com/2026/12/09/columbia-county-sheriff-says-department-wont-enforce-measure-114-magazine-limits/",
+          "domain": "columbiacountyspotlight.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-09T15:25:06.381Z",
+      "lastUpdated": "2026-12-09T15:25:06.381Z",
+      "expiresAt": "2026-12-11T15:25:06.381Z",
       "isBreaking": false
     },
     {
@@ -3015,334 +3207,6 @@
       "firstSeen": "2026-12-09T06:08:55.341Z",
       "lastUpdated": "2026-12-09T06:08:55.341Z",
       "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "63239b696536",
-      "headline": "Florida Measles Cases Top 160 for 2026 as Vaccine-Mandate Court Fight Nears Hearing",
-      "summary": "Florida recorded roughly 163 measles cases through early November 2026, compared with just 90 cases over the prior 25 years combined, with new clusters emerging in Duval and St. Johns counties. An administrative-court challenge to the state's move to drop four school and daycare vaccine mandates is set for a hearing starting Dec. 14.",
-      "category": "health",
-      "severity": 3,
-      "lat": 30.3322,
-      "lon": -81.6557,
-      "locationName": "Jacksonville, Florida, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-FL",
-      "sources": [
-        {
-          "url": "https://floridaphoenix.com/2026/10/20/proposed-school-daycare-vaccine-changes-are-challenged-in-administrative-court/",
-          "domain": "floridaphoenix.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wusf.org/health-news-florida/2026-10-21/floridas-proposed-school-daycare-vaccine-changes-challenged-administrative-court",
-          "domain": "wusf.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wlrn.org/health/2026-10-20/proposed-school-daycare-vaccine-changes-challenged-in-administrative-court",
-          "domain": "wlrn.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T15:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "328e2539d802",
-      "headline": "Oregon Supreme Court Upholds Core of Gun Measure 114, Strikes Safety-Class Rule",
-      "summary": "In Arnold v. Kotek on Dec. 3, the Oregon Supreme Court upheld Measure 114's permit-to-purchase requirement and large-capacity magazine ban but struck down the mandatory firearm safety class and in-person proficiency test as unconstitutionally vague. More than a dozen Oregon sheriffs, including Columbia County's Brian Pixley, have signaled they won't prioritize enforcing the magazine limits.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 44.9429,
-      "lon": -123.0351,
-      "locationName": "Salem, Oregon, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OR",
-      "sources": [
-        {
-          "url": "https://www.opb.org/article/2026/12/08/oregon-court-upholds-measure-114-sheriffs-enforcement-gun-magazine-size-not-priority/",
-          "domain": "opb.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ktvz.com/news/government-politics/2026/12/03/oregon-supreme-court-rules-mandatory-firearm-safety-courses-and-in-person-proficiency-tests-are-unconstitutional-states-ban-on-large-capacity-magazines-upheld/",
-          "domain": "ktvz.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://columbiacountyspotlight.com/2026/12/09/columbia-county-sheriff-says-department-wont-enforce-measure-114-magazine-limits/",
-          "domain": "columbiacountyspotlight.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T15:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9fec20112334",
-      "headline": "Dartmouth Health Cuts 51 More Jobs, CEO Announces Retirement After $76.4M Operating Loss",
-      "summary": "Dartmouth Health is eliminating 51 positions effective Jan. 10, 2027, outsourcing records management to Conifer Health Solutions in its second major layoff round in three months amid a $76.4 million operating loss. CEO Joanne Conroy also announced she will retire next summer.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 43.6424,
-      "lon": -72.2518,
-      "locationName": "Lebanon, New Hampshire, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NH",
-      "sources": [
-        {
-          "url": "https://www.vermontpublic.org/local-news/2026-12-04/dartmouth-health-lays-off-51-as-it-outsources-record-management",
-          "domain": "vermontpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://vtdigger.org/2026/12/02/dartmouth-health-cuts-51-positions-in-transition-to-conifer-health-solutions/",
-          "domain": "vtdigger.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wmur.com/article/dartmouth-health-ceo-announces-retirement/74593612",
-          "domain": "wmur.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6923816654e7",
-      "headline": "Federal Judge Dismisses Memphis-Shelby County Schools Lawsuit Over State Oversight Board",
-      "summary": "A federal judge dismissed without prejudice the Memphis-Shelby County Schools board's lawsuit challenging the constitutionality of Gov. Bill Lee's state oversight board. A separate state-court challenge keeps the district's takeover paused, with parties due back in court Dec. 29.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 35.1495,
-      "lon": -90.049,
-      "locationName": "Memphis, Tennessee, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-TN",
-      "sources": [
-        {
-          "url": "https://www.actionnews5.com/2026/12/08/federal-court-dismisses-mscs-lawsuit-challenging-oversight-board/",
-          "domain": "actionnews5.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.chalkbeat.org/tennessee/2026/11/10/state-takeover-of-memphis-schools-remains-paused-until-december/",
-          "domain": "chalkbeat.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wisevoter.com/world/us/tn/memphis/2026/12/08/judge-dismisses-memphis-shelby-schools-lawsuit",
-          "domain": "wisevoter.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
-      "id": "352b0c6910a7",
-      "headline": "Federal Judge Approves Alabama Prison Consent Decree Settling DOJ Lawsuit",
-      "summary": "Judge Harold Mooty approved a consent decree, effective Jan. 1, 2027, resolving a Justice Department lawsuit over unconstitutional conditions in Alabama's prisons. The decree sets new staffing and security rules but does not include a population cap or outside monitor, with status reports required every four months.",
-      "category": "society",
-      "severity": 3,
-      "lat": 32.3668,
-      "lon": -86.3,
-      "locationName": "Montgomery, Alabama, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AL",
-      "sources": [
-        {
-          "url": "https://abc3340.com/news/local/judge-approves-alabama-prison-consent-decree-with-doj",
-          "domain": "abc3340.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wsfa.com/2026/12/07/federal-judge-approves-settlement-alabama-prison-conditions-lawsuit/",
-          "domain": "wsfa.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://alabamareflector.com/2026/12/07/federal-judge-approves-prison-lawsuit-settlement-between-alabama-doj/",
-          "domain": "alabamareflector.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2b9a1f8ac6eb",
-      "headline": "Indiana State Police Investigate Viral Video of Richmond Officer Punching Woman During Arrest",
-      "summary": "A viral video shows a Richmond, Indiana police officer punching Amber Sheets, 38, after she was tased multiple times during an arrest. Mayor Ron Oler called the footage \"deeply troubling,\" the officer has been placed on leave, and Indiana State Police are investigating.",
-      "category": "society",
-      "severity": 3,
-      "lat": 39.8289,
-      "lon": -84.8902,
-      "locationName": "Richmond, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.newsnationnow.com/us-news/midwest/richmond-officer-punches-woman-viral-arrest-video/",
-          "domain": "newsnationnow.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wdtn.com/news/local-news/deeply-troubling-richmond-mayor-calls-for-investigation-into-viral-arrest-video/",
-          "domain": "wdtn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wibc.com/903939/richmond-officer-put-on-leave-mayor-calls-video-troubling/",
-          "domain": "wibc.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8ec04754b4bd",
-      "headline": "More Than 40,000 Coloradans Lose SNAP Benefits Under New Federal Eligibility Rules",
-      "summary": "A report from Hunger Free Colorado, CCLP and CCHI finds about 40,000 Coloradans, including roughly 14,000 children, lost SNAP benefits over the past year after a federal law expanded work requirements and ended eligibility for refugees and asylum seekers. The law will also shift up to 15% of SNAP costs onto the state starting next year.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 39.7392,
-      "lon": -104.9903,
-      "locationName": "Denver, Colorado, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CO",
-      "sources": [
-        {
-          "url": "https://www.kunc.org/news/2026-12-08/40k-coloradans-have-lost-federal-food-assistance-amid-new-eligibility-requirements",
-          "domain": "kunc.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://coloradonewsline.com/2026/12/04/40k-coloradans-lose-federal-food-assistance/",
-          "domain": "coloradonewsline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://sentinelcolorado.com/metro/metro-statewide-food-banks-struggle-as-snap-benefits-drop-for-40000-residents/",
-          "domain": "sentinelcolorado.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
-      "isBreaking": false
-    },
-    {
-      "id": "e7354abae546",
-      "headline": "Three Washington School Districts Sue State Over Chronic Education Funding Gap",
-      "summary": "Lake Washington, Tacoma and Yakima school districts filed suit in King County Superior Court alleging Washington state fails its constitutional duty to amply fund basic education, citing an annual shortfall of about $800 million. State Superintendent Chris Reykdal voiced support for the lawsuit.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 47.6062,
-      "lon": -122.3321,
-      "locationName": "Seattle, Washington, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WA",
-      "sources": [
-        {
-          "url": "https://www.seattletimes.com/education-lab/school-districts-sue-wa-over-education-money-reviving-court-fight/",
-          "domain": "seattletimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.knkx.org/2026-12-03/washington-school-districts-sue-state-education-funding",
-          "domain": "knkx.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.khq.com/news/several-school-districts-sue-washington-over-education-funds/article_afba8495-aebb-41d2-ba2f-2ece96a6a6d7.html",
-          "domain": "khq.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-08T15:25:47.577Z",
-      "lastUpdated": "2026-12-08T15:25:47.577Z",
-      "expiresAt": "2026-12-10T15:25:47.577Z",
       "isBreaking": false
     },
     {
@@ -3870,6 +3734,45 @@
       "isBreaking": false
     },
     {
+      "id": "fee6d62c3649",
+      "headline": "DC Mayor Bowser Delivers Farewell Address, Hands Off to Mayor-Elect Janeese Lewis George",
+      "summary": "Outgoing Mayor Muriel Bowser delivered a farewell address after 12 years in office, emphasizing her efforts to preserve D.C. home rule. Mayor-elect Janeese Lewis George, a democratic socialist, is set to take office on January 2, 2027.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "locationName": "Washington, D.C., USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-DC",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/09/after-12-years-mayor-bowser-says-farewell/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://wtop.com/us-politics/2026/12/dc-mayor-says-her-goal-was-reached-as-she-leaves-with-the-citys-limited-autonomy-intact/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://mayor.dc.gov/release/mayor-bowser-delivers-farewell-address-reflects-three-terms-mayor-state-district-strong",
+          "domain": "dc.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
       "id": "5f08ee2ec889",
       "headline": "Manila Anti-Corruption Rally Draws Smaller Crowd as Duterte Funds Scrutinized",
       "summary": "A December 9 anti-corruption rally in Manila drew a smaller-than-expected crowd, well below September 2025's 'Trillion Peso March,' despite 7,000 police deployed. The Ombudsman subpoenaed records on Vice President Sara Duterte's alleged misuse of 612.5 million pesos in confidential funds, as Rodrigo Duterte's ICC trial continued.",
@@ -4015,6 +3918,46 @@
       "isBreaking": false
     },
     {
+      "id": "87c31c15fb8c",
+      "headline": "Colorado Bipartisan Commission Approves 60 Recommendations to Overhaul Medicaid Agency",
+      "summary": "Colorado's Commission on Medicaid unanimously approved a 123-page report with 60 recommendations to restructure the Department of Health Care Policy and Financing, including consolidating ten offices into three. Final decisions rest with the Legislature and incoming Gov. Phil Weiser.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "locationName": "Denver, Colorado, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CO",
+      "sources": [
+        {
+          "url": "https://www.cpr.org/2026/12/09/medicaid-commission-overhaul-cost-colorado-program/",
+          "domain": "cpr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cbsnews.com/colorado/news/colorados-commission-medicaid-approves-recommendations-lower-costs/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://coloradonewsline.com/2026/12/09/colorado-restructuring-medicaid-costs/",
+          "domain": "coloradonewsline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
       "id": "6b53655b67e8",
       "headline": "Colombia's $26 Billion Fiscal Rescue Bill Clears Committee, Drops Subsidy Cuts",
       "summary": "Colombia's $26 billion fiscal rescue bill, which raises the corporate tax surcharge and ends the wealth tax, cleared a congressional committee. President de la Espriella reversed a plan to cut diesel and SOAT insurance subsidies after public pushback.",
@@ -4079,81 +4022,372 @@
       "isBreaking": false
     },
     {
-      "id": "9ea9befba34a",
-      "headline": "Second Explosive Attack in a Month Hits Cali Radio and Bookstore Building, Colombia",
-      "summary": "A grenade or explosive device struck a building housing Caracol Radio and a bookstore in Cali on December 2, the second such attack on the building in a month. Authorities link the attack to dissidents of the EMC rebel group amid a wider wave of attacks.",
-      "category": "conflict",
+      "id": "253be2e2dfdd",
+      "headline": "New Jersey 2026 Layoffs Surpass 16,000 as New WARN Notices Hit Logan Township",
+      "summary": "New Jersey's 2026 WARN-reported layoffs reached 16,224 through December 3, already surpassing all of 2025. CTDI filed a new notice for 207 job cuts at its Logan Township facility as work shifts to Indiana, and the company is now under a WARN Act investigation.",
+      "category": "economy",
       "severity": 2,
-      "lat": 3.45,
-      "lon": -76.53,
-      "locationName": "Cali, Colombia",
-      "countryCode": "CO",
+      "lat": 39.7129,
+      "lon": -75.3391,
+      "locationName": "Logan Township, New Jersey, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NJ",
       "sources": [
         {
-          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/primera-semana-de-diciembre-cerro-con-13-ataques-terroristas-en-medio-de-ofensiva-contra-grupos-ilegales-3607641",
-          "domain": "eltiempo.com",
+          "url": "https://patch.com/new-jersey/across-nj/16k-layoffs-counting-nj-2026-see-top-10-companies",
+          "domain": "patch.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.riotimesonline.com/grenade-hits-caracol-radio-building-cali",
-          "domain": "riotimesonline.com",
+          "url": "https://www.inquirer.com/business/communications-test-design-chester-logan-jersey-20261208.html",
+          "domain": "inquirer.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://colombiaone.com/2026/12/02/colombia-attacks-military-and-media-escalating/",
-          "domain": "colombiaone.com",
+          "url": "https://straussborrelli.com/2026/12/07/ctdi-warn-act-investigation/",
+          "domain": "straussborrelli.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-11T18:10:52.435Z",
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
       "isBreaking": false
     },
     {
-      "id": "358c6a9bcbdd",
-      "headline": "Nigerian Police Rescue Nine Kidnap Victims in Sokoto State Bandit Attack",
-      "summary": "Police rescued nine people, including five women and four infants, after bandits attacked and abducted 22 people in Wurno local government area of Sokoto State, killing two. A suspect has been arrested in connection with the attack.",
+      "id": "59cad75e9d27",
+      "headline": "Maine's Highest Court Blocks Automatic Release of Jailed Defendants Lacking Lawyers",
+      "summary": "The Maine Supreme Judicial Court unanimously overturned a Kennebec County order that would have automatically released jailed defendants after two weeks without an appointed lawyer and dismissed charges after 60 days. The court ruled the Sixth Amendment does not require continuous legal representation to avoid such remedies.",
       "category": "society",
       "severity": 2,
-      "lat": 13.2833,
-      "lon": 5.4667,
-      "locationName": "Wurno, Sokoto State, Nigeria",
-      "countryCode": "NG",
+      "lat": 44.3106,
+      "lon": -69.7795,
+      "locationName": "Augusta, Maine, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ME",
       "sources": [
         {
-          "url": "https://dailytrust.com/police-rescue-nine-abducted-victims-in-sokoto-arrest-suspect/",
-          "domain": "dailytrust.com",
+          "url": "https://wgme.com/news/local/maines-highest-court-blocks-plan-to-release-defendants-waiting-for-lawyers",
+          "domain": "wgme.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://newtelegraphng.com/sokoto-police-rescue-9-kidnap-victims-arrest-suspected-bandit-in-wurno/",
-          "domain": "newtelegraphng.com",
+          "url": "https://www.mainepublic.org/courts-and-crime/2026-12-08/maine-supreme-court-blocks-automatic-release-of-defendants-left-waiting-for-an-attorney",
+          "domain": "mainepublic.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://tribuneonlineng.com/police-rescue-five-women-four-infants-in-sokoto/",
-          "domain": "tribuneonlineng.com",
+          "url": "https://www.bangordailynews.com/2026/12/08/state/state-police-courts/maine-supreme-judicial-court-indigent-defendants-legal-representative-deadline-scrapped/",
+          "domain": "bangordailynews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "3c52fcda227f",
+      "headline": "Maryland Gov. Moore Unveils Mega-Agency Merging Commerce, Planning and Housing Departments",
+      "summary": "Gov. Wes Moore announced the merger of Maryland's Commerce, Planning, and Housing and Community Development departments into a new Department of Economic Growth with roughly a $1 billion budget. Housing Secretary Jake Day will lead the consolidated agency.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 38.9784,
+      "lon": -76.4922,
+      "locationName": "Annapolis, Maryland, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MD",
+      "sources": [
+        {
+          "url": "https://www.baltimoresun.com/2026/12/09/wes-moore-merges-three-maryland-agencies-economic-growth/",
+          "domain": "baltimoresun.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://marylandmatters.org/2026/12/09/moore-announces-creation-of-mega-agency-to-lead-charge-to-grow-state-economy/",
+          "domain": "marylandmatters.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wypr.org/wypr-news/2026-12-09/maryland-gov-announces-merger-of-three-agencies-into-new-department-of-economic-growth",
+          "domain": "wypr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "4eecf7d066cf",
+      "headline": "Former Genera Energy Worker Sues Over Vonore, Tennessee Plant Closure, Alleging WARN Act Violations",
+      "summary": "Genera Energy closed its compostable-packaging plant in Vonore, Tennessee on December 8, eliminating 177 jobs. Former employee Kira Taylor has sued Genera Energy and related entities, including Ara Partners Group and Vonore Fiber Products, alleging violations of the federal WARN Act's layoff-notice requirements.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 35.5959,
+      "lon": -84.2397,
+      "locationName": "Vonore, Tennessee, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TN",
+      "sources": [
+        {
+          "url": "https://www.wivk.com/2026/12/09/former-genera-employee-sues-over-vonore-plant-closure-claims-warn-act-violations/",
+          "domain": "wivk.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.archyde.com/former-genera-employee-sues-over-vonore-plant-closure-alleging-warn-act-violations/",
+          "domain": "archyde.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wbir.com/article/money/business/manufacturer-laying-off-nearly-60-people-monroe-county/51-6e1cc1f2-e90d-4e1a-a972-b0b5329ebe30",
+          "domain": "wbir.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0c1a64b3822b",
+      "headline": "Nebraska Special-Session Bid to Delay Medicaid Cuts Falls Short",
+      "summary": "A petition drive seeking to force a special legislative session on Gov. Pillen's Medicaid rate cuts closed with only 20 of the 33 required lawmaker signatures. The rate cuts will proceed as planned on January 1, 2027.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 40.8136,
+      "lon": -96.7026,
+      "locationName": "Lincoln, Nebraska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NE",
+      "sources": [
+        {
+          "url": "https://nebraskapublicmedia.org/en/news/news-articles/no-special-session-petition-to-address-nebraska-medicaid-changes-comes-up-short/",
+          "domain": "nebraskapublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://nebraskaexaminer.com/2026/12/08/lawmaker-urges-nebraska-legislatures-executive-board-to-investigate-medicaid-cuts/",
+          "domain": "nebraskaexaminer.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.hastingstribune.com/nebraska-call-for-special-session-to-delay-medicaid-cuts-falls-short/article_406a8201-56b8-4e38-9417-b2b0f10de0cb.html",
+          "domain": "hastingstribune.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "57d8153fac4b",
+      "headline": "Iowa Health Officials Warn of Measles Exposure at Keokuk Grocery Store",
+      "summary": "Iowa HHS identified a measles exposure at an Aldi grocery store in Keokuk around November 29 after an infected Missouri resident traveled through the area while contagious. Iowa has recorded 90 confirmed measles cases in 2026, most among unvaccinated individuals.",
+      "category": "health",
+      "severity": 2,
+      "lat": 40.3978,
+      "lon": -91.3874,
+      "locationName": "Keokuk, Iowa, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IA",
+      "sources": [
+        {
+          "url": "https://www.kwqc.com/2026/12/08/iowa-health-officials-identify-new-potential-measles-exposure-location/",
+          "domain": "kwqc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wgem.com/2026/12/09/local-health-officials-urge-caution-after-measles-exposure-keokuk-aldi/",
+          "domain": "wgem.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.khqa.com/news/local/health-officials-identify-new-potential-measles-exposure-location-in-southeast-iowa/article_0ce4b545-bd99-46ae-b1a1-c178bb317b23.html",
+          "domain": "khqa.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "801bd9131dee",
+      "headline": "Federal Judge Hears Arguments Over Dismissing Idaho Teacher's Classroom-Poster Lawsuit",
+      "summary": "A federal judge heard arguments on whether to dismiss former teacher Sarah Inama's lawsuit challenging Idaho's law restricting 'political or ideological' classroom displays as unconstitutionally vague. Inama's 'Everyone Is Welcome Here' poster was ordered removed under the law; no ruling has yet been issued.",
+      "category": "society",
+      "severity": 2,
+      "lat": 43.615,
+      "lon": -116.2023,
+      "locationName": "Boise, Idaho, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ID",
+      "sources": [
+        {
+          "url": "https://www.eastidahonews.com/2026/12/attorney-argues-idahos-classroom-poster-law-is-vague/",
+          "domain": "eastidahonews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.courthousenews.com/idaho-teacher-sues-over-banned-everyone-is-welcome-poster/",
+          "domain": "courthousenews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/meridian/judge-weighs-dismissal-of-former-west-ada-teachers-lawsuit-over-everyone-is-welcome-here-posters",
+          "domain": "kivitv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e05c9091c88f",
+      "headline": "New Mexico Emergency Managers Brief Gov.-Elect Haaland on Flooding, Wildfire and Disaster Risks",
+      "summary": "Gov.-elect Deb Haaland and incoming Lt. Gov. Stephanie Garcia Richard were briefed on San Juan County flood recovery efforts after FEMA denied federal disaster aid, as well as on future wildfire and disaster preparedness. The briefing comes ahead of Haaland's inauguration.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 35.687,
+      "lon": -105.9378,
+      "locationName": "Santa Fe, New Mexico, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NM",
+      "sources": [
+        {
+          "url": "https://sourcenm.com/2026/12/09/new-mexico-emergency-managers-brief-gov-elect-haaland-on-fires-floods-and-other-disasters/",
+          "domain": "sourcenm.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kunm.org/kunm-news-update/2026-12-10/thurs-new-mexico-emergency-managers-brief-gov-elect-haaland-on-fires-floods-and-other-disasters-more",
+          "domain": "kunm.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.newsradiokkob.com/2026/12/10/66517/",
+          "domain": "newsradiokkob.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c54c6dd97e6f",
+      "headline": "Santa Barbara County Declares Local Emergency Ahead of Strong 2026-27 El Niño Season",
+      "summary": "The Santa Barbara County Board of Supervisors proclaimed a local emergency to speed storm readiness, citing a greater than 79% chance of a strong El Niño through winter and elevated risks of flooding, debris flows and coastal erosion. The precautionary move follows Gov. Newsom's September statewide proclamation.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 34.4208,
+      "lon": -119.6982,
+      "locationName": "Santa Barbara, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.ksby.com/santa-barbara-south-coast/santa-barbara-county-declares-local-emergency-ahead-of-el-nino-winter",
+          "domain": "ksby.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.edhat.com/news/santa-barbara-county-local-emergency-2026-2027-el-nino/",
+          "domain": "edhat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://lompocrecord.com/news/local/govt-and-politics/supervisors-declare-emergency-ahead-of-forecast-el-ni-o-weather-impacts/article_26ea3898-0d4c-5e5d-ac81-5fe507b96bff.html",
+          "domain": "lompocrecord.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T03:25:54.348Z",
       "isBreaking": false
     },
     {
@@ -4485,85 +4719,81 @@
       "isBreaking": false
     },
     {
-      "id": "e372f387f0ef",
-      "headline": "University of Arizona Confirms Budget Cuts After $66.8 Million Tuition Revenue Shortfall",
-      "summary": "The University of Arizona projects a $66.8 million, or 7%, net tuition-revenue shortfall for fiscal year 2026-27, driven by a 7.6% enrollment drop and an 18.5% plunge in incoming freshmen. The university has already cut $49.5 million in spending, hired a consultant for $1.15 million, and President Suresh Garimella is launching a two-year 'Elevate Arizona' review.",
-      "category": "economy",
+      "id": "9ea9befba34a",
+      "headline": "Second Explosive Attack in a Month Hits Cali Radio and Bookstore Building, Colombia",
+      "summary": "A grenade or explosive device struck a building housing Caracol Radio and a bookstore in Cali on December 2, the second such attack on the building in a month. Authorities link the attack to dissidents of the EMC rebel group amid a wider wave of attacks.",
+      "category": "conflict",
       "severity": 2,
-      "lat": 32.2217,
-      "lon": -110.9265,
-      "locationName": "Tucson, Arizona, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AZ",
+      "lat": 3.45,
+      "lon": -76.53,
+      "locationName": "Cali, Colombia",
+      "countryCode": "CO",
       "sources": [
         {
-          "url": "https://azluminaria.org/2026/11/20/ua-projects-66-8-million-tuition-revenue-shortfall/",
-          "domain": "azluminaria.org",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/primera-semana-de-diciembre-cerro-con-13-ataques-terroristas-en-medio-de-ofensiva-contra-grupos-ilegales-3607641",
+          "domain": "eltiempo.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.tucsonspotlight.org/university-of-arizona-launches-review-amid-tuition-shortfall/",
-          "domain": "tucsonspotlight.org",
+          "url": "https://www.riotimesonline.com/grenade-hits-caracol-radio-building-cali",
+          "domain": "riotimesonline.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://tucson.com/news/local/education/college/article_df0364be-43a1-407e-ab12-31e7012fe022.html",
-          "domain": "tucson.com",
+          "url": "https://colombiaone.com/2026/12/02/colombia-attacks-military-and-media-escalating/",
+          "domain": "colombiaone.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-10T06:10:52.435Z",
+      "expiresAt": "2026-12-11T18:10:52.435Z",
       "isBreaking": false
     },
     {
-      "id": "48e5e98204a4",
-      "headline": "New Mexico Enshrines 20-Year Oil-and-Gas Ban Near Chaco Canyon, Empowers Pueblos to Enforce It",
-      "summary": "Outgoing Land Commissioner Stephanie Garcia Richard signed a legally binding agreement on Dec. 7 with nine pueblos making enforceable a ban on new oil and gas leasing on more than 72,000 acres within 10 miles of Chaco Culture National Historical Park. The deal converts a 2019 executive order into a contract giving the pueblos enforcement power through 2046.",
-      "category": "climate",
+      "id": "358c6a9bcbdd",
+      "headline": "Nigerian Police Rescue Nine Kidnap Victims in Sokoto State Bandit Attack",
+      "summary": "Police rescued nine people, including five women and four infants, after bandits attacked and abducted 22 people in Wurno local government area of Sokoto State, killing two. A suspect has been arrested in connection with the attack.",
+      "category": "society",
       "severity": 2,
-      "lat": 35.687,
-      "lon": -105.9378,
-      "locationName": "Santa Fe, New Mexico, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NM",
+      "lat": 13.2833,
+      "lon": 5.4667,
+      "locationName": "Wurno, Sokoto State, Nigeria",
+      "countryCode": "NG",
       "sources": [
         {
-          "url": "https://sourcenm.com/2026/12/08/new-mexico-state-land-office-enables-pueblos-to-enforce-oil-and-gas-prohibitions-near-chaco-canyon/",
-          "domain": "sourcenm.com",
+          "url": "https://dailytrust.com/police-rescue-nine-abducted-victims-in-sokoto-arrest-suspect/",
+          "domain": "dailytrust.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.kunm.org/local-news/2026-12-07/tribal-leaders-sign-agreement-with-new-mexico-land-commissioner-to-protect-chaco-canyon-from-new-oil-and-gas-leasing",
-          "domain": "kunm.org",
+          "url": "https://newtelegraphng.com/sokoto-police-rescue-9-kidnap-victims-arrest-suspected-bandit-in-wurno/",
+          "domain": "newtelegraphng.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.krqe.com/news/new-mexico/pueblo-leaders-sign-agreement-protecting-chaco-canyon/",
-          "domain": "krqe.com",
+          "url": "https://tribuneonlineng.com/police-rescue-five-women-four-infants-in-sokoto/",
+          "domain": "tribuneonlineng.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-09T06:08:55.341Z",
+      "expiresAt": "2026-12-10T18:08:55.341Z",
       "isBreaking": false
     },
     {
@@ -4919,13 +5149,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 118,
-    "carried": 66,
-    "updated": 23,
-    "expired": 38,
+    "multiSource": 126,
+    "carried": 101,
+    "updated": 0,
+    "expired": 17,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 8.34,
-    "budgetUsd": 12
+    "costUsd": 4.09,
+    "budgetUsd": 8
   }
 }
