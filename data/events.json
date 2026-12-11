@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:25:54.348Z",
+  "generatedAt": "2026-12-11T06:07:00.471Z",
   "mode": "daily",
   "events": [
     {
@@ -52,10 +52,77 @@
       "isBreaking": false
     },
     {
+      "id": "b7ebab240357",
+      "headline": "Eisenkot Holds First Cabinet Meeting as Netanyahu Vows to Topple New Government",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot held his first cabinet meeting on December 11, saying Hamas still rules and is rearming in Gaza despite Israel controlling over 60% of the Strip. Ousted former PM Netanyahu, who lost a confidence vote 58-50 on December 10, vowed to topple the new coalition.",
+      "category": "politics",
+      "severity": 4,
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "locationName": "Jerusalem, Israel",
+      "countryCode": "IL",
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/united-torah-judaism-and-eisenkot-reached-a-deal-heres-whats-on-the-table/000001a2-5ada-ddd5-afe6-5bdacb090000",
+          "domain": "haaretz.com",
+          "reliability": 80,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now",
+          "domain": "jta.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526",
+          "domain": "abc.net.au",
+          "reliability": 86,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 87,
+      "firstSeen": "2026-12-02T06:10:54.008Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "63d5298e4b4f",
-      "headline": "Indonesia Evacuates Over 5,100 From Papua's Wamena, Arrests Hoax Account Owner",
-      "summary": "Indonesia has airlifted more than 5,100 residents from riot-hit Wamena, Papua, up from an earlier 3,600, after unrest triggered by a debunked hoax about killed students left 62 or more dead and displaced over 11,000. Police arrested the hoax account's owner and named other suspects, including activist Sebby Sambom.",
-      "category": "society",
+      "headline": "Papua Riots Death Toll Reaches 62 as Thousands Continue Fleeing Wamena",
+      "summary": "The death toll from unrest in Indonesia's Papua region has risen to at least 62, including 39 in Wamena alone, with displacement estimated at 9,100-11,000 people. The military had airlifted more than 3,600 civilians by December 8, with evacuee numbers climbing toward 5,100 by December 9 as settlers continue fleeing.",
+      "category": "conflict",
       "severity": 4,
       "lat": -0.8,
       "lon": 113.9,
@@ -63,10 +130,22 @@
       "countryCode": "ID",
       "sources": [
         {
-          "url": "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110",
+          "url": "https://www.washingtonpost.com/world/2026/12/04/indonesia-papua-unrest-independence-anniversary/e4dca386-efcc-11f1-9a60-dca748881cec_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
           "domain": "abc.net.au",
           "reliability": 86,
           "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
         },
         {
           "url": "https://www.thejakartapost.com/indonesia/2026/12/09/military-sends-aid-to-riot-hit-papua-as-5100-evacuated",
@@ -74,12 +153,6 @@
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
         },
         {
           "url": "https://piqmarkets.com/story/indonesia-evacuates-3-664-from-papua-s-wamena-after-riots-kill-at-least-64",
@@ -107,12 +180,6 @@
           "bias": "center"
         },
         {
-          "url": "https://www.washingtonpost.com/world/2026/12/04/indonesia-papua-unrest-independence-anniversary/e4dca386-efcc-11f1-9a60-dca748881cec_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
           "url": "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074",
           "domain": "abcnews.com",
           "reliability": 82,
@@ -128,118 +195,91 @@
       ],
       "trustScore": 87,
       "firstSeen": "2026-12-03T06:06:02.584Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-14T06:10:52.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
       "isBreaking": false
     },
     {
-      "id": "1b5d6d626c38",
-      "headline": "El Niño Floods Kill Nearly 45 in Ecuador, Threaten Over a Million in Peru",
-      "summary": "Record El Niño rains are flooding Piura and Tumbes, Peru, putting more than a million people at risk, while a November 28-29 landslide in Ecuador killed five children, pushing Ecuador's weather-related death toll to roughly 45.",
-      "category": "disaster",
+      "id": "65025c7918a3",
+      "headline": "DRC Ebola Outbreak Tops 12,900 Cases and 6,400 Deaths; Nigeria Declared Ebola-Free",
+      "summary": "The Bundibugyo virus outbreak in the Democratic Republic of Congo has reached 12,919 confirmed cases and 6,420 deaths, a 49.7% fatality rate, making it the largest Ebola outbreak on record. The virus has spread to Kenya and Uganda, while Nigeria was declared Ebola-free after 42 days without new cases.",
+      "category": "health",
       "severity": 4,
-      "lat": -9.2,
-      "lon": -75,
-      "locationName": "Santo Domingo, Ecuador / Piura, Peru",
-      "countryCode": "PE",
+      "lat": 1.56,
+      "lon": 30.25,
+      "locationName": "Ituri, DR Congo",
+      "countryCode": "CD",
       "sources": [
         {
-          "url": "https://www.washingtonpost.com/world/2026/12/06/ecuador-weather-rain-killed-landslide-floods/92be86fa-f19d-11f1-86fa-1c77a3d526b5_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "domain": "who.int",
+          "reliability": 92,
+          "bias": "center"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
+          "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-4-december-2026",
+          "domain": "reliefweb.int",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://news.un.org/en/story/2026/12/1168941",
+          "domain": "un.org",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
           "domain": "aljazeera.com",
           "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount",
-          "domain": "iom.int",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+          "domain": "cdc.gov",
           "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/07/latam-ecuador-el-nino-floods/7911796662732",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.riotimesonline.com/ecuador-landslide-santo-domingo-nuevo-israel-five-children/",
-          "domain": "riotimesonline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 86,
-      "firstSeen": "2026-12-07T06:07:31.335Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-14T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "b7ebab240357",
-      "headline": "Eisenkot's Government Sworn In, Ending Netanyahu's Nearly Four-Year Tenure",
-      "summary": "Gadi Eisenkot's Yashar party signed a coalition deal with the ultra-Orthodox UTJ party on December 9, ending UTJ's decades-long alliance with Likud. The Knesset confirmed Eisenkot's government on December 10, ending Benjamin Netanyahu's nearly four-year tenure as prime minister.",
-      "category": "politics",
-      "severity": 4,
-      "lat": 31.77,
-      "lon": 35.21,
-      "locationName": "Jerusalem, Israel",
-      "countryCode": "IL",
-      "sources": [
-        {
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/united-torah-judaism-and-eisenkot-reached-a-deal-heres-whats-on-the-table/000001a2-5ada-ddd5-afe6-5bdacb090000",
-          "domain": "haaretz.com",
-          "reliability": 80,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now",
-          "domain": "jta.org",
+          "url": "https://www.wam.ae/en/article/c3kdsi3-ebola-death-toll-reaches-6162-congo-cases-exceed",
+          "domain": "wam.ae",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
+          "url": "https://www.cidrap.umn.edu/ebola/who-drastically-downsizes-ebola-case-count-dr-congo-outbreak",
+          "domain": "umn.edu",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
-          "domain": "axios.com",
-          "reliability": 80,
-          "bias": "center"
+          "url": "https://www.oxfam.org/",
+          "domain": "oxfam.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true,
+          "homepage": true
         },
         {
-          "url": "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526",
-          "domain": "abc.net.au",
-          "reliability": 86,
+          "url": "https://www.reuters.com/",
+          "domain": "reuters.com",
+          "reliability": 95,
+          "bias": "center",
+          "homepage": true
+        },
+        {
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26",
+          "domain": "europa.eu",
+          "reliability": 85,
           "bias": "center"
         }
       ],
       "trustScore": 86,
-      "firstSeen": "2026-12-02T06:10:54.008Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-14T06:10:52.435Z",
+      "firstSeen": "2026-12-01T06:08:21.919Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -386,164 +426,6 @@
       "isBreaking": false
     },
     {
-      "id": "65025c7918a3",
-      "headline": "Violence in Eastern DRC Makes Ebola Response 'Nearly Impossible,' WHO Says as Cases Triple",
-      "summary": "The World Health Organization said escalating violence in eastern DRC's Ituri and North Kivu provinces has made it nearly impossible to contain the Ebola outbreak, after two aid drivers were killed and supply routes to seven health zones were cut for roughly two weeks. Ebola cases and deaths have roughly tripled in the past two weeks.",
-      "category": "health",
-      "severity": 4,
-      "lat": 1.5667,
-      "lon": 30.25,
-      "locationName": "Ituri, DR Congo",
-      "countryCode": "CD",
-      "sources": [
-        {
-          "url": "https://news.un.org/en/story/2026/12/1168941",
-          "domain": "un.org",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625",
-          "domain": "who.int",
-          "reliability": 92,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-          "domain": "cdc.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.wam.ae/en/article/c3kdsi3-ebola-death-toll-reaches-6162-congo-cases-exceed",
-          "domain": "wam.ae",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cidrap.umn.edu/ebola/who-drastically-downsizes-ebola-case-count-dr-congo-outbreak",
-          "domain": "umn.edu",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.oxfam.org/",
-          "domain": "oxfam.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true,
-          "homepage": true
-        },
-        {
-          "url": "https://www.reuters.com/",
-          "domain": "reuters.com",
-          "reliability": 95,
-          "bias": "center",
-          "homepage": true
-        },
-        {
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26",
-          "domain": "europa.eu",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 85,
-      "firstSeen": "2026-12-01T06:08:21.919Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-13T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6ed6edff3acb",
-      "headline": "Haitian, Salvadoran Forces Press Offensive to Retake Carrefour From Gangs",
-      "summary": "Haitian police, a UN-backed Gang Suppression Force, and roughly 2,500 Salvadoran troops launched a seaborne assault to retake gang-held Carrefour in Port-au-Prince. Hundreds of residents fled as gangs beat and extorted those escaping.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 18.54,
-      "lon": -72.4,
-      "locationName": "Port-au-Prince, Haiti",
-      "countryCode": "HT",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
-          "domain": "france24.com",
-          "reliability": 84,
-          "bias": "center"
-        },
-        {
-          "url": "https://haitiantimes.com/2026/12/07/haiti-forces-reclaim-gang-territory-carrefour/",
-          "domain": "haitiantimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/03/haiti-carrefour-gangs-bukele/8a23d9d8-ef2b-11f1-9a60-dca748881cec_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.africanews.com/2026/12/08/haiti-residents-flee-as-anti-gang-forces-continue-operations-near-the-capital/",
-          "domain": "africanews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-03/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://news.un.org/en/story/2026/12/1168907",
-          "domain": "un.org",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.caribbeannationalweekly.com/posts/haiti-displacement-reaches-record-15-million-as-humanitarian-crisis-deepens",
-          "domain": "caribbeannationalweekly.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.washingtontimes.com/news/2026/dec/6/forces-sharpen-attacks-gangs-haitians-dare-dream-new-life",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
-        }
-      ],
-      "trustScore": 83,
-      "firstSeen": "2026-12-01T06:08:21.919Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-14T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
       "id": "c7bb484497cb",
       "headline": "Somali Forces Suffer Heavy Losses Fighting Al-Shabaab and Rival Faction in Baidoa",
       "summary": "Somali National Army and South West State Darawish forces battled al-Shabaab and fighters aligned with a rival political faction in Baidoa starting December 6-7. Somali forces claim over 100 al-Shabaab fighters killed, but around 80 Somali soldiers also died; separately, a senior al-Shabaab commander was killed in a December 3 US airstrike in Lower Shabelle.",
@@ -595,15 +477,35 @@
     },
     {
       "id": "56f17dd8daca",
-      "headline": "Myanmar Military Kills Nearly 80 Civilians in Nationwide Offensive, UN Condemns",
-      "summary": "Myanmar's military struck a wedding venue, a residential area and a school as part of a nationwide offensive, killing nearly 80 civilians. The United Nations condemned the strikes as part of the junta's intensifying campaign against resistance forces.",
+      "headline": "UNICEF Says Myanmar Junta Airstrikes Killed Dozen Children as World Bank Slashes Growth Forecast",
+      "summary": "UNICEF said junta airstrikes near Sinbaungwe, Magway Region, killed more than a dozen children, with additional strikes in Shan and Rakhine states also harming children. The World Bank's December 8 Myanmar Economic Monitor cut its FY26/27 growth forecast to 1% from 2%, citing 21.6% inflation and conflict disruption.",
       "category": "conflict",
       "severity": 4,
-      "lat": 20.15,
-      "lon": 94.93,
+      "lat": 19.9,
+      "lon": 94.7,
       "locationName": "Magway Region, Myanmar",
       "countryCode": "MM",
       "sources": [
+        {
+          "url": "https://news.un.org/en/story/2026/12/1168915",
+          "domain": "un.org",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.unicef.org/press-releases/unicef-statement-deadly-airstrikes-myanmar-deepening-suffering-children-already",
+          "domain": "unicef.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/rising-costs-weigh-on-myanmar-s-economy-as-growth-outlook-weakens",
+          "domain": "worldbank.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
         {
           "url": "https://www.usnews.com/news/world/articles/2026-12-01/myanmar-military-strikes-central-heartland-to-crush-resistance",
           "domain": "usnews.com",
@@ -631,19 +533,6 @@
           "unrated": true
         },
         {
-          "url": "https://news.un.org/en/story/2026/12/1168915",
-          "domain": "un.org",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.unicef.org/press-releases/unicef-statement-deadly-airstrikes-myanmar-deepening-suffering-children-already",
-          "domain": "unicef.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
           "url": "https://www.reuters.com/",
           "domain": "reuters.com",
           "reliability": 95,
@@ -663,18 +552,64 @@
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
         }
       ],
-      "trustScore": 80,
+      "trustScore": 79,
       "firstSeen": "2026-11-24T06:05:16.230Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-13T06:08:55.341Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a023f12ba4b9",
+      "headline": "Taganrog Drone Plant Strike Death Toll Rises to 14 as Russia Declares Day of Mourning",
+      "summary": "The death toll from Ukraine's missile strike on a drone plant in Taganrog, Russia, rose to 14, with nine people still missing and dozens injured. Rostov region Governor Yuri Slyusar declared December 11 a regional day of mourning.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 60,
+      "lon": 90,
+      "locationName": "Taganrog, Russia",
+      "countryCode": "RU",
+      "sources": [
+        {
+          "url": "https://en.apa.az/cis-countries/death-toll-from-ukrainian-strikes-on-russias-taganrog-rises-to-14-nine-missing-dozens-injured-541510",
+          "domain": "apa.az",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wncy.com/2026/12/10/death-toll-from-ukrainian-attack-on-russias-taganrog-rises-to-14-governor-says/",
+          "domain": "wncy.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+          "domain": "kyivindependent.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/russian-official-speaks-of-major-tragedy-after-ukrainian-strike-on-taganrog",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.investing.com/news/world-news/eight-killed-in-ukrainian-attack-on-russias-taganrog-governor-says-5077093",
+          "domain": "investing.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 68,
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -956,66 +891,6 @@
       "isBreaking": false
     },
     {
-      "id": "6d55a2e85633",
-      "headline": "Israeli Strike Kills Hamas Military-Wing Chief Nafiz Sobaih in Gaza City",
-      "summary": "An Israeli airstrike hit an apartment building in Gaza City before dawn, killing Hamas military-wing chief Nafiz Sobaih and three other commanders, confirmed by Netanyahu and Defense Minister Katz. Palestinian health officials said six people total were killed, including two children, and 12 were injured; Sobaih is the third Hamas military-wing leader killed by Israel since October 2024.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 31.5017,
-      "lon": 34.4668,
-      "locationName": "Gaza City, Gaza Strip",
-      "countryCode": "PS",
-      "sources": [
-        {
-          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
-          "domain": "japantimes.co.jp",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 64,
-      "firstSeen": "2026-12-07T06:07:31.335Z",
-      "lastUpdated": "2026-12-07T06:07:31.335Z",
-      "expiresAt": "2026-12-11T06:07:31.335Z",
-      "isBreaking": false
-    },
-    {
-      "id": "770c9631ee4f",
-      "headline": "AfD's Siegmund Elected Premier of Saxony-Anhalt, First Far-Right German State Government Since WWII",
-      "summary": "Ulrich Siegmund of the far-right Alternative for Germany was elected state premier of Saxony-Anhalt with 44 votes, following defections that broke the mainstream parties' 'firewall' against the AfD. It marks the first far-right-led German state government since World War II.",
-      "category": "politics",
-      "severity": 4,
-      "lat": 52.1205,
-      "lon": 11.6276,
-      "locationName": "Magdeburg, Germany",
-      "countryCode": "DE",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
-          "domain": "foreignpolicy.com",
-          "reliability": 80,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 56,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-13T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
       "id": "77e04894a2f3",
       "headline": "New York Measles Outbreak Grows to 365 Cases Statewide, Second Child Dies",
       "summary": "New York's Department of Health reported 365 confirmed measles cases statewide, with 53 hospitalizations and Seneca County accounting for about 159 cases. A second unvaccinated child has died from the disease. Gov. Hochul extended the state's disaster emergency and expanded MMR-vaccination authority to midwives.",
@@ -1093,6 +968,45 @@
       "firstSeen": "2026-12-10T15:25:54.348Z",
       "lastUpdated": "2026-12-10T15:25:54.348Z",
       "expiresAt": "2026-12-14T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5dcab4fa3677",
+      "headline": "Russian Missile Barrage Hits Kyiv, Dnipro, Kharkiv and Kryvyi Rih, Killing at Least Two",
+      "summary": "Russia launched an overnight barrage on December 11 that included 16 ballistic missiles fired at Kyiv and Dnipro within an hour, according to President Zelensky, damaging a bridge in Dnipro and disrupting Kyiv's metro and utilities. At least two people were killed in the Kyiv region and about 16 injured in Zaporizhzhia.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 50.45,
+      "lon": 30.52,
+      "locationName": "Kyiv, Ukraine",
+      "countryCode": "UA",
+      "sources": [
+        {
+          "url": "https://en.h.ua/2026/12/11/russia-attacks-ukraine-missiles-drones",
+          "domain": "h.ua",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92645",
+          "domain": "kyivpost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://sureno.ai/news/2026-12-11/ukraine-russia-war-latest-kyiv-and-dnipro-hammered-with-ballistic-missiles-as-60aef23e",
+          "domain": "sureno.ai",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -1185,6 +1099,231 @@
       "isBreaking": false
     },
     {
+      "id": "6ed6edff3acb",
+      "headline": "Gang Reprisals in Carrefour, Haiti Spark Mass Flight as Government Preps Léogâne Relocation Camp",
+      "summary": "Following the police and Salvadoran-backed offensive to retake Carrefour, gang members have launched reprisal attacks, burning vehicles and extorting fleeing civilians. Hundreds have fled to Champ-de-Mars, and the Haitian government is preparing a relocation camp in Léogâne.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 18.54,
+      "lon": -72.4,
+      "locationName": "Carrefour, Haiti",
+      "countryCode": "HT",
+      "sources": [
+        {
+          "url": "https://haitiantimes.com/2026/12/10/haiti-carrefour-residents-continue-fleeing-gangs-government-relocation-leogane/",
+          "domain": "haitiantimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://taipeitimes.com/News/world/archives/2026/12/11/2003869285",
+          "domain": "taipeitimes.com",
+          "reliability": 72,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
+          "domain": "france24.com",
+          "reliability": 84,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/03/haiti-carrefour-gangs-bukele/8a23d9d8-ef2b-11f1-9a60-dca748881cec_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.africanews.com/2026/12/08/haiti-residents-flee-as-anti-gang-forces-continue-operations-near-the-capital/",
+          "domain": "africanews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-03/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://news.un.org/en/story/2026/12/1168907",
+          "domain": "un.org",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.caribbeannationalweekly.com/posts/haiti-displacement-reaches-record-15-million-as-humanitarian-crisis-deepens",
+          "domain": "caribbeannationalweekly.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 84,
+      "firstSeen": "2026-12-01T06:08:21.919Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6f84faa19cec",
+      "headline": "Putin Calls Donetsk Capture 'Inevitable,' Declines Timeline to End War, Vows to Bolster Kaliningrad",
+      "summary": "At his annual year-end press conference on December 10, Vladimir Putin said the capture of Donetsk was 'inevitable' and declined to give a timeline for ending the war in Ukraine. He vowed to bolster defenses in Kaliningrad and touted Russia's nuclear arsenal relative to NATO.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 55.76,
+      "lon": 37.62,
+      "locationName": "Moscow, Russia",
+      "countryCode": "RU",
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+          "domain": "france24.com",
+          "reliability": 84,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92289",
+          "domain": "kyivpost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/kremlin-says-no-new-ukraine-peace-193635735.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/",
+          "domain": "intellinews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+          "domain": "europa.eu",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://english.nv.ua/nation/ukraine-us-eu-and-nato-say-they-are-ready-for-peace-talks-with-russia-50665416.html",
+          "domain": "nv.ua",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 83,
+      "firstSeen": "2026-12-07T06:07:31.335Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1b5d6d626c38",
+      "headline": "El Niño Red Alerts Expand to 305 Peru Districts as Rare Storm Threatens Santiago, Chile",
+      "summary": "Peru's disaster agency identified 305 districts at high or very-high risk of landslides and flooding, with red alerts in Piura and Tumbes potentially affecting up to 5.3 million people. Chile issued unusual storm and hail alerts for the Santiago area for December 11-13, atypical weather for Chile in December.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": -5.19,
+      "lon": -80.63,
+      "locationName": "Piura, Peru",
+      "countryCode": "PE",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount",
+          "domain": "iom.int",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/americas/storm-hits-chile-prompting-red-alert-school-closures-across-santiago/4088211",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.latintimes.com/peru-305-districts-landslide-flood-risk-602451",
+          "domain": "latintimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/06/ecuador-weather-rain-killed-landslide-floods/92be86fa-f19d-11f1-86fa-1c77a3d526b5_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/07/latam-ecuador-el-nino-floods/7911796662732",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.riotimesonline.com/ecuador-landslide-santo-domingo-nuevo-israel-five-children/",
+          "domain": "riotimesonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 82,
+      "firstSeen": "2026-12-07T06:07:31.335Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "e8c2b6f7651e",
       "headline": "NATO Forward-Deploys AWACS to Poland After Russian Missile and Drone Incursions",
       "summary": "NATO's Supreme Allied Commander Europe authorized the forward deployment of AWACS surveillance aircraft to Poland following incidents involving Russian Kh-101 missiles and drones entering Polish airspace. The move follows Poland's repeated interceptions of Russian reconnaissance aircraft over the Baltic Sea.",
@@ -1235,66 +1374,73 @@
       "isBreaking": false
     },
     {
-      "id": "6f84faa19cec",
-      "headline": "Putin Orders Russian Forces to Seize All of Zaporizhzhia and Donetsk Regions",
-      "summary": "Putin told his military chief Gerasimov on December 9 that Russia will take all of the Zaporizhzhia region and prioritize completing its capture of the remaining parts of Donetsk. Gerasimov said troops are nearing the suburbs of Zaporizhzhia city.",
-      "category": "conflict",
+      "id": "c246afc41fed",
+      "headline": "South Korea's Constitutional Court Opens Impeachment Trial of Chief Justice Cho Hee-dae",
+      "summary": "South Korea's National Assembly voted 169-4 on December 10 to impeach Chief Justice Cho Hee-dae over his handling of martial-law-related cases involving former President Yoon. The Constitutional Court formally opened the impeachment trial on December 11, with a ruling due within 180 days.",
+      "category": "politics",
       "severity": 3,
-      "lat": 47.84,
-      "lon": 35.14,
-      "locationName": "Zaporizhzhia, Ukraine",
-      "countryCode": "UA",
+      "lat": 37.57,
+      "lon": 126.98,
+      "locationName": "Seoul, South Korea",
+      "countryCode": "KR",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.kyivpost.com/post/92289",
-          "domain": "kyivpost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/kremlin-says-no-new-ukraine-peace-193635735.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/",
-          "domain": "intellinews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
-          "domain": "europa.eu",
+          "url": "https://asia.nikkei.com/politics/south-korean-parliament-impeaches-chief-justice-over-martial-law-cases",
+          "domain": "nikkei.com",
           "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://english.nv.ua/nation/ukraine-us-eu-and-nato-say-they-are-ready-for-peace-talks-with-russia-50665416.html",
-          "domain": "nv.ua",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/",
+          "domain": "japantimes.co.jp",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases",
+          "domain": "scmp.com",
+          "reliability": 76,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/08/democratic-party-cho-hee-dae/9151796773505/",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261208/dpk-to-review-chief-justices-impeachment-motion-ahead-of-possible-vote-this-week",
+          "domain": "koreatimes.co.kr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/korea/senior-judges-from-across-nation-reiterate-opposition-to-dps-push-to-impeach-chief-justice/13007512",
+          "domain": "koreajoongangdaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10952493",
+          "domain": "koreaherald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://en.sedaily.com/society/2026/12/06/concerns-mount-at-home-and-abroad-over-chief-justice",
+          "domain": "sedaily.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 80,
-      "firstSeen": "2026-12-07T06:07:31.335Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
+      "trustScore": 81,
+      "firstSeen": "2026-12-06T06:07:23.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -1361,61 +1507,54 @@
       "isBreaking": false
     },
     {
-      "id": "c246afc41fed",
-      "headline": "South Korea's Opposition Formally Files Impeachment Motion Against Chief Justice",
-      "summary": "South Korea's ruling Democratic Party formally submitted a 269-page impeachment motion against Chief Justice Cho Hee-dae on December 9, only the second such motion in the country's history. A vote is expected within a week amid an opposition sit-in.",
-      "category": "politics",
+      "id": "6862ceadabbb",
+      "headline": "Cyclone Kaani Makes Landfall in Maldives in Rare Twin-Cyclone Event",
+      "summary": "Cyclone Kaani made landfall near Laamu Kadhdhoo, Maldives, around 1:30-2:30am on December 11 with sustained winds of 110-120km/h. President Muizzu declared a national disaster as Kaani formed a rare 'twin cyclone' pair with Cyclone Bertrand mirrored across the equator.",
+      "category": "disaster",
       "severity": 3,
-      "lat": 37.5665,
-      "lon": 126.978,
-      "locationName": "Seoul, South Korea",
-      "countryCode": "KR",
+      "lat": 1.87,
+      "lon": 73.52,
+      "locationName": "Laamu Atoll, Maldives",
+      "countryCode": "MV",
       "sources": [
         {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/08/democratic-party-cho-hee-dae/9151796773505/",
-          "domain": "upi.com",
-          "reliability": 82,
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/cyclone-twins-kaani-bertrand-watch/",
+          "domain": "bostonglobe.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://english.sun.mv/111176",
+          "domain": "sun.mv",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.deccanherald.com/environment/twin-cyclones-spinning-near-the-equator-trigger-rare-december-weather-event-4250178",
+          "domain": "deccanherald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.arabnews.com/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3015862",
+          "domain": "arabnews.com",
+          "reliability": 64,
           "bias": "center"
         },
         {
-          "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/south-korea-impeach-judge-martial-law/",
-          "domain": "japantimes.co.jp",
-          "reliability": 82,
+          "url": "https://v2.meteorology.gov.mv/content/bulletins/cyclone-kaani-bulletin-no-1",
+          "domain": "meteorology.gov.mv",
+          "reliability": 85,
           "bias": "center"
-        },
-        {
-          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261208/dpk-to-review-chief-justices-impeachment-motion-ahead-of-possible-vote-this-week",
-          "domain": "koreatimes.co.kr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.koreajoongangdaily.com/korea/senior-judges-from-across-nation-reiterate-opposition-to-dps-push-to-impeach-chief-justice/13007512",
-          "domain": "koreajoongangdaily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10952493",
-          "domain": "koreaherald.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://en.sedaily.com/society/2026/12/06/concerns-mount-at-home-and-abroad-over-chief-justice",
-          "domain": "sedaily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
         }
       ],
       "trustScore": 78,
-      "firstSeen": "2026-12-06T06:07:23.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -1542,6 +1681,76 @@
       "isBreaking": false
     },
     {
+      "id": "af53ce244a27",
+      "headline": "Houthi Missile Strikes Riyadh's Kingdom Tower in Seventh Attack, Injuring 13",
+      "summary": "A Houthi missile struck the Kingdom Tower landmark in central Riyadh around 1:27am on December 9, injuring 13 people, seven Saudi and six foreign nationals. It is the seventh such strike on the Saudi capital, following an earlier attack on the Faisaliah Tower.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "locationName": "Riyadh, Saudi Arabia",
+      "countryCode": "SA",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+          "domain": "thenationalnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-08/missile-hits-central-riyadh-after-houthis-threaten-to-attack-tower-reuters-witness-says",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.brecorder.com/news/40452217/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital",
+          "domain": "brecorder.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
+          "domain": "dawn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/yemen-s-houthis-threaten-to-hit-saudi-skyscraper-aramco-hq",
+          "domain": "freemalaysiatoday.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 72,
+      "firstSeen": "2026-12-06T06:07:23.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "def79db51803",
       "headline": "Nipah Virus Outbreak Kills Five in Telangana, India, Hundreds Quarantined",
       "summary": "A Nipah virus outbreak in Jagtial and Karimnagar, Telangana, has grown to five confirmed deaths, including a healthcare worker infected via secondary transmission. Between 468 and 700 people have been quarantined, with contaminated palm toddy suspected as the source and a national mobile lab deployed.",
@@ -1588,70 +1797,6 @@
       ],
       "trustScore": 72,
       "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "af53ce244a27",
-      "headline": "Houthi Missiles Hit Riyadh Towers in Sixth Strike Since November, Latest at Faisaliah Tower",
-      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on December 6, causing no injuries, three days before a missile hit the Kingdom Tower and wounded 13 — the sixth such strike on the Saudi capital since November.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 24.71,
-      "lon": 46.68,
-      "locationName": "Riyadh, Saudi Arabia",
-      "countryCode": "SA",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
-          "domain": "thenationalnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-08/missile-hits-central-riyadh-after-houthis-threaten-to-attack-tower-reuters-witness-says",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.brecorder.com/news/40452217/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital",
-          "domain": "brecorder.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
-          "domain": "dawn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/yemen-s-houthis-threaten-to-hit-saudi-skyscraper-aramco-hq",
-          "domain": "freemalaysiatoday.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 71,
-      "firstSeen": "2026-12-06T06:07:23.435Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-12T06:10:52.435Z",
       "isBreaking": false
@@ -1744,6 +1889,42 @@
       "firstSeen": "2026-12-09T15:25:06.381Z",
       "lastUpdated": "2026-12-09T15:25:06.381Z",
       "expiresAt": "2026-12-11T15:25:06.381Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a1d245ac3444",
+      "headline": "Drone Attack Targeting Colombian President Kills Two Civilians in Pasto",
+      "summary": "An explosive drone apparently aimed at President de la Espriella's helicopter missed its target and killed two civilians, Miriam Riascos and her father Hugo Riascos, in Pasto, Nariño, on December 9. Authorities blame FARC dissidents and arrested four suspects by December 10.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 1.21,
+      "lon": -77.28,
+      "locationName": "Pasto, Colombia",
+      "countryCode": "CO",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/latam-colombia-president-drone-attack/1161796876613",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -1961,6 +2142,117 @@
       "isBreaking": false
     },
     {
+      "id": "06a70f1cc9ed",
+      "headline": "Trump Administration Asks Supreme Court to Block Restored Venezuelan TPS Before Dec 15 Deadline",
+      "summary": "The Trump administration petitioned the US Supreme Court to block a lower court's reinstatement of Temporary Protected Status for Venezuelans, ahead of a December 15 deadline. A federal court had ruled the administration unlawfully ended the deportation protections for hundreds of thousands of Venezuelans.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 38.89,
+      "lon": -77,
+      "locationName": "Washington, D.C., United States",
+      "countryCode": "US",
+      "subdivision": "US-DC",
+      "sources": [
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-08/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-court-rules",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/dhs-asks-supreme-court-block-deportation-amnesty-venezuelans/",
+          "domain": "washingtontimes.com",
+          "reliability": 58,
+          "bias": "right"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/enough-enough-doj-brings-venezuela-221506189.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1cc4e5a2dd2e",
+      "headline": "China's Consumer Inflation Slows to 0.6%, Deepening Deflation Concerns",
+      "summary": "China's November consumer price index rose just 0.6% year-on-year, the weakest reading since July, driven by a 3.7% drop in food prices. Producer prices rose 5.3%, and economists warn of renewed deflation risk.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 39.9,
+      "lon": 116.41,
+      "locationName": "Beijing, China",
+      "countryCode": "CN",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.semafor.com/article/12/09/2026/chinese-consumer-inflation-slows-raising-deflation-fears",
+          "domain": "semafor.com",
+          "reliability": 78,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-10T06:10:52.435Z",
+      "expiresAt": "2026-12-12T06:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "2412ca705dc5",
+      "headline": "China Fires Water Cannon on Philippine Coast Guard Ship Near Ilocos Norte, US Condemns",
+      "summary": "A Chinese coast guard vessel used a water cannon against a Philippine coast guard ship off Burgos, Ilocos Norte, a new flashpoint closer to the Philippine mainland than previous incidents. The United States explicitly condemned China's action alongside Manila.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 18.53,
+      "lon": 120.58,
+      "locationName": "Burgos, Ilocos Norte, Philippines",
+      "countryCode": "PH",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-06/us-and-philippines-condemn-chinas-use-of-a-water-cannon-against-a-manila-coast-guard-ship",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://mb.com.ph/2026/12/06/philippines-lodges-diplomatic-protest-vs-china-over-harassment-of-pcg-vessel",
+          "domain": "mb.com.ph",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wtop.com/world/2026/12/us-and-philippines-condemn-chinas-use-of-a-water-cannon-against-a-manila-coast-guard-ship/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2026-12-07T06:07:31.335Z",
+      "lastUpdated": "2026-12-09T06:08:55.341Z",
+      "expiresAt": "2026-12-11T06:08:55.341Z",
+      "isBreaking": false
+    },
+    {
       "id": "aee4cd8ef640",
       "headline": "Fatal Shooting at Normandale Community College Leaves Man Dead, Juvenile in Custody",
       "summary": "A man was fatally shot in the neck in a parking lot at Normandale Community College on Wednesday night and died at the scene. A juvenile male later surrendered to police and is now in custody.",
@@ -2039,80 +2331,6 @@
       "isBreaking": false
     },
     {
-      "id": "1cc4e5a2dd2e",
-      "headline": "China's Consumer Inflation Slows to 0.6%, Deepening Deflation Concerns",
-      "summary": "China's November consumer price index rose just 0.6% year-on-year, the weakest reading since July, driven by a 3.7% drop in food prices. Producer prices rose 5.3%, and economists warn of renewed deflation risk.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 39.9,
-      "lon": 116.41,
-      "locationName": "Beijing, China",
-      "countryCode": "CN",
-      "sources": [
-        {
-          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.semafor.com/article/12/09/2026/chinese-consumer-inflation-slows-raising-deflation-fears",
-          "domain": "semafor.com",
-          "reliability": 78,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 64,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2412ca705dc5",
-      "headline": "China Fires Water Cannon on Philippine Coast Guard Ship Near Ilocos Norte, US Condemns",
-      "summary": "A Chinese coast guard vessel used a water cannon against a Philippine coast guard ship off Burgos, Ilocos Norte, a new flashpoint closer to the Philippine mainland than previous incidents. The United States explicitly condemned China's action alongside Manila.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 18.53,
-      "lon": 120.58,
-      "locationName": "Burgos, Ilocos Norte, Philippines",
-      "countryCode": "PH",
-      "sources": [
-        {
-          "url": "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-06/us-and-philippines-condemn-chinas-use-of-a-water-cannon-against-a-manila-coast-guard-ship",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://mb.com.ph/2026/12/06/philippines-lodges-diplomatic-protest-vs-china-over-harassment-of-pcg-vessel",
-          "domain": "mb.com.ph",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wtop.com/world/2026/12/us-and-philippines-condemn-chinas-use-of-a-water-cannon-against-a-manila-coast-guard-ship/",
-          "domain": "wtop.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 64,
-      "firstSeen": "2026-12-07T06:07:31.335Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
       "id": "acb89dc82280",
       "headline": "Mississippi Legislature Reviews New Redistricting Maps in Second Special Session",
       "summary": "Gov. Tate Reeves convened a second special legislative session on December 9 to redraw Mississippi's state House and Senate maps ahead of the 2027 elections. Republicans say the new maps are more compact, while critics warn the mid-decade redraw could dilute Black voters' influence.",
@@ -2152,6 +2370,36 @@
       "isBreaking": false
     },
     {
+      "id": "f98f071a5458",
+      "headline": "Armenia-Azerbaijan Peace Track Advances as Trump Lifts Decades-Old US Restrictions",
+      "summary": "Armenian and Azerbaijani officials met in Ganja to advance their peace agenda, as US President Trump permanently lifted 34-year-old Section 907 restrictions on US aid to Azerbaijan. The moves come amid broader US-brokered efforts to normalize relations between the two countries.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 40.6828,
+      "lon": 46.3606,
+      "locationName": "Ganja, Azerbaijan",
+      "countryCode": "AZ",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.forbes.com/sites/marktemnycky/2026/12/07/what-the-us-azerbaijan-charter-means-for-russia-and-ukraine/",
+          "domain": "forbes.com",
+          "reliability": 68,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-09T06:08:55.341Z",
+      "expiresAt": "2026-12-11T06:08:55.341Z",
+      "isBreaking": false
+    },
+    {
       "id": "a838730959a2",
       "headline": "Hochul Expands National Guard to 35 More NYC Subway Stations After Fatal Beating of Chef",
       "summary": "New York City chef Liang Jie Cai, 42, died days after being beaten by three minors on a Brooklyn subway platform. Gov. Kathy Hochul responded by expanding National Guard deployment to 35 additional subway stations, bringing the total above 200, while the NYPD added 100 extra officers daily to patrols.",
@@ -2188,66 +2436,6 @@
       "firstSeen": "2026-12-09T15:25:06.381Z",
       "lastUpdated": "2026-12-09T15:25:06.381Z",
       "expiresAt": "2026-12-11T15:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6862ceadabbb",
-      "headline": "Cyclone Kaani Nears Maldives, Threatening First Direct Strike in 150 Years",
-      "summary": "Cyclonic Storm Kaani is intensifying in the equatorial Indian Ocean and forecast to become a severe cyclonic storm with 110-130km/h winds as it crosses the Maldives around December 11 — potentially the first direct strike on the islands in about 150 years. Sri Lanka has reported more than 23,000 people affected and 2,400 evacuated from associated monsoon rains.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 4.18,
-      "lon": 73.51,
-      "locationName": "Malé, Maldives",
-      "countryCode": "MV",
-      "sources": [
-        {
-          "url": "https://www.arabnews.com/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3015862",
-          "domain": "arabnews.com",
-          "reliability": 64,
-          "bias": "center"
-        },
-        {
-          "url": "https://v2.meteorology.gov.mv/content/bulletins/cyclone-kaani-bulletin-no-1",
-          "domain": "meteorology.gov.mv",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f98f071a5458",
-      "headline": "Armenia-Azerbaijan Peace Track Advances as Trump Lifts Decades-Old US Restrictions",
-      "summary": "Armenian and Azerbaijani officials met in Ganja to advance their peace agenda, as US President Trump permanently lifted 34-year-old Section 907 restrictions on US aid to Azerbaijan. The moves come amid broader US-brokered efforts to normalize relations between the two countries.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 40.6828,
-      "lon": 46.3606,
-      "locationName": "Ganja, Azerbaijan",
-      "countryCode": "AZ",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.forbes.com/sites/marktemnycky/2026/12/07/what-the-us-azerbaijan-charter-means-for-russia-and-ukraine/",
-          "domain": "forbes.com",
-          "reliability": 68,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-11T06:08:55.341Z",
       "isBreaking": false
     },
     {
@@ -2385,36 +2573,6 @@
           "domain": "abcnews.com",
           "reliability": 82,
           "bias": "center"
-        }
-      ],
-      "trustScore": 58,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "aa8dced5bec6",
-      "headline": "North Korea Fires Short-Range Ballistic Missiles in First Test in 40 Days",
-      "summary": "North Korea fired multiple short-range ballistic missiles on December 9, with one traveling more than 800km. It was the first such test in about 40 days, coming days after Kim Jong Un's visit to China.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 39.04,
-      "lon": 125.76,
-      "locationName": "Pyongyang, North Korea",
-      "countryCode": "KP",
-      "sources": [
-        {
-          "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
-          "domain": "japantimes.co.jp",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/09/korea-south-north-launch-projectile/1bdf11b8-f3a4-11f1-86fa-1c77a3d526b5_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
         }
       ],
       "trustScore": 58,
@@ -2590,6 +2748,120 @@
       "isBreaking": false
     },
     {
+      "id": "634ed18c6694",
+      "headline": "Nearly 1,700 Refugees, Mostly Children, Flee to Burundi as Fighting Nears Uvira, DRC",
+      "summary": "More than 1,725 refugees, mostly unaccompanied children, have crossed into Burundi since November 30 fleeing fighting as M23-allied forces advance toward Uvira in eastern DRC. The International Rescue Committee called it Burundi's largest refugee influx in a year.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": -3.3983,
+      "lon": 29.1442,
+      "locationName": "Uvira border area, DR Congo/Burundi",
+      "countryCode": "CD",
+      "sources": [
+        {
+          "url": "https://www.rescue.org/press-release/burundi-sees-largest-influx-refugees-year-1725-people-mostly-children-flee-conflict",
+          "domain": "rescue.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians",
+          "domain": "hrw.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "257341571950",
+      "headline": "Asian Stock Markets Plunge as Wall Street Rout Spreads on Fed, AI Financing Fears",
+      "summary": "Asian equity markets tumbled on December 11 following a Wall Street selloff driven by a hawkish Federal Reserve outlook, hot US core inflation data and doubts over AI financing. South Korea's KOSPI fell as much as 4.4%, triggering a sell-side circuit breaker, while Japan's Nikkei dropped about 3%.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 37.57,
+      "lon": 126.98,
+      "locationName": "Seoul, South Korea",
+      "countryCode": "KR",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://en.sedaily.com/market/2026/12/11/kospi-plunges-over-4-percent-in-early-trade-triggering-sell",
+          "domain": "sedaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/",
+          "domain": "mlq.ai",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0281c6bf4c46",
+      "headline": "EU Reaches Deal on 'Military Schengen' to Speed Cross-Border Troop Movements",
+      "summary": "The European Parliament and Council reached a provisional deal on December 10 on a Military Mobility Regulation, creating 5-day cross-border military transport permits, an emergency response mechanism and a solidarity pool. The rules aim to speed movement of troops and equipment across the bloc amid heightened security concerns.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 50.85,
+      "lon": 4.35,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
+      "sources": [
+        {
+          "url": "https://theprint.in/world/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc/3122590/",
+          "domain": "theprint.in",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/10/eu-military-mobility-rules/",
+          "domain": "thedefensepost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 53,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "774963e4a925",
       "headline": "Trump Administration Suspends Federal Funding for California Coastal Management Program",
       "summary": "NOAA found California's coastal management program out of compliance, citing its opposition to offshore drilling, penalties against Sable Offshore, and a settlement involving a SpaceX-linked commissioner, and suspended about $3.2 million in annual federal funding. California officials fear the program could be decertified as early as January.",
@@ -2627,6 +2899,75 @@
       "firstSeen": "2026-12-10T15:25:54.348Z",
       "lastUpdated": "2026-12-10T15:25:54.348Z",
       "expiresAt": "2026-12-12T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "181eab2524ef",
+      "headline": "French PM Lecornu Survives Two No-Confidence Votes After Forcing Budget Bill via Article 49.3",
+      "summary": "French Prime Minister Sébastien Lecornu invoked Article 49.3 on December 8 to force part of the 2027 social-security budget through parliament without a vote, triggering two no-confidence motions from the Socialists and France Unbowed. He survived both votes on December 11 after the far-right National Rally declined to back censure.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 48.86,
+      "lon": 2.35,
+      "locationName": "Paris, France",
+      "countryCode": "FR",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-nears-early-budget-win-as-le-pen-threat-persists",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://aa.com.tr/en/europe/french-lawmakers-to-vote-on-2-no-confidence-motions-against-lecornu-s-government/4154896",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "2e20786191e8",
+      "headline": "Gunmen Kill Teacher, Abduct 25 Students in Kogi State, Nigeria School Attack",
+      "summary": "Gunmen attacked a secondary school in Ogga, Yagba West, Kogi State, on December 8, killing a teacher and abducting 25 students. A joint police, security and military rescue operation has freed three students so far.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 7.95,
+      "lon": 5.8,
+      "locationName": "Ogga, Kogi State, Nigeria",
+      "countryCode": "NG",
+      "sources": [
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+          "domain": "internazionale.it",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.vanguardngr.com/2026/12/kogi-school-attack-19-students-abducted-teacher-killed-police/",
+          "domain": "vanguardngr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -2670,6 +3011,37 @@
       "isBreaking": false
     },
     {
+      "id": "bff523f50c5c",
+      "headline": "Coordinated Cyberattacks Hit Woolworths, Australia Post, Bunnings; ASX Falls Over 2%",
+      "summary": "Coordinated cyberattacks beginning December 4 compromised data at Woolworths (about 14 million records), Australia Post (about 5 million customer records) and Bunnings, and disrupted NAB's online banking with a DDoS attack. Australia's ASX 200 fell 2.1-2.4% on December 11 amid the fallout and a broader market selloff, with no confirmed state actor identified.",
+      "category": "society",
+      "severity": 3,
+      "lat": -33.87,
+      "lon": 151.21,
+      "locationName": "Sydney, Australia",
+      "countryCode": "AU",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+          "domain": "abc.net.au",
+          "reliability": 86,
+          "bias": "center"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
+          "domain": "wikipedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 50,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "81251a980f49",
       "headline": "Violent Clashes Erupt at Anti-Government Protest in Tirana, Albania",
       "summary": "Protesters threw stones and Molotov cocktails at the 192nd day of anti-government protests in Tirana on December 8, injuring six protesters and one police officer. Police responded with water cannon and pepper spray, arresting 20 people including a journalist.",
@@ -2698,6 +3070,224 @@
       "firstSeen": "2026-12-10T06:10:52.435Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-12T06:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "475d537faa35",
+      "headline": "Rubio Calls Sudan War a 'Proxy War,' Urges Immediate 90-Day Ceasefire",
+      "summary": "US Secretary of State Marco Rubio described Sudan's civil war as a 'proxy war' and possibly the world's worst humanitarian crisis, urging an immediate 90-day humanitarian ceasefire. The statement comes amid intensifying fighting between the Sudanese army and the Rapid Support Forces.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 15.5007,
+      "lon": 32.5599,
+      "locationName": "Khartoum, Sudan",
+      "countryCode": "SD",
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/10/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan/",
+          "domain": "thedefensepost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://sudantribune.com/article/322183",
+          "domain": "sudantribune.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://aa.com.tr/en/americas/us-pressing-for-90-day-humanitarian-ceasefire-in-sudan-says-rubio/4153692",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "de21b7e0212d",
+      "headline": "Somalia Reports Highest Weekly Cholera Caseload of 2026 Amid El Niño Flooding",
+      "summary": "The WHO reported 2,514 suspected cholera and acute watery diarrhea cases in Somalia in one week, the highest weekly total of 2026, concentrated in Galkayo. Nine deaths were recorded in Baidoa in the same week, as El Niño flooding has displaced more than 15,000 people since October.",
+      "category": "health",
+      "severity": 3,
+      "lat": 6.7697,
+      "lon": 47.4312,
+      "locationName": "Galkayo, Somalia",
+      "countryCode": "SO",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/africa/somalia-records-highest-weekly-number-of-suspected-cholera-acute-watery-diarrhea-cases-in-2026-who/4148264",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.garoweonline.com/en/news/somalia/somalia-records-highest-weekly-cholera-cases-of-2026-as-floods-worsen-outbreak-who-warns",
+          "domain": "garoweonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://allafrica.com/stories/202612050098.html",
+          "domain": "allafrica.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5a484206dc47",
+      "headline": "RSF and Allied Fighters Kill 14 Civilians in South Kordofan Raid, Sudan",
+      "summary": "RSF and allied SPLM-North fighters raided villages near Al-Abbasiya, South Kordofan, on December 7, killing at least 14 civilians and displacing more than 1,400 people. US Secretary of State Rubio called Sudan's war a 'proxy conflict' and pushed for a 90-day humanitarian ceasefire.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 12.86,
+      "lon": 29.27,
+      "locationName": "South Kordofan, Sudan",
+      "countryCode": "SD",
+      "sources": [
+        {
+          "url": "https://www.democracynow.org/2026/12/9/headlines/rsf_raids_villages_in_sudans_south_kordofan_region_killing_14",
+          "domain": "democracynow.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://darfur24.com/en/2026/12/08/rsf-splm-north-attack-kills-14-civilians-in-south-kordofan/",
+          "domain": "darfur24.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://sudantribune.com/article/322183",
+          "domain": "sudantribune.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-10T06:10:52.435Z",
+      "expiresAt": "2026-12-12T06:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "87803f4f73fd",
+      "headline": "Ethiopian Opposition Warns of Looming Famine in Tigray Amid Renewed Conflict",
+      "summary": "Ethiopia's EPRP called on December 8 for urgent humanitarian and security intervention in Tigray, Wag Hemra, and North Gondar amid near-total crop failure and conflict displacement. FEWS NET projects Emergency-level (IPC Phase 4) hunger in Tigray, Amhara, and Afar by early 2027.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 14.35,
+      "lon": 39.4,
+      "locationName": "Tigray Region, Ethiopia",
+      "countryCode": "ET",
+      "sources": [
+        {
+          "url": "https://addisstandard.com/eprp-calls-for-urgent-humanitarian-response-in-tigray-wag-hemra-north-gondar-says-lives-must-not-be-sacrificed-for-political-calculations/",
+          "domain": "addisstandard.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://martinplaut.com/2026/12/03/ethiopia-federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature/",
+          "domain": "martinplaut.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://anews.com.tr/world/2026/12/07/tigray-forces-claim-killing-19-ethiopian-soldiers-downing-42-drones-amid-renewed-fighting",
+          "domain": "anews.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-10T06:10:52.435Z",
+      "expiresAt": "2026-12-12T06:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "11e697da4e65",
+      "headline": "Pedro Sánchez Resigns as PSOE Leader After Election Defeat",
+      "summary": "Pedro Sánchez resigned as leader of Spain's Socialist party (PSOE) a day after the conservative PP and far-right Vox won a majority in a snap general election. His resignation ends eight years as Spain's prime minister and party leader.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "locationName": "Madrid, Spain",
+      "countryCode": "ES",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/01/europe-today-pedro-sanchez-quits-and-estonia-shuts-border-with-russia",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.spainenglish.com/2026/11/30/pedro-sanchez-quits-as-psoe-leader-after-election-defeat-ending-eight-years-in-power/",
+          "domain": "spainenglish.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-09T06:08:55.341Z",
+      "expiresAt": "2026-12-11T06:08:55.341Z",
+      "isBreaking": false
+    },
+    {
+      "id": "2d72f18d00cb",
+      "headline": "US Steel and Aluminium Tariffs of Up to 50% Strain EU Trade Deal",
+      "summary": "US tariffs on some EU metal products have risen as high as 50%, breaching the 15% ceiling set under the Turnberry trade agreement. EU steel exports to the US have fallen 34%, and the EU faces a December 31 deadline to decide on retaliatory measures.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.alcircle.com/news/us-tariffs-on-50-of-eu-metal-exports-breach-15-cap-putting-transatlantic-aluminum-and-steel-trade-deal-under-pressure-122181",
+          "domain": "alcircle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-09T06:08:55.341Z",
+      "expiresAt": "2026-12-11T06:08:55.341Z",
       "isBreaking": false
     },
     {
@@ -3070,146 +3660,6 @@
       "isBreaking": false
     },
     {
-      "id": "5a484206dc47",
-      "headline": "RSF and Allied Fighters Kill 14 Civilians in South Kordofan Raid, Sudan",
-      "summary": "RSF and allied SPLM-North fighters raided villages near Al-Abbasiya, South Kordofan, on December 7, killing at least 14 civilians and displacing more than 1,400 people. US Secretary of State Rubio called Sudan's war a 'proxy conflict' and pushed for a 90-day humanitarian ceasefire.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 12.86,
-      "lon": 29.27,
-      "locationName": "South Kordofan, Sudan",
-      "countryCode": "SD",
-      "sources": [
-        {
-          "url": "https://www.democracynow.org/2026/12/9/headlines/rsf_raids_villages_in_sudans_south_kordofan_region_killing_14",
-          "domain": "democracynow.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://darfur24.com/en/2026/12/08/rsf-splm-north-attack-kills-14-civilians-in-south-kordofan/",
-          "domain": "darfur24.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://sudantribune.com/article/322183",
-          "domain": "sudantribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "87803f4f73fd",
-      "headline": "Ethiopian Opposition Warns of Looming Famine in Tigray Amid Renewed Conflict",
-      "summary": "Ethiopia's EPRP called on December 8 for urgent humanitarian and security intervention in Tigray, Wag Hemra, and North Gondar amid near-total crop failure and conflict displacement. FEWS NET projects Emergency-level (IPC Phase 4) hunger in Tigray, Amhara, and Afar by early 2027.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 14.35,
-      "lon": 39.4,
-      "locationName": "Tigray Region, Ethiopia",
-      "countryCode": "ET",
-      "sources": [
-        {
-          "url": "https://addisstandard.com/eprp-calls-for-urgent-humanitarian-response-in-tigray-wag-hemra-north-gondar-says-lives-must-not-be-sacrificed-for-political-calculations/",
-          "domain": "addisstandard.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://martinplaut.com/2026/12/03/ethiopia-federal-claims-that-the-tigray-war-is-over-may-yet-again-prove-premature/",
-          "domain": "martinplaut.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://anews.com.tr/world/2026/12/07/tigray-forces-claim-killing-19-ethiopian-soldiers-downing-42-drones-amid-renewed-fighting",
-          "domain": "anews.com.tr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "11e697da4e65",
-      "headline": "Pedro Sánchez Resigns as PSOE Leader After Election Defeat",
-      "summary": "Pedro Sánchez resigned as leader of Spain's Socialist party (PSOE) a day after the conservative PP and far-right Vox won a majority in a snap general election. His resignation ends eight years as Spain's prime minister and party leader.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 40.4168,
-      "lon": -3.7038,
-      "locationName": "Madrid, Spain",
-      "countryCode": "ES",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/12/01/europe-today-pedro-sanchez-quits-and-estonia-shuts-border-with-russia",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.spainenglish.com/2026/11/30/pedro-sanchez-quits-as-psoe-leader-after-election-defeat-ending-eight-years-in-power/",
-          "domain": "spainenglish.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2d72f18d00cb",
-      "headline": "US Steel and Aluminium Tariffs of Up to 50% Strain EU Trade Deal",
-      "summary": "US tariffs on some EU metal products have risen as high as 50%, breaching the 15% ceiling set under the Turnberry trade agreement. EU steel exports to the US have fallen 34%, and the EU faces a December 31 deadline to decide on retaliatory measures.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.alcircle.com/news/us-tariffs-on-50-of-eu-metal-exports-breach-15-cap-putting-transatlantic-aluminum-and-steel-trade-deal-under-pressure-122181",
-          "domain": "alcircle.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-11T06:08:55.341Z",
-      "isBreaking": false
-    },
-    {
       "id": "c88a12fd4fe7",
       "headline": "Saudi-Backed Yemeni Forces Launch Major Offensive Against Houthi Positions",
       "summary": "Saudi-backed Yemeni government forces launched a multi-front offensive, claiming more than 500 strikes, against Houthi positions across Saada, Marib, Al-Jawf, Taiz, Al-Dhale, and Hodeidah. The offensive follows a series of Houthi missile strikes on Riyadh.",
@@ -3266,37 +3716,6 @@
         }
       ],
       "trustScore": 48,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-12T06:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "a023f12ba4b9",
-      "headline": "Ukrainian Missile Strike on Russian Drone Plant in Taganrog Kills Eight",
-      "summary": "Ukraine struck the Atlant Aero drone plant in Taganrog, Russia, with Neptune cruise missiles on December 9, killing eight and injuring 77-78 people. The strike also damaged nearby apartment buildings and a college campus.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 60,
-      "lon": 90,
-      "locationName": "Taganrog, Rostov Oblast, Russia",
-      "countryCode": "RU",
-      "sources": [
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-09/russian-official-speaks-of-major-tragedy-after-ukrainian-strike-on-taganrog",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.investing.com/news/world-news/eight-killed-in-ukrainian-attack-on-russias-taganrog-governor-says-5077093",
-          "domain": "investing.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 47,
       "firstSeen": "2026-12-10T06:10:52.435Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-12T06:10:52.435Z",
@@ -3526,6 +3945,220 @@
       "isBreaking": false
     },
     {
+      "id": "770c9631ee4f",
+      "headline": "AfD's Siegmund Challenges Germany's 'Firewall' Policy in Berlin Debut With Merz",
+      "summary": "Two days after becoming Saxony-Anhalt's premier, the AfD's Siegmund attended a Bundesrat state-premiers meeting with Chancellor Merz in Berlin on December 10, calling the political 'firewall' against the far right 'an illusion'. It was his first appearance at the national level since taking office.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 52.52,
+      "lon": 13.41,
+      "locationName": "Berlin, Germany",
+      "countryCode": "DE",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/german-far-right-state-premier-issues-warnings-in-berlin-debut",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-10/afd-premier-challenges-germanys-firewall-at-state-leaders-meeting",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/afds-first-state-premier-makes-040341906.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+          "domain": "foreignpolicy.com",
+          "reliability": 80,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 86,
+      "firstSeen": "2026-12-09T06:08:55.341Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6d55a2e85633",
+      "headline": "Israeli Strikes Kill Hamas Commanders in Gaza City Amid Winter Storms",
+      "summary": "Israeli strikes killed Hamas commanders Muhammad As'ad Dib Tabil and Abdellatif Arafat al-Abd Abu Qamar in Gaza City, with Israel accusing them of rebuilding the group's military capability. The strikes follow the earlier killing of Hamas military-wing chief Nafiz Sobaih in the same city.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 31.5017,
+      "lon": 34.4668,
+      "locationName": "Gaza City, Gaza Strip",
+      "countryCode": "PS",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.timesofisrael.com/idf-says-two-hamas-commanders-killed-in-gaza-strikes-winter-storm-batters-enclave/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.i24news.tv/en/news/israel/defense/artc-israel-says-gaza-city-strikes-killed-two-hamas-commanders",
+          "domain": "i24news.tv",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
+          "domain": "japantimes.co.jp",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 77,
+      "firstSeen": "2026-12-07T06:07:31.335Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6f0ed9f23ce9",
+      "headline": "UK Imposes Blanket Visitor-Visa Ban on Eritrean Nationals Over Deportee Refusals",
+      "summary": "The United Kingdom imposed a visitor-visa ban of up to six months on all Eritrean nationals effective December 10, after Eritrea refused to accept deportee returns since March 2026. It marks the UK's first-ever blanket visa ban targeting one country's visitors.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 51.51,
+      "lon": -0.13,
+      "locationName": "London, United Kingdom",
+      "countryCode": "GB",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/halts-visas-eritreans/5581796922798/",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 72,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "aa8dced5bec6",
+      "headline": "North Korea Fires Ballistic Missiles for Second Straight Day After Kim's China Visit",
+      "summary": "North Korea fired short-range ballistic missiles with an estimated range of about 900km on December 10, the second consecutive day of launches. The tests follow Kim Jong Un's recent state visit to China.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 39,
+      "lon": 127.5,
+      "locationName": "Pyongyang, North Korea",
+      "countryCode": "KP",
+      "sources": [
+        {
+          "url": "https://www.clickondetroit.com/news/2026/12/10/north-korea-performs-ballistic-missile-tests-for-2nd-consecutive-day/",
+          "domain": "clickondetroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
+          "domain": "thediplomat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.malaymail.com/news/world/2026/12/09/north-korea-fires-short-range-ballistic-missiles-days-after-kims-china-visit-says-seoul/246610",
+          "domain": "malaymail.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+          "domain": "japantimes.co.jp",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/09/korea-south-north-launch-projectile/1bdf11b8-f3a4-11f1-86fa-1c77a3d526b5_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 72,
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1e2719d11120",
+      "headline": "Navi Pillay Receives 2026 Nobel Peace Prize in Oslo Amid Israeli Boycott",
+      "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo on December 10. Israel's embassy declined its invitation to attend amid criticism of the award from Israel and the Trump administration.",
+      "category": "society",
+      "severity": 2,
+      "lat": 59.91,
+      "lon": 10.75,
+      "locationName": "Oslo, Norway",
+      "countryCode": "NO",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+          "domain": "euronews.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261210-navi-pillay-to-receive-nobel-at-ceremony-snubbed-by-israel",
+          "domain": "france24.com",
+          "reliability": 84,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.jpost.com/international/article-917771",
+          "domain": "jpost.com",
+          "reliability": 72,
+          "bias": "center-right"
+        }
+      ],
+      "trustScore": 71,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "4b47e43cbbc5",
       "headline": "Japan Watches Yen 'With High Urgency' as USD/JPY Nears Intervention Zone",
       "summary": "Japan's Chief Cabinet Secretary Kihara said the government is watching the yen 'with high urgency' as USD/JPY traded near 161, close to the 2024 intervention zone. PM Takaichi instructed the finance minister to draft a plan to build up the corporate bond market by spring.",
@@ -3563,77 +4196,70 @@
       "isBreaking": false
     },
     {
-      "id": "495b831e2f93",
-      "headline": "Cuba Warns US and Canada After Pilot Who Dropped Leaflets Over Havana Goes Missing",
-      "summary": "Canadian pilot Steven Mylrea, previously detained after flying pro-democracy leaflets over Havana, is now reported missing, prompting Cuba to issue a warning to the US and Canada. The incident has heightened diplomatic tension between Havana and Ottawa/Washington.",
-      "category": "politics",
+      "id": "4a7932b39a23",
+      "headline": "China Pledges Further Monetary Easing, Fiscal Support at Year-End Economic Conference",
+      "summary": "China's Central Economic Work Conference, held December 9-10, pledged further monetary easing, a proactive fiscal stance and stock-market stabilization measures. Officials also vowed to monitor the impact of AI on employment.",
+      "category": "economy",
       "severity": 2,
-      "lat": 23.11,
-      "lon": -82.37,
-      "locationName": "Havana, Cuba",
-      "countryCode": "CU",
+      "lat": 39.9,
+      "lon": 116.41,
+      "locationName": "Beijing, China",
+      "countryCode": "CN",
       "sources": [
         {
-          "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939",
-          "domain": "cbc.ca",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/10/content_WS6b1a97dbc6d00ca5f9a0ed45.html",
+          "domain": "www.gov.cn",
           "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/08/cuba-us-leaflets/116ffca6-f340-11f1-86fa-1c77a3d526b5_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.latintimes.com/canadian-pilot-drops-leaflets-over-havana-602271",
-          "domain": "latintimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://en.cibercuba.com/noticias/2026-12-04-u1-e208574-s27061-nid347406-detienen-piloto-sobrevolo-habana-lanzo-panfletos",
-          "domain": "cibercuba.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "bias": "center"
         }
       ],
-      "trustScore": 66,
-      "firstSeen": "2026-12-07T06:07:31.335Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
+      "trustScore": 67,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
       "isBreaking": false
     },
     {
-      "id": "454c3035826b",
-      "headline": "Search for Malaysia Airlines MH370 Wreckage Resumes in Southern Indian Ocean",
-      "summary": "Ocean Infinity resumed its search for the wreckage of Malaysia Airlines Flight MH370 on December 6 under a 'no find, no fee' contract worth roughly $70 million. The flight disappeared in 2014 with 239 people aboard and has never been found.",
-      "category": "science",
+      "id": "2665f2528ea8",
+      "headline": "Taiwan Bars Two Shanghai Officials Ahead of Taipei-Shanghai Forum",
+      "summary": "Taiwan's Mainland Affairs Council denied entry to two Shanghai Taiwan Affairs Office officials, Jin Mei and Li Xiaodong, ahead of the December 16 Taipei-Shanghai Twin City Forum, while clearing Shanghai's vice mayor to attend. China's Taiwan Affairs Office accused Taipei of deliberate obstruction.",
+      "category": "politics",
       "severity": 2,
-      "lat": -36,
-      "lon": 92,
-      "locationName": "Southern Indian Ocean",
-      "countryCode": "MY",
+      "lat": 25.03,
+      "lon": 121.57,
+      "locationName": "Taipei, Taiwan",
+      "countryCode": "TW",
       "sources": [
         {
-          "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
-          "domain": "abc.net.au",
-          "reliability": 86,
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869215",
+          "domain": "taipeitimes.com",
+          "reliability": 72,
           "bias": "center"
         },
         {
-          "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
+          "url": "https://www.scmp.com/news/china/politics/article/3377407/taiwan-bars-two-shanghai-officials-taipei-forum-clears-vice-mayor",
+          "domain": "scmp.com",
+          "reliability": 76,
           "bias": "center"
+        },
+        {
+          "url": "https://www.intellinews.com/taiwan-lets-in-shanghais-vice-mayor-but-bars-other-officials/",
+          "domain": "intellinews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 66,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
+      "trustScore": 65,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -3773,6 +4399,43 @@
       "isBreaking": false
     },
     {
+      "id": "493da7ead07c",
+      "headline": "Bougainville Leaders Reaffirm 2027 Independence Target After PNG Parliament Rejection",
+      "summary": "Bougainville leaders reaffirmed a target of September 1, 2027 for a unilateral independence declaration, following Papua New Guinea's parliament voting 81-25 on December 2 to reject ratification of the independence referendum. PM Marape has instead proposed a 15-year path to self-government.",
+      "category": "politics",
+      "severity": 2,
+      "lat": -5.42,
+      "lon": 154.67,
+      "locationName": "Buka, Bougainville, Papua New Guinea",
+      "countryCode": "PG",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306",
+          "domain": "abc.net.au",
+          "reliability": 86,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/pacific/544577/bougainville-leaders-forum-recommends-september-2027-for-independence",
+          "domain": "rnz.co.nz",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "5f08ee2ec889",
       "headline": "Manila Anti-Corruption Rally Draws Smaller Crowd as Duterte Funds Scrutinized",
       "summary": "A December 9 anti-corruption rally in Manila drew a smaller-than-expected crowd, well below September 2025's 'Trillion Peso March,' despite 7,000 police deployed. The Ombudsman subpoenaed records on Vice President Sara Duterte's alleged misuse of 612.5 million pesos in confidential funds, as Rodrigo Duterte's ICC trial continued.",
@@ -3818,36 +4481,6 @@
       "isBreaking": false
     },
     {
-      "id": "a893d0feca31",
-      "headline": "Vietnam Approves $916 Million, 86-Story Trump Tower in Hanoi",
-      "summary": "Vietnamese authorities approved construction of a $916 million, 86-story Trump Tower in Hanoi, amid ongoing US-Vietnam trade and tariff negotiations. The project is seen as a signal of warming economic ties between the two countries.",
-      "category": "economy",
-      "severity": 2,
-      "lat": 21.0278,
-      "lon": 105.8342,
-      "locationName": "Hanoi, Vietnam",
-      "countryCode": "VN",
-      "sources": [
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 58,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
-      "isBreaking": false
-    },
-    {
       "id": "97b3a3a25265",
       "headline": "Siberian Cold Wave Sends Temperatures to -20°C Across the Balkans",
       "summary": "A severe Siberian cold wave hit Serbia, Bulgaria, and Bosnia with temperatures dropping to -20°C. Bulgaria issued weather warnings in 22 regions and Serbia closed schools.",
@@ -3878,43 +4511,78 @@
       "isBreaking": false
     },
     {
-      "id": "8938d400fc74",
-      "headline": "DC, Maryland and Virginia Sign Pact for Cross-Border Traffic Camera Ticket Enforcement",
-      "summary": "DC Mayor Muriel Bowser, Maryland Gov. Wes Moore and Virginia Gov. Abigail Spanberger signed a memorandum of agreement on Dec. 8 to enforce automated speed and red-light camera tickets across jurisdictional lines. The deal addresses roughly $1.8 billion in unpaid tickets since 2015, with implementation targeted by April 2028; Virginia's participation still requires enabling legislation.",
-      "category": "politics",
+      "id": "52847f6d06ab",
+      "headline": "Storm-Triggered Building Collapses Kill Four in Gaza City",
+      "summary": "Heavy rain and storms caused building collapses in Gaza City on December 10, killing four people including two children. War-weakened structures in the enclave have become increasingly unstable amid the winter storms.",
+      "category": "disaster",
       "severity": 2,
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "locationName": "Washington, D.C., USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-DC",
+      "lat": 31.5017,
+      "lon": 34.4668,
+      "locationName": "Gaza City, Gaza Strip",
+      "countryCode": "PS",
       "sources": [
         {
-          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/08/dc-maryland-virginia-teaming-up-enforce-speeding-red-light-tickets/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza",
+          "domain": "aljazeera.com",
+          "reliability": 78,
           "bias": "center-left"
         },
         {
-          "url": "https://virginiamercury.com/2026/12/08/virginia-maryland-and-d-c-plan-cross-border-traffic-ticket-enforcement/",
-          "domain": "virginiamercury.com",
+          "url": "https://www.arabnews.com/middle-east/four-dead-as-heavy-rain-batters-gaza-civil-defense-3015968",
+          "domain": "arabnews.com",
+          "reliability": 64,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/12/four-die-gaza-rainstorms-floods-wash-away-tents-destabilise-buildings",
+          "domain": "al-monitor.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 56,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "28708002bae3",
+      "headline": "EU Negotiators Agree Digital Euro Legal Framework With Free Basic Payments",
+      "summary": "The European Parliament and Council agreed on December 10 on a legal framework for a digital euro, guaranteeing free basic payment services and free merchant fees for transactions under €10. The deal includes cash-protection safeguards, including a ban on 'no cash accepted' signage.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 50.85,
+      "lon": 4.35,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
+      "sources": [
+        {
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "domain": "europa.eu",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://news.europawire.eu/eu-negotiators-agree-digital-euro-framework-with-free-basic-payments-and-safeguards-for-cash/2026/12/10/15/50/06/193611/",
+          "domain": "europawire.eu",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.popville.com/2026/12/dc-maryland-and-virginia-agreement-dangerous-drivers-tickets-reciprocity/",
-          "domain": "popville.com",
+          "url": "https://dig.watch/updates/eu-digital-euro-cash-protections-agreement",
+          "domain": "dig.watch",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 55,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -3958,6 +4626,113 @@
       "isBreaking": false
     },
     {
+      "id": "27e77c5413fc",
+      "headline": "Argentina's CGT Union Confederation Calls Nationwide Strike for Dec 21 Against Milei Policies",
+      "summary": "Argentina's CGT labor confederation announced a four-hour nationwide strike for December 21 to protest President Milei's labor reform and economic policies. The action follows mounting tension between unions and the government over austerity measures.",
+      "category": "society",
+      "severity": 2,
+      "lat": -34.6,
+      "lon": -58.38,
+      "locationName": "Buenos Aires, Argentina",
+      "countryCode": "AR",
+      "sources": [
+        {
+          "url": "https://batimes.com.ar/news/argentina/cgt-union-confederation-calls-four-hour-strike-challenging-milei.phtml",
+          "domain": "batimes.com.ar",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/principal-central-sindical-argentina-convoca-022332441.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.unosantafe.com.ar/el-pais/la-cgt-convoco-un-paro-cuatro-horas-el-21-diciembre-contra-el-gobierno-milei-n10295694.html",
+          "domain": "unosantafe.com.ar",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "7968ecd0e740",
+      "headline": "Brazil's Central Bank Holds Selic Rate at 13.75% for Second Straight Meeting",
+      "summary": "Brazil's monetary policy committee kept the benchmark Selic interest rate unchanged at 13.75% on December 9, amid lingering inflation and fiscal concerns. Economists are divided on prospects for rate cuts in 2027.",
+      "category": "economy",
+      "severity": 2,
+      "lat": -15.79,
+      "lon": -47.88,
+      "locationName": "Brasília, Brazil",
+      "countryCode": "BR",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://web.matrixnews.in/news/ezr66fxrwk72y/brazil-holds-selic-at-13-75-percent-as-economists-differ-on-2027-cuts",
+          "domain": "matrixnews.in",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "3cdf56a25fa4",
+      "headline": "France Cuts 2026 Growth Forecast to 0.2% After Technical Recession",
+      "summary": "France's finance ministry cut its 2026 GDP growth forecast to 0.2% from 0.5%, and 2027 growth to 0.5% from 1%, following a technical recession in the third quarter. The government says it needs an extra €3-4 billion in savings to hit its 5.4% deficit target.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 48.86,
+      "lon": 2.35,
+      "locationName": "Paris, France",
+      "countryCode": "FR",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/france-2026-growth-forecast-cut-134315058.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://whbl.com/2026/12/09/frances-gdp-growth-likely-at-0-2-in-2026-0-5-in-2027-finance-minister-says/",
+          "domain": "whbl.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/french-finance-minister-lowers-growth-forecast-complicating-deficit-target",
+          "domain": "euronext.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "6b53655b67e8",
       "headline": "Colombia's $26 Billion Fiscal Rescue Bill Clears Committee, Drops Subsidy Cuts",
       "summary": "Colombia's $26 billion fiscal rescue bill, which raises the corporate tax surcharge and ends the wealth tax, cleared a congressional committee. President de la Espriella reversed a plan to cut diesel and SOAT insurance subsidies after public pushback.",
@@ -3989,36 +4764,198 @@
       "isBreaking": false
     },
     {
-      "id": "84bfafe8d8c0",
-      "headline": "Maine's New Legislature Fast-Tracks $50M Bipartisan Home-Heating Relief Bill",
-      "summary": "Gov. Janet Mills and bipartisan legislative leaders introduced LD1, a $50 million emergency home-heating relief package, as the first bill of Maine's 133rd Legislature convened Dec. 2. The move comes as heating oil prices have risen roughly 55% year over year, straining household budgets statewide.",
-      "category": "economy",
+      "id": "1a5ac666d125",
+      "headline": "Magnitude 4.6 Earthquake Shakes Caracas and La Guaira, Venezuela, No Damage Reported",
+      "summary": "A shallow magnitude 4.6 earthquake, followed by a magnitude 4.3 aftershock, struck near Caraballeda and La Guaira on Venezuela's coast on December 10, rattling residents in Caracas. Authorities reported no significant damage or casualties, though the quake revived fears tied to earlier tremors in June.",
+      "category": "disaster",
       "severity": 2,
-      "lat": 44.3106,
-      "lon": -69.7795,
-      "locationName": "Augusta, Maine, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-ME",
+      "lat": 10.6,
+      "lon": -66.8,
+      "locationName": "Caraballeda, Venezuela",
+      "countryCode": "VE",
       "sources": [
         {
-          "url": "https://www.maine.gov/governor/mills/news/governor-mills-and-legislative-leaders-introduce-bipartisan-home-heating-relief-proposal-2026",
-          "domain": "maine.gov",
-          "reliability": 85,
-          "bias": "center"
+          "url": "https://www.investing.com/news/world-news/quake-felt-in-venezuelas-capital-caracas--reuters-witnesses-5080507",
+          "domain": "investing.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.mainepublic.org/politics/2026-12-02/maine-legislature-makes-heating-electricity-assistance-first-bill-of-new-session",
-          "domain": "mainepublic.org",
+          "url": "https://en.mercopress.com/2026/12/11/tremor-revives-fear-in-caracas-and-la-guaira-after-june-earthquakes",
+          "domain": "mercopress.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wkzo.com/2026/12/10/venezuela-says-no-significant-damage-from-shallow-magnitude-4-3-quake/",
+          "domain": "wkzo.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 50,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "79c1b027aaf0",
+      "headline": "Venezuela's National Assembly Approves $27.68 Billion 2027 Budget in First Reading",
+      "summary": "Venezuela's National Assembly gave first-round approval to a 2027 national budget of $27.68 billion, a 38-39% increase over the prior year, driven by projected oil revenue. A final vote is expected the following week.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 10.48,
+      "lon": -66.9,
+      "locationName": "Caracas, Venezuela",
+      "countryCode": "VE",
+      "sources": [
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L190:0-venezuela-s-government-proposes-sharply-increased-2027-budget-of-27-68-billion/",
+          "domain": "tradingview.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.devdiscourse.com/article/international/4019653-venezuela2027-budget-proposal-totals-2768-billion",
+          "domain": "devdiscourse.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.excelsior.com.mx/internacional/venezuela-incrementara-38-por-ciento-presupuesto-para-2027-impulsado-por-petroleo",
+          "domain": "excelsior.com.mx",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "aadabfaa6921",
+      "headline": "Mexican Tribunal Acquits Three Men After 21 Years in Prison in Wallace Murder Case",
+      "summary": "A Mexico City tribunal acquitted César Freyre Morales and brothers Tony and Albert Castillo Cruz, ordering their release after 21 years in prison for the 2005 kidnapping and murder of Hugo Alberto Wallace. The court cited fabricated evidence and confessions obtained through torture.",
+      "category": "society",
+      "severity": 2,
+      "lat": 19.43,
+      "lon": -99.13,
+      "locationName": "Mexico City, Mexico",
+      "countryCode": "MX",
+      "sources": [
+        {
+          "url": "https://www.mvsnoticias.com/nacional/cdmx/2026/12/10/tribunal-absuelve-a-3-implicados-del-caso-wallace-ordena-su-liberacion-756484.html",
+          "domain": "mvsnoticias.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://proyectopuente.com.mx/2026/12/10/absuelven-a-tres-acusados-del-secuestro-de-hugo-alberto-wallace-tras-21-anos-en-prision",
+          "domain": "proyectopuente.com.mx",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.lajornadadeoriente.com.mx/noticias/nacional/absuelven-a-tres-acusados-del-caso-wallace-tras-21-anos-en-prision/",
+          "domain": "lajornadadeoriente.com.mx",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1121535a5cbf",
+      "headline": "Egypt Raises Fuel Prices by Up to 19% Amid Rising Import Costs",
+      "summary": "Egypt raised fuel prices by 9-19% effective December 10, the second such hike in 2026. Officials cited costs linked to the Iran war adding roughly $10 billion to Egypt's import bill.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "locationName": "Cairo, Egypt",
+      "countryCode": "EG",
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/12/egypt-raises-fuel-prices-10-iran-war-strains-budget-what-know",
+          "domain": "al-monitor.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.newarab.com/news/egypt-hikes-fuel-prices-nearly-20-sparking-public-anger",
+          "domain": "newarab.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://english.news.cn/20261210/2a805b1b9ebb4d3a9de08ae8ede030d4/c.html",
+          "domain": "news.cn",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "9ea9befba34a",
+      "headline": "Second Explosive Attack in a Month Hits Cali Radio and Bookstore Building, Colombia",
+      "summary": "A grenade or explosive device struck a building housing Caracol Radio and a bookstore in Cali on December 2, the second such attack on the building in a month. Authorities link the attack to dissidents of the EMC rebel group amid a wider wave of attacks.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 3.45,
+      "lon": -76.53,
+      "locationName": "Cali, Colombia",
+      "countryCode": "CO",
+      "sources": [
+        {
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/primera-semana-de-diciembre-cerro-con-13-ataques-terroristas-en-medio-de-ofensiva-contra-grupos-ilegales-3607641",
+          "domain": "eltiempo.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.riotimesonline.com/grenade-hits-caracol-radio-building-cali",
+          "domain": "riotimesonline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://colombiaone.com/2026/12/02/colombia-attacks-military-and-media-escalating/",
+          "domain": "colombiaone.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-10T06:10:52.435Z",
+      "lastUpdated": "2026-12-10T06:10:52.435Z",
+      "expiresAt": "2026-12-11T18:10:52.435Z",
       "isBreaking": false
     },
     {
@@ -4391,474 +5328,6 @@
       "isBreaking": false
     },
     {
-      "id": "b709875641eb",
-      "headline": "Shelley Mayer Elected New York Senate Majority Leader After Stewart-Cousins' Death",
-      "summary": "New York State Senate Democrats unanimously elected Sen. Shelley Mayer of Yonkers as the new Majority Leader and President Pro Tempore. The vote follows the unexpected death of longtime leader Andrea Stewart-Cousins on Nov. 27 at age 76. A wake was held for Stewart-Cousins at the State Capitol before the leadership vote.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 42.6526,
-      "lon": -73.7562,
-      "locationName": "Albany, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.nbcnewyork.com/news/politics/shelley-mayer-poised-to-lead-ny-state-senate-after-stewart-cousins-death-source/6579671/",
-          "domain": "nbcnewyork.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ny1.com/nyc/all-boroughs/politics/2026/12/04/shelley-mayer-to-succeed-stewart-cousins-as-state-senate-majority-leader",
-          "domain": "ny1.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://nysfocus.com/2026/12/04/shelley-mayer-andrea-stewart-cousins-majority-leader",
-          "domain": "nysfocus.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "e3c24c73939a",
-      "headline": "New Hampshire's New Democratic Legislature Elects Leadership, First Woman Secretary of State",
-      "summary": "New Hampshire's newly Democratic-controlled statehouse elected Alexis Simpson as House Speaker and Rebecca Perkins Kwoka as Senate President on Dec. 2, cementing the party's takeover of both chambers. Carleigh Beriont defeated longtime incumbent David Scanlan 246-154 to become the state's first woman Secretary of State.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 43.2081,
-      "lon": -71.5376,
-      "locationName": "Concord, New Hampshire, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NH",
-      "sources": [
-        {
-          "url": "https://www.nhpr.org/nh-news/2026-12-02/simpson-and-perkins-kwoka-take-command-of-state-house-cementing-democratic-flip",
-          "domain": "nhpr.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://newhampshirebulletin.com/2026/12/02/beriont-elected-new-hampshire-secretary-of-state-unseating-scanlan/",
-          "domain": "newhampshirebulletin.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://indepthnh.org/2026/12/02/beriont-takes-secretary-of-state-job-beating-scanlan/",
-          "domain": "indepthnh.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6a7fc1388b68",
-      "headline": "North Carolina Flu Deaths Rise as Triangle Hospitals Impose Visitor Restrictions",
-      "summary": "North Carolina health officials reported 28 flu-associated deaths for the 2026-27 season as of early December, with the toll later climbing. UNC Health, Duke Health and other Triangle-area hospitals began restricting visitors starting Dec. 7 as flu and COVID-19 cases surged across the region.",
-      "category": "health",
-      "severity": 2,
-      "lat": 35.9132,
-      "lon": -79.0558,
-      "locationName": "Chapel Hill, North Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NC",
-      "sources": [
-        {
-          "url": "https://abc11.com/post/triangle-hospitals-begin-visitor-restrictions-flu-covid-19-cases-rise/20125347/",
-          "domain": "abc11.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cbs17.com/news/north-carolina-news/unc-health-hospitals-to-limit-young-visitors-amid-rise-in-flu-cases/",
-          "domain": "cbs17.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://chapelboro.com/news/health/unc-health-implements-visitor-restrictions-at-hospitals-amid-rise-in-flu-cases",
-          "domain": "chapelboro.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "42cb500fee3d",
-      "headline": "Alabama and Mississippi Clean Up After Weekend Tornado Outbreak",
-      "summary": "A severe weather outbreak from Dec. 4-6 spawned more than 50 tornadoes across the South, including weak tornadoes near Jackson, Mississippi, and in the Birmingham, Alabama metro area. Alabama logged the most tornado reports with 13. The storms damaged homes and trees but caused no fatalities.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 33.5207,
-      "lon": -86.8025,
-      "locationName": "Birmingham, Alabama, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AL",
-      "sources": [
-        {
-          "url": "https://weather.com/2026/12/07/storms/severe/severe-weather-forecast-south-tornadoes",
-          "domain": "weather.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wrbl.com/top-stories/december-tornadoes-across-alabama-are-more-common-than-you-think/",
-          "domain": "wrbl.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ryanhallyall.com/news/recap-2026-12-07-tornadoes-hit-alabama-and-mississippi-sunday-dec-6-floods-in-tn-and-nc",
-          "domain": "ryanhallyall.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6f8f044c59c5",
-      "headline": "Huntington and Cabell County Reach $38M Opioid Settlement With Two Drug Distributors",
-      "summary": "After nearly a decade of litigation, the City of Huntington and Cabell County, West Virginia, reached a proposed $38 million settlement with distributors Cardinal Health and McKesson, split evenly between the two governments. The lawsuit continues against a third distributor, AmerisourceBergen. Huntington plans to direct roughly $19 million toward a new 'Foundation for a Thriving City.'",
-      "category": "health",
-      "severity": 2,
-      "lat": 38.4192,
-      "lon": -82.4452,
-      "locationName": "Huntington, West Virginia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WV",
-      "sources": [
-        {
-          "url": "https://wvpublic.org/story/health-science/huntington-cabell-settle-opioid-lawsuit-with-2-distributors/",
-          "domain": "wvpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wvmetronews.com/2026/12/08/huntington-cabell-reaches-proposed-settlement-with-2-of-big-3-opioid-distributors-in-decade-long-lawsuit/",
-          "domain": "wvmetronews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wchstv.com/news/local/huntington-cabell-county-reach-settlement-agreement-with-cardinal-health-mckesson",
-          "domain": "wchstv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "c822359dffa1",
-      "headline": "Georgia House Runoff Narrows Democrats' Majority, Setting Up Divided Government",
-      "summary": "Republican Rep. Mike Cheokas won a Dec. 1 runoff in Georgia House District 151, leaving Democrats with a slim 92-88 majority in the chamber while Republicans retained the state Senate. The result sets up divided government for Governor-elect Keisha Lance Bottoms, a Democrat, as two outstanding GOP legal challenges could further narrow the margin.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 33.749,
-      "lon": -84.388,
-      "locationName": "Atlanta, Georgia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-GA",
-      "sources": [
-        {
-          "url": "https://www.ajc.com/politics/2026/12/gop-wins-last-georgia-legislative-election/",
-          "domain": "ajc.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://georgiarecorder.com/2026/12/01/republican-rep-mike-cheokas-prevails-in-runoff-expanding-gop-bulwark-against-house-dem-majority/",
-          "domain": "georgiarecorder.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://roughdraftatlanta.com/2026/12/01/georgia-house-district-151-runoff/",
-          "domain": "roughdraftatlanta.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "79ebca358e73",
-      "headline": "Missouri Appeals Court Strikes Down Sprawling 'Backyard Chickens' Omnibus Law",
-      "summary": "The Missouri Court of Appeals Western District upheld a ruling on Dec. 1 striking down a 2024 law entirely for violating single-subject and clear-title rules, after it grew from a one-sentence eviction-moratorium ban into a 75-page bill. GOP legislative leaders Nick Schroer and Darin Chappell pledged stricter enforcement of bill-drafting rules going forward.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 38.5767,
-      "lon": -92.1735,
-      "locationName": "Jefferson City, Missouri, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MO",
-      "sources": [
-        {
-          "url": "https://missouriindependent.com/2026/12/08/missouri-gop-leaders-pledge-to-rein-in-sprawling-bills-after-court-losses/",
-          "domain": "missouriindependent.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc17news.com/news/2026/12/08/missouri-gop-leaders-warn-lawmakers-against-logrolled-bills/",
-          "domain": "abc17news.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.newstribune.com/news/2026/dec/09/missouri-gop-leaders-pledge-to-rein-in-sprawling/",
-          "domain": "newstribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "af6fe5bbec95",
-      "headline": "Oklahoma Supreme Court Orders Disclosure of 57,841 Rejected Open-Primaries Petition Signatures",
-      "summary": "In a 7-2 ruling on Dec. 8, the Oklahoma Supreme Court ordered Secretary of State Benjamin Lepak to produce a report identifying 57,841 rejected signatures from the SQ836 nonpartisan open-primaries petition within 21 days. The ruling also sets up a referee process for signature challenges ahead of the roughly Dec. 28 deadline.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 35.4676,
-      "lon": -97.5164,
-      "locationName": "Oklahoma City, Oklahoma, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OK",
-      "sources": [
-        {
-          "url": "https://oklahomavoice.com/2026/12/08/secretary-of-state-must-identify-the-57000-signatures-tossed-out-oklahoma-court-rules/",
-          "domain": "oklahomavoice.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kosu.org/politics/2026-12-08/oklahoma-supreme-court-orders-secretary-of-state-to-id-denied-signatures-in-open-primary-petition",
-          "domain": "kosu.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.news9.com/oklahoma-politics/oklahoma-supreme-court-sq-836-rejected-signatures-secretary-of-state",
-          "domain": "news9.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T15:25:06.381Z",
-      "lastUpdated": "2026-12-09T15:25:06.381Z",
-      "expiresAt": "2026-12-11T03:25:06.381Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9ea9befba34a",
-      "headline": "Second Explosive Attack in a Month Hits Cali Radio and Bookstore Building, Colombia",
-      "summary": "A grenade or explosive device struck a building housing Caracol Radio and a bookstore in Cali on December 2, the second such attack on the building in a month. Authorities link the attack to dissidents of the EMC rebel group amid a wider wave of attacks.",
-      "category": "conflict",
-      "severity": 2,
-      "lat": 3.45,
-      "lon": -76.53,
-      "locationName": "Cali, Colombia",
-      "countryCode": "CO",
-      "sources": [
-        {
-          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/primera-semana-de-diciembre-cerro-con-13-ataques-terroristas-en-medio-de-ofensiva-contra-grupos-ilegales-3607641",
-          "domain": "eltiempo.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.riotimesonline.com/grenade-hits-caracol-radio-building-cali",
-          "domain": "riotimesonline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://colombiaone.com/2026/12/02/colombia-attacks-military-and-media-escalating/",
-          "domain": "colombiaone.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-10T06:10:52.435Z",
-      "lastUpdated": "2026-12-10T06:10:52.435Z",
-      "expiresAt": "2026-12-11T18:10:52.435Z",
-      "isBreaking": false
-    },
-    {
-      "id": "358c6a9bcbdd",
-      "headline": "Nigerian Police Rescue Nine Kidnap Victims in Sokoto State Bandit Attack",
-      "summary": "Police rescued nine people, including five women and four infants, after bandits attacked and abducted 22 people in Wurno local government area of Sokoto State, killing two. A suspect has been arrested in connection with the attack.",
-      "category": "society",
-      "severity": 2,
-      "lat": 13.2833,
-      "lon": 5.4667,
-      "locationName": "Wurno, Sokoto State, Nigeria",
-      "countryCode": "NG",
-      "sources": [
-        {
-          "url": "https://dailytrust.com/police-rescue-nine-abducted-victims-in-sokoto-arrest-suspect/",
-          "domain": "dailytrust.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://newtelegraphng.com/sokoto-police-rescue-9-kidnap-victims-arrest-suspected-bandit-in-wurno/",
-          "domain": "newtelegraphng.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://tribuneonlineng.com/police-rescue-five-women-four-infants-in-sokoto/",
-          "domain": "tribuneonlineng.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "307f3830f135",
-      "headline": "Chinese Astronomers Investigated Over Illicit Paid Access to FAST Radio Telescope",
-      "summary": "Chinese authorities are investigating 15 people, including eight senior officials, over allegations of selling illicit paid access to the restricted zone around the FAST radio telescope, the world's largest. The probe raises questions about oversight at the flagship scientific facility.",
-      "category": "science",
-      "severity": 2,
-      "lat": 35.9,
-      "lon": 104.2,
-      "locationName": "Pingtang, Guizhou, China",
-      "countryCode": "CN",
-      "sources": [
-        {
-          "url": "https://www.scmp.com/news/china/science/article/3377318/top-chinese-astronomers-investigated-over-paid-access-worlds-largest-telescope",
-          "domain": "scmp.com",
-          "reliability": 76,
-          "bias": "center"
-        },
-        {
-          "url": "https://piqmarkets.com/story/china-academy-investigates-paid-access-to-fast-radio-telescope-grounds",
-          "domain": "piqmarkets.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 48,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9c1c3ff26db1",
-      "headline": "EFSA Warns of Rising H5N1 Bird Flu Detections Across 27 European Countries",
-      "summary": "The European Food Safety Authority recorded 419 highly pathogenic avian influenza detections across 27 countries between August 29 and November 20, with cases rising among wild ducks and poultry. Officials also flagged the emergence of a new H5N1 subcluster.",
-      "category": "health",
-      "severity": 2,
-      "lat": 44.8015,
-      "lon": 10.3279,
-      "locationName": "Parma, Italy",
-      "countryCode": "IT",
-      "sources": [
-        {
-          "url": "https://www.natureworldnews.com/articles/74336/20261208/bird-flu-detections-rising-europes-wild-ducks-poultry-efsa-says-new-h5n1-subcluster-emerges.htm",
-          "domain": "natureworldnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/european-bird-flu-spike-due-130116261.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 44,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
-      "isBreaking": false
-    },
-    {
       "id": "feca9ab870c9",
       "headline": "Pentagon Drafts Plan to Drop Canada From Some Joint US War Games",
       "summary": "The Pentagon has drafted plans to exclude Canadian forces from some US-hosted joint military exercises, citing Canadian defense underinvestment. NORAD and NATO cooperation remain unaffected.",
@@ -4887,6 +5356,38 @@
       "firstSeen": "2026-12-10T06:10:52.435Z",
       "lastUpdated": "2026-12-10T06:10:52.435Z",
       "expiresAt": "2026-12-11T18:10:52.435Z",
+      "isBreaking": false
+    },
+    {
+      "id": "97e479978856",
+      "headline": "Cuban Security Forces Crack Down on Activists Ahead of Human Rights Day Protests",
+      "summary": "Cuban state security deployed police cordons, raids and interrogations against activists and journalists around December 10 Human Rights Day demonstrations. Exiled Cubans held a solidarity rally in Miami's Little Havana.",
+      "category": "society",
+      "severity": 2,
+      "lat": 23.11,
+      "lon": -82.37,
+      "locationName": "Havana, Cuba",
+      "countryCode": "CU",
+      "sources": [
+        {
+          "url": "https://en.cibercuba.com/noticias/2026-12-10-u1-e74-s27061-nid347811-otro-dia-derechos-humanos-cercos-policiales-amenazas",
+          "domain": "cibercuba.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wsvn.com/news/local/miami-dade/cuban-human-rights-protest/",
+          "domain": "wsvn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T18:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -5082,80 +5583,95 @@
       "isBreaking": false
     },
     {
-      "id": "acc18dba8b25",
-      "headline": "Winter Storm Brings Valencia's Second-Wettest December Day Since 1892",
-      "summary": "A DANA storm system dumped 81.2 liters per square meter on Valencia, Spain on December 6, the region's second-wettest December day since 1892. The storm soaked a marathon event and disrupted flights.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 39.4699,
-      "lon": -0.3763,
-      "locationName": "Valencia, Spain",
-      "countryCode": "ES",
+      "id": "473fdda61c9d",
+      "headline": "Mexico City Delivery-Rider Protest Ends in Gunfire After Outside Group Attacks Demonstrators",
+      "summary": "A protest by app-based delivery riders at Pabellón Bosques in Cuajimalpa, Mexico City, descended into gunfire and arson on December 10 after an outside group attacked demonstrators. One person was shot by police and detained; internal affairs is investigating.",
+      "category": "society",
+      "severity": 1,
+      "lat": 19.39,
+      "lon": -99.28,
+      "locationName": "Mexico City, Mexico",
+      "countryCode": "MX",
       "sources": [
         {
-          "url": "https://www.natureworldnews.com/articles/74297/20261207/valencia-records-its-second-wettest-december-day-since-1892-dana-soaks-marathon-diverts-flights.htm",
-          "domain": "natureworldnews.com",
+          "url": "https://www.infobae.com/mexico/2026/12/10/por-que-la-protesta-de-repartidores-de-aplicacion-termino-en-balacera-e-incendios-en-cuajimalpa/",
+          "domain": "infobae.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.moncloa.com/2026/12/06/dana-invierno-valencia-lluvias-golfo-3481894",
-          "domain": "moncloa.com",
+          "url": "https://www.razon.com.mx/ciudad/2026/12/10/protesta-de-repartidores-por-aplicacion-termina-en-balacera-en-cuajimalpa/",
+          "domain": "razon.com.mx",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.publimetro.com.mx/noticias/2026/12/10/balacera-en-pabellon-bosques-rina-durante-protesta-de-repartidores-deja-un-detenido/",
+          "domain": "publimetro.com.mx",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T06:07:00.471Z",
       "isBreaking": false
     },
     {
-      "id": "fa6819bc82c4",
-      "headline": "Iraq Threatens to Ban Meta, TikTok and YouTube Unless They Open Local Offices",
-      "summary": "Iraq's parliament is pushing to require Meta, TikTok and YouTube to establish local offices in the country or face a nationwide ban. The move follows growing government scrutiny of foreign social media platforms operating in Iraq.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 33.3152,
-      "lon": 44.3661,
-      "locationName": "Baghdad, Iraq",
-      "countryCode": "IQ",
+      "id": "5aa1f2894483",
+      "headline": "SpaceX Falcon 9 NROL-53 Launch Auto-Aborted Seconds Before Liftoff",
+      "summary": "A SpaceX Falcon 9 launch carrying the classified NROL-53 payload for the US National Reconnaissance Office was automatically aborted seconds before liftoff at Vandenberg Space Force Base on December 10 after a vessel entered the keep-out zone. A retry was set for December 11.",
+      "category": "science",
+      "severity": 1,
+      "lat": 34.75,
+      "lon": -120.57,
+      "locationName": "Vandenberg SFB, California, United States",
+      "countryCode": "US",
+      "subdivision": "US-CA",
       "sources": [
         {
-          "url": "https://ina.iq/en/local/39139-moc-a-request-to-ban-tiktok-awaits-parliaments-decision.html",
-          "domain": "ina.iq",
+          "url": "https://teslanorth.com/2026/12/10/spacex-sets-friday-retry-after-nrol-53-launch-is-scrubbed/",
+          "domain": "teslanorth.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.iraqinews.com/iraq/iraq-moves-require-local-offices-meta-tiktok-youtube-threat-ban-december-2026/",
-          "domain": "iraqinews.com",
+          "url": "https://www.ksby.com/news/launch-tracker/spacex-targeting-thursday-morning-launch-from-vandenberg-space-force-base",
+          "domain": "ksby.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://gsmglobalnews.com/article/d20261210-sub11479-nrol53abort1.html",
+          "domain": "gsmglobalnews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-09T06:08:55.341Z",
-      "lastUpdated": "2026-12-09T06:08:55.341Z",
-      "expiresAt": "2026-12-10T18:08:55.341Z",
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-12T06:07:00.471Z",
       "isBreaking": false
     }
   ],
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 126,
-    "carried": 101,
-    "updated": 0,
-    "expired": 17,
+    "multiSource": 136,
+    "carried": 94,
+    "updated": 14,
+    "expired": 18,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 4.09,
-    "budgetUsd": 8
+    "costUsd": 6.78,
+    "budgetUsd": 12
   }
 }
