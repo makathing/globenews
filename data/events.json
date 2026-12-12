@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:14:33.925Z",
+  "generatedAt": "2026-12-12T15:25:04.720Z",
   "mode": "daily",
   "events": [
     {
@@ -493,6 +493,51 @@
       "firstSeen": "2026-11-24T06:05:16.230Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-16T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5264db0d38e0",
+      "headline": "Gunman in Body Armor Kills Volunteer in Attack at Milwaukee Islamic Center",
+      "summary": "On Dec. 11, 2026 around 1:15 p.m., 19-year-old Kaiden Fitterer, wearing ballistic body armor marked with a swastika, opened fire outside the Islamic Da'wa Center in Milwaukee, killing a 21-year-old volunteer and wounding at least one other person before a bystander fatally shot him. The attack was apparently livestreamed; police say it appears to be a targeted attack on the Muslim community, and the FBI is assisting.",
+      "category": "society",
+      "severity": 4,
+      "lat": 43.0749,
+      "lon": -87.9423,
+      "locationName": "Milwaukee, Wisconsin, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WI",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims",
+          "domain": "wpr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 69,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-16T15:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -1040,45 +1085,6 @@
       "isBreaking": false
     },
     {
-      "id": "5dcab4fa3677",
-      "headline": "Russian Missile Barrage Hits Kyiv, Dnipro, Kharkiv and Kryvyi Rih, Killing at Least Two",
-      "summary": "Russia launched an overnight barrage on December 11 that included 16 ballistic missiles fired at Kyiv and Dnipro within an hour, according to President Zelensky, damaging a bridge in Dnipro and disrupting Kyiv's metro and utilities. At least two people were killed in the Kyiv region and about 16 injured in Zaporizhzhia.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 50.45,
-      "lon": 30.52,
-      "locationName": "Kyiv, Ukraine",
-      "countryCode": "UA",
-      "sources": [
-        {
-          "url": "https://en.h.ua/2026/12/11/russia-attacks-ukraine-missiles-drones",
-          "domain": "h.ua",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kyivpost.com/post/92645",
-          "domain": "kyivpost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://sureno.ai/news/2026-12-11/ukraine-russia-war-latest-kyiv-and-dnipro-hammered-with-ballistic-missiles-as-60aef23e",
-          "domain": "sureno.ai",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T06:07:00.471Z",
-      "lastUpdated": "2026-12-11T06:07:00.471Z",
-      "expiresAt": "2026-12-15T06:07:00.471Z",
-      "isBreaking": false
-    },
-    {
       "id": "aa3067cfe1e4",
       "headline": "Southern California's Largest Water Agency Votes to Cut Colorado River Use by Half Through 2028",
       "summary": "The Metropolitan Water District's board voted to forgo up to 818,000 acre-feet of Colorado River deliveries in 2027-2028, absorbing about 90% of California's share of a Lower Basin cut deal with Arizona and Nevada. The Imperial and Palo Verde irrigation districts did not join the agreement.",
@@ -1117,6 +1123,45 @@
       "firstSeen": "2026-12-10T15:25:54.348Z",
       "lastUpdated": "2026-12-10T15:25:54.348Z",
       "expiresAt": "2026-12-14T15:25:54.348Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5dcab4fa3677",
+      "headline": "Russian Missile Barrage Hits Kyiv, Dnipro, Kharkiv and Kryvyi Rih, Killing at Least Two",
+      "summary": "Russia launched an overnight barrage on December 11 that included 16 ballistic missiles fired at Kyiv and Dnipro within an hour, according to President Zelensky, damaging a bridge in Dnipro and disrupting Kyiv's metro and utilities. At least two people were killed in the Kyiv region and about 16 injured in Zaporizhzhia.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 50.45,
+      "lon": 30.52,
+      "locationName": "Kyiv, Ukraine",
+      "countryCode": "UA",
+      "sources": [
+        {
+          "url": "https://en.h.ua/2026/12/11/russia-attacks-ukraine-missiles-drones",
+          "domain": "h.ua",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92645",
+          "domain": "kyivpost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://sureno.ai/news/2026-12-11/ukraine-russia-war-latest-kyiv-and-dnipro-hammered-with-ballistic-missiles-as-60aef23e",
+          "domain": "sureno.ai",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-15T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -1485,6 +1530,70 @@
       "firstSeen": "2026-12-07T06:07:31.335Z",
       "lastUpdated": "2026-12-11T06:07:00.471Z",
       "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "acb89dc82280",
+      "headline": "Mississippi Legislature Gives Final Approval to New GOP-Favoring Maps, Cutting Black Districts",
+      "summary": "The Mississippi House and Senate gave final approval on Dec. 11, 2026 to new legislative maps flipping at least six districts (three per chamber) from Democratic-leaning to Republican-leaning and cutting three majority-Black districts in each chamber. The maps take effect via joint resolution without the governor's signature; Democrats warn of Black vote dilution ahead of 2027 elections.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 32.2988,
+      "lon": -90.1848,
+      "locationName": "Jackson, Mississippi, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MS",
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/wireStory/mississippi-republicans-push-new-legislative-maps-democrats-warn-138798413",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.usnews.com/news/us/articles/2026-12-09/mississippi-republicans-push-new-legislative-maps-as-democrats-warn-of-black-vote-dilution",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://mississippitoday.org/2026/12/11/mississippi-redistricting-legislature-republicans",
+          "domain": "mississippitoday.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.mpbonline.org/blogs/news/mississippi-house-passes-new-legislative-map-that-favors-republicans/",
+          "domain": "mpbonline.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/ms-legislature-redraw-house-senate-195015254.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 82,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -1895,6 +2004,45 @@
       "isBreaking": false
     },
     {
+      "id": "a6d236bc0dd7",
+      "headline": "New York Senate Memorializes Late Majority Leader Andrea Stewart-Cousins; Shelley Mayer Takes Over",
+      "summary": "Following the Nov. 27 death of longtime NY Senate Majority Leader Andrea Stewart-Cousins at 76, she lay in state at the Capitol and was memorialized the week of Dec. 10. The Senate Democratic Conference had already elected Sen. Shelley Mayer of Yonkers as the new Majority Leader.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 42.6526,
+      "lon": -73.7562,
+      "locationName": "Albany, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart",
+          "domain": "ny.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/news/andrea-stewart-cousins-dead-ny-senate-majority-leader/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
+          "domain": "gothamist.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 68,
+      "firstSeen": "2026-12-11T15:25:46.532Z",
+      "lastUpdated": "2026-12-11T15:25:46.532Z",
+      "expiresAt": "2026-12-13T15:25:46.532Z",
+      "isBreaking": false
+    },
+    {
       "id": "8066d7372947",
       "headline": "Armed Commando Storms Santa Cruz, Bolivia Clinic to Free Brazilian Trafficking Suspect",
       "summary": "More than 30 armed men attacked a private clinic in Santa Cruz de la Sierra trying to free a suspected PCC-linked trafficker wanted for roughly 40 homicides in Brazil and linked to 15 deaths in Bolivia. Police repelled the assault; extradition proceedings are underway.",
@@ -1969,39 +2117,140 @@
       "isBreaking": false
     },
     {
-      "id": "a6d236bc0dd7",
-      "headline": "New York Senate Memorializes Late Majority Leader Andrea Stewart-Cousins; Shelley Mayer Takes Over",
-      "summary": "Following the Nov. 27 death of longtime NY Senate Majority Leader Andrea Stewart-Cousins at 76, she lay in state at the Capitol and was memorialized the week of Dec. 10. The Senate Democratic Conference had already elected Sen. Shelley Mayer of Yonkers as the new Majority Leader.",
+      "id": "bdf35ad81beb",
+      "headline": "Utah Supreme Court Hears Gabby Petito Family's Wrongful-Death Appeal Against Moab",
+      "summary": "On Dec. 9, 2026, the Utah Supreme Court heard oral arguments on reviving the wrongful-death lawsuit Gabby Petito's parents filed against the City of Moab and its police department, after a lower court dismissed the case in 2024 on governmental-immunity grounds. The family argues officers mishandled a 2021 domestic-violence stop that preceded Petito's killing.",
       "category": "politics",
       "severity": 3,
-      "lat": 42.6526,
-      "lon": -73.7562,
-      "locationName": "Albany, New York, USA",
+      "lat": 40.7608,
+      "lon": -111.891,
+      "locationName": "Salt Lake City, Utah, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-NY",
+      "subdivision": "US-UT",
       "sources": [
         {
-          "url": "https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart",
-          "domain": "ny.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/news/andrea-stewart-cousins-dead-ny-senate-majority-leader/",
+          "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/",
           "domain": "cbsnews.com",
           "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
-          "domain": "gothamist.com",
+          "url": "https://www.nbcnews.com/news/us-news/gabby-petitos-parents-bring-wrongful-death-lawsuit-utah-supreme-court-rcna613639",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.sltrib.com/news/politics/2026/12/09/utah-supreme-court-hears-arguments/",
+          "domain": "sltrib.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://abc11.com/story/gabby-petitos-parents-bring-wrongful-death-lawsuit-utah-supreme-court/20136726/",
+          "domain": "abc11.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 68,
+      "trustScore": 65,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "dc7355935b8e",
+      "headline": "Alaska Reinstates Cruise Ship Inspections as Carnival Settles $10.1M Pollution Case",
+      "summary": "The DOJ and EPA announced Dec. 11, 2026 that Carnival Corp. agreed to pay a $10.1 million civil penalty and undertake a two-year fleetwide remedial program over thousands of alleged Clean Water Act violations across 88 ships in 16 states from 2017-2025. The same day, Alaska's Department of Environmental Conservation reversed prior rollbacks, reinstating more robust cruise-ship inspections and announcing a review of its Ocean Rangers program.",
+      "category": "climate",
+      "severity": 3,
+      "lat": 58.3019,
+      "lon": -134.4197,
+      "locationName": "Juneau, Alaska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AK",
+      "sources": [
+        {
+          "url": "https://www.adn.com/business-economy/2026/12/11/carnival-to-pay-10m-settlement-for-pollution-violations-in-alaska-coastal-states/",
+          "domain": "adn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://alaskapublic.org/news/alaska-desk/2026-12-11/alaska-to-reinstate-cruise-inspections-evaluate-future-of-ocean-rangers-program",
+          "domain": "alaskapublic.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ktoo.org/2026/12/11/alaska-to-reinstate-cruise-inspections-evaluate-future-of-ocean-rangers-program/",
+          "domain": "ktoo.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://alaskabeacon.com/2026/12/11/cruise-giant-settles-water-pollution-violations-by-ships-sailing-in-alaska-and-elsewhere/",
+          "domain": "alaskabeacon.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
+          "domain": "gcaptain.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "95e9acf81977",
+      "headline": "Connecticut Completes $637 Million Medical Debt Relief Program for Over 326,000 Residents",
+      "summary": "Gov. Ned Lamont announced completion of a multi-year partnership with nonprofit Undue Medical Debt that eliminated $637 million in medical debt for more than 326,000 low-income Connecticut residents across five rounds since 2024. The program was funded by roughly $4.25 million in state ARPA money.",
+      "category": "health",
+      "severity": 3,
+      "lat": 41.7658,
+      "lon": -72.6734,
+      "locationName": "Hartford, Connecticut, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CT",
+      "sources": [
+        {
+          "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-completion-of-historic-medical-debt-relief-initiative",
+          "domain": "ct.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wshu.org/connecticut-news/2026-12-11/ct-erases-medical-debt-low-income-residents",
+          "domain": "wshu.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/637m-medical-debt-eliminated-more-165007946.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
       "firstSeen": "2026-12-11T15:25:46.532Z",
       "lastUpdated": "2026-12-11T15:25:46.532Z",
       "expiresAt": "2026-12-13T15:25:46.532Z",
@@ -2088,42 +2337,42 @@
       "isBreaking": false
     },
     {
-      "id": "95e9acf81977",
-      "headline": "Connecticut Completes $637 Million Medical Debt Relief Program for Over 326,000 Residents",
-      "summary": "Gov. Ned Lamont announced completion of a multi-year partnership with nonprofit Undue Medical Debt that eliminated $637 million in medical debt for more than 326,000 low-income Connecticut residents across five rounds since 2024. The program was funded by roughly $4.25 million in state ARPA money.",
-      "category": "health",
+      "id": "aee4cd8ef640",
+      "headline": "Fatal Shooting at Normandale Community College Leaves Man Dead, Juvenile in Custody",
+      "summary": "A man was fatally shot in the neck in a parking lot at Normandale Community College on Wednesday night and died at the scene. A juvenile male later surrendered to police and is now in custody.",
+      "category": "society",
       "severity": 3,
-      "lat": 41.7658,
-      "lon": -72.6734,
-      "locationName": "Hartford, Connecticut, USA",
+      "lat": 44.8408,
+      "lon": -93.2983,
+      "locationName": "Bloomington, Minnesota, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-CT",
+      "subdivision": "US-MN",
       "sources": [
         {
-          "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-completion-of-historic-medical-debt-relief-initiative",
-          "domain": "ct.gov",
-          "reliability": 85,
+          "url": "https://www.cbsnews.com/minnesota/news/bloomington-police-investigate-fatal-shooting-at-normandale-community-college/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.wshu.org/connecticut-news/2026-12-11/ct-erases-medical-debt-low-income-residents",
-          "domain": "wshu.org",
+          "url": "https://www.fox9.com/news/normandale-bloomington-fatal-shooting-dec-9-2026",
+          "domain": "fox9.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/637m-medical-debt-eliminated-more-165007946.html",
+          "url": "https://www.yahoo.com/news/articles/man-dead-teen-arrested-shooting-034051639.html",
           "domain": "yahoo.com",
           "reliability": 60,
           "bias": "center"
         }
       ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T15:25:46.532Z",
+      "trustScore": 64,
+      "firstSeen": "2026-12-10T15:25:54.348Z",
+      "lastUpdated": "2026-12-10T15:25:54.348Z",
+      "expiresAt": "2026-12-12T15:25:54.348Z",
       "isBreaking": false
     },
     {
@@ -2164,84 +2413,6 @@
       "isBreaking": false
     },
     {
-      "id": "aee4cd8ef640",
-      "headline": "Fatal Shooting at Normandale Community College Leaves Man Dead, Juvenile in Custody",
-      "summary": "A man was fatally shot in the neck in a parking lot at Normandale Community College on Wednesday night and died at the scene. A juvenile male later surrendered to police and is now in custody.",
-      "category": "society",
-      "severity": 3,
-      "lat": 44.8408,
-      "lon": -93.2983,
-      "locationName": "Bloomington, Minnesota, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MN",
-      "sources": [
-        {
-          "url": "https://www.cbsnews.com/minnesota/news/bloomington-police-investigate-fatal-shooting-at-normandale-community-college/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.fox9.com/news/normandale-bloomington-fatal-shooting-dec-9-2026",
-          "domain": "fox9.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/man-dead-teen-arrested-shooting-034051639.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 64,
-      "firstSeen": "2026-12-10T15:25:54.348Z",
-      "lastUpdated": "2026-12-10T15:25:54.348Z",
-      "expiresAt": "2026-12-12T15:25:54.348Z",
-      "isBreaking": false
-    },
-    {
-      "id": "acb89dc82280",
-      "headline": "Mississippi Legislature Reviews New Redistricting Maps in Second Special Session",
-      "summary": "Gov. Tate Reeves convened a second special legislative session on December 9 to redraw Mississippi's state House and Senate maps ahead of the 2027 elections. Republicans say the new maps are more compact, while critics warn the mid-decade redraw could dilute Black voters' influence.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 32.2988,
-      "lon": -90.1848,
-      "locationName": "Jackson, Mississippi, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MS",
-      "sources": [
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/ms-legislature-redraw-house-senate-195015254.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        },
-        {
-          "url": "https://mississippitoday.org/2026/12/09/redistricting-mississippi-legislature-republicans/",
-          "domain": "mississippitoday.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 63,
-      "firstSeen": "2026-12-10T15:25:54.348Z",
-      "lastUpdated": "2026-12-10T15:25:54.348Z",
-      "expiresAt": "2026-12-12T15:25:54.348Z",
-      "isBreaking": false
-    },
-    {
       "id": "0a8485def6cd",
       "headline": "Record-Breaking Flu Wave Hits England, NHS Warns Peak May Still Be Ahead",
       "summary": "NHS England reported an average of 5,793 flu patients hospitalized per day last week, the highest on record for this point in the year, up 51% week-on-week. The NHS has delivered 18.1 million flu jabs this season but warns the peak may still be ahead.",
@@ -2276,6 +2447,100 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a3e6d7430f57",
+      "headline": "Newsom Issues Executive Order on AI Emergency Shutoffs and Self-Improvement Caps",
+      "summary": "Gov. Gavin Newsom signed an executive order on Dec. 11, 2026 directing California state agencies to develop emergency shutdown protocols within 72 hours for 'rogue' AI systems, define disclosure metrics for AI recursive self-improvement, and begin shifting state encryption toward quantum/AI-resistant standards to inform future legislation. It follows a September 2026 order convening AI oversight experts who issued 85 pages of risk-containment recommendations in November.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "domain": "ca.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226",
+          "domain": "kcra.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://scworld.com/brief/california-governor-issues-executive-order-to-regulate-advanced-artificial-intelligence",
+          "domain": "scworld.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.thestateofai.com/news/california-newsom-ai-model-emergency-shutoffs-executive-order",
+          "domain": "thestateofai.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "f976966910cf",
+      "headline": "Full 6th Circuit Vacates Block on Tennessee Law Criminalizing Aid to Minors Seeking Abortions",
+      "summary": "The full 6th U.S. Circuit Court of Appeals granted en banc rehearing and on Dec. 7, 2026 vacated a panel ruling that had blocked Tennessee's law making it a misdemeanor for an adult to recruit, harbor, or transport an unemancipated pregnant minor to obtain an abortion without parental consent. En banc oral argument is set for March 10, 2027.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 36.1627,
+      "lon": -86.7816,
+      "locationName": "Nashville, Tennessee, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TN",
+      "sources": [
+        {
+          "url": "https://tennesseelookout.com/2026/12/10/appeals-court-vacates-decision-to-halt-tn-law-making-it-a-crime-to-aid-minors-seeking-abortions/",
+          "domain": "tennesseelookout.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.courthousenews.com/tennessee-pushes-to-revive-abortion-trafficking-law-at-sixth-circuit/",
+          "domain": "courthousenews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.bloomberglaw.com/us-law-week/tennessee-gets-new-chance-to-defend-abortion-recruitment-ban",
+          "domain": "bloomberglaw.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://reason.com/volokh/2026/12/07/sixth-circuit-to-review-injunction-against-abortion-trafficking-law-en-banc/",
+          "domain": "reason.com",
+          "reliability": 70,
+          "bias": "center-right"
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -2350,6 +2615,149 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "454c3ade5149",
+      "headline": "Hawaii Governor Vows Mass Pardons for Addiction-Related Nonviolent Crimes",
+      "summary": "Gov. Josh Green announced Dec. 11, 2026 that he intends to issue blanket pardons for Hawaii residents convicted of nonviolent crimes committed as a result of drug addiction, excluding violent offenses; an estimated 10,000 people could qualify. Application-process details are expected before year's end, alongside expanded mental-health and housing services.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "locationName": "Honolulu, Hawaii, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-HI",
+      "sources": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/11/hawaii-news/green-vows-to-pardon-people-convicted-of-nonviolent-addiction-related-crimes/",
+          "domain": "staradvertiser.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy",
+          "domain": "hawaiipublicradio.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.westhawaiitoday.com/2026/12/11/top-news/green-vows-to-pardon-people-convicted-of-nonviolent-addiction-related-crimes/",
+          "domain": "westhawaiitoday.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/green-vows-pardon-people-convicted-171100011.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 58,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a2b4f7b699ce",
+      "headline": "Nebraska Petition to Delay Medicaid Rate Cuts Falls Short; Cuts Set for Jan. 1",
+      "summary": "A legislative petition to force a special session delaying Gov. Jim Pillen-backed Medicaid provider rate cuts closed Dec. 7, 2026 with only 20 of the 33 required senator signatures. Barring further action, a 3% Medicaid reimbursement cut, new copays, reduced mental-health and substance-use reimbursement, an adult dental coverage cap, and disability-waiver rate changes take effect Jan. 1, 2027.",
+      "category": "health",
+      "severity": 3,
+      "lat": 40.8136,
+      "lon": -96.7026,
+      "locationName": "Lincoln, Nebraska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NE",
+      "sources": [
+        {
+          "url": "https://nebraskaexaminer.com/2026/12/08/nebraska-call-for-special-session-to-delay-medicaid-cuts-falls-13-senators-short/",
+          "domain": "nebraskaexaminer.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://nebraskapublicmedia.org/en/news/news-articles/no-special-session-petition-to-address-nebraska-medicaid-changes-comes-up-short/",
+          "domain": "nebraskapublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.3newsnow.com/central-omaha/nebraska-lawmakers-fall-short-in-effort-to-delay-proposed-medicaid-cuts",
+          "domain": "3newsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ketv.com/article/nebraska-medicaid-rate-cuts-disabled-services/74594382",
+          "domain": "ketv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "46aa1cf37331",
+      "headline": "Data Breach Exposes Personal Information of 650,000 Oregonians in Retirement Program",
+      "summary": "Oregon's State Treasury disclosed Dec. 11, 2026 that it was notified Dec. 1 of a Nov. 30 cybersecurity incident at Vestwell Government Savings, the third-party administrator of the OregonSaves retirement program, compromising personal data including Social Security numbers of about 650,000 current, former, and opted-out enrollees nationwide. Oregon's own systems were not breached.",
+      "category": "society",
+      "severity": 3,
+      "lat": 44.9429,
+      "lon": -123.0351,
+      "locationName": "Salem, Oregon, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OR",
+      "sources": [
+        {
+          "url": "https://oregoncapitalchronicle.com/2026/12/11/third-party-breach-compromises-data-of-650k-people-tied-to-oregonsaves-program/",
+          "domain": "oregoncapitalchronicle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ijpr.org/money-and-personal-finances/2026-12-11/third-party-breach-compromises-data-of-650k-people-tied-to-oregonsaves-program",
+          "domain": "ijpr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dailytidings.com/oregonians-who-opted-out-of-oregonsaves-still-had-social-security-numbers-exposed-in-breach/",
+          "domain": "dailytidings.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://elkhornmediagroup.com/oregon-retirement-program-contractor-hit-by-data-breach/",
+          "domain": "elkhornmediagroup.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T15:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -2496,44 +2904,6 @@
       "isBreaking": false
     },
     {
-      "id": "0281c6bf4c46",
-      "headline": "EU Reaches Deal on 'Military Schengen' to Speed Cross-Border Troop Movements",
-      "summary": "The European Parliament and Council reached a provisional deal on December 10 on a Military Mobility Regulation, creating 5-day cross-border military transport permits, an emergency response mechanism and a solidarity pool. The rules aim to speed movement of troops and equipment across the bloc amid heightened security concerns.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 50.85,
-      "lon": 4.35,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://theprint.in/world/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc/3122590/",
-          "domain": "theprint.in",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-09/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://thedefensepost.com/2026/12/10/eu-military-mobility-rules/",
-          "domain": "thedefensepost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 53,
-      "firstSeen": "2026-12-11T06:07:00.471Z",
-      "lastUpdated": "2026-12-11T06:07:00.471Z",
-      "expiresAt": "2026-12-13T06:07:00.471Z",
-      "isBreaking": false
-    },
-    {
       "id": "774963e4a925",
       "headline": "Trump Administration Suspends Federal Funding for California Coastal Management Program",
       "summary": "NOAA found California's coastal management program out of compliance, citing its opposition to offshore drilling, penalties against Sable Offshore, and a settlement involving a SpaceX-linked commissioner, and suspended about $3.2 million in annual federal funding. California officials fear the program could be decertified as early as January.",
@@ -2574,6 +2944,44 @@
       "isBreaking": false
     },
     {
+      "id": "0281c6bf4c46",
+      "headline": "EU Reaches Deal on 'Military Schengen' to Speed Cross-Border Troop Movements",
+      "summary": "The European Parliament and Council reached a provisional deal on December 10 on a Military Mobility Regulation, creating 5-day cross-border military transport permits, an emergency response mechanism and a solidarity pool. The rules aim to speed movement of troops and equipment across the bloc amid heightened security concerns.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 50.85,
+      "lon": 4.35,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
+      "sources": [
+        {
+          "url": "https://theprint.in/world/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc/3122590/",
+          "domain": "theprint.in",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/eu-agrees-deal-to-speed-movement-of-troops-and-military-equipment-across-bloc",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/10/eu-military-mobility-rules/",
+          "domain": "thedefensepost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 53,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "34a03fd53233",
       "headline": "Motorcycle Bomb Wounds 12-14 Outside Police Station in El Paujil, Colombia",
       "summary": "A motorcycle bomb detonated near a police station and municipal council in El Paujil, Caquetá, wounding 12-14 people including a police officer and a minor. The governor blamed FARC dissidents; the blast came two days after the drone assassination attempt on the president in Pasto.",
@@ -2608,75 +3016,6 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-14T06:14:33.925Z",
-      "isBreaking": false
-    },
-    {
-      "id": "181eab2524ef",
-      "headline": "French PM Lecornu Survives Two No-Confidence Votes After Forcing Budget Bill via Article 49.3",
-      "summary": "French Prime Minister Sébastien Lecornu invoked Article 49.3 on December 8 to force part of the 2027 social-security budget through parliament without a vote, triggering two no-confidence motions from the Socialists and France Unbowed. He survived both votes on December 11 after the far-right National Rally declined to back censure.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 48.86,
-      "lon": 2.35,
-      "locationName": "Paris, France",
-      "countryCode": "FR",
-      "sources": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-nears-early-budget-win-as-le-pen-threat-persists",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://aa.com.tr/en/europe/french-lawmakers-to-vote-on-2-no-confidence-motions-against-lecornu-s-government/4154896",
-          "domain": "aa.com.tr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-11T06:07:00.471Z",
-      "lastUpdated": "2026-12-11T06:07:00.471Z",
-      "expiresAt": "2026-12-13T06:07:00.471Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2e20786191e8",
-      "headline": "Gunmen Kill Teacher, Abduct 25 Students in Kogi State, Nigeria School Attack",
-      "summary": "Gunmen attacked a secondary school in Ogga, Yagba West, Kogi State, on December 8, killing a teacher and abducting 25 students. A joint police, security and military rescue operation has freed three students so far.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 7.95,
-      "lon": 5.8,
-      "locationName": "Ogga, Kogi State, Nigeria",
-      "countryCode": "NG",
-      "sources": [
-        {
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
-          "domain": "internazionale.it",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.vanguardngr.com/2026/12/kogi-school-attack-19-students-abducted-teacher-killed-police/",
-          "domain": "vanguardngr.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-11T06:07:00.471Z",
-      "lastUpdated": "2026-12-11T06:07:00.471Z",
-      "expiresAt": "2026-12-13T06:07:00.471Z",
       "isBreaking": false
     },
     {
@@ -2760,6 +3099,75 @@
       "isBreaking": false
     },
     {
+      "id": "181eab2524ef",
+      "headline": "French PM Lecornu Survives Two No-Confidence Votes After Forcing Budget Bill via Article 49.3",
+      "summary": "French Prime Minister Sébastien Lecornu invoked Article 49.3 on December 8 to force part of the 2027 social-security budget through parliament without a vote, triggering two no-confidence motions from the Socialists and France Unbowed. He survived both votes on December 11 after the far-right National Rally declined to back censure.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 48.86,
+      "lon": 2.35,
+      "locationName": "Paris, France",
+      "countryCode": "FR",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-nears-early-budget-win-as-le-pen-threat-persists",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://aa.com.tr/en/europe/french-lawmakers-to-vote-on-2-no-confidence-motions-against-lecornu-s-government/4154896",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
+      "id": "2e20786191e8",
+      "headline": "Gunmen Kill Teacher, Abduct 25 Students in Kogi State, Nigeria School Attack",
+      "summary": "Gunmen attacked a secondary school in Ogga, Yagba West, Kogi State, on December 8, killing a teacher and abducting 25 students. A joint police, security and military rescue operation has freed three students so far.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 7.95,
+      "lon": 5.8,
+      "locationName": "Ogga, Kogi State, Nigeria",
+      "countryCode": "NG",
+      "sources": [
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+          "domain": "internazionale.it",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.vanguardngr.com/2026/12/kogi-school-attack-19-students-abducted-teacher-killed-police/",
+          "domain": "vanguardngr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "f256e8804ed5",
       "headline": "Indonesia Swears In Andi Amran Sulaiman as Vice President",
       "summary": "Agriculture Minister Andi Amran Sulaiman was sworn in as Indonesia's 15th vice president after MPR consensus and rival nominee Sugiono's withdrawal. The post had been vacant since Gibran Rakabuming Raka resigned on Nov 12 amid a diploma controversy.",
@@ -2816,202 +3224,6 @@
         }
       ],
       "trustScore": 50,
-      "firstSeen": "2026-12-11T06:07:00.471Z",
-      "lastUpdated": "2026-12-11T06:07:00.471Z",
-      "expiresAt": "2026-12-13T06:07:00.471Z",
-      "isBreaking": false
-    },
-    {
-      "id": "5ce862ccb11b",
-      "headline": "December Tornado Outbreak Hits US South and Midwest — 64 Confirmed Tornadoes",
-      "summary": "The National Weather Service confirmed 64 tornadoes Dec 4-7 across a swath from Texas to North Carolina, including southern Illinois and southeastern Michigan. An EF3 destroyed 31 buildings and injured about 36 in Siloam Springs, Arkansas, in Oklahoma's second December outbreak of five-plus tornadoes since 1951.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 36.1881,
-      "lon": -94.5405,
-      "locationName": "Siloam Springs, Arkansas, United States",
-      "countryCode": "US",
-      "subdivision": "US-AR",
-      "sources": [
-        {
-          "url": "https://www.accuweather.com/en/severe-weather/more-than-60-tornadoes-confirmed-from-weekend-outbreak-as-arkansas-ef3-leaves-36-injured/1969793",
-          "domain": "accuweather.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://weather.com/2026/12/10/storms/severe/severe-outbreak-recap-south-arkansas-ef3-tornado",
-          "domain": "weather.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://beinsure.com/news/64-tornadoes-hit-us-as-oklahoma-records-exceptional-december-hailstorm/",
-          "domain": "beinsure.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-12T06:14:33.925Z",
-      "lastUpdated": "2026-12-12T06:14:33.925Z",
-      "expiresAt": "2026-12-14T06:14:33.925Z",
-      "isBreaking": false
-    },
-    {
-      "id": "0f3c2d273485",
-      "headline": "EU Foreign Ministers Set to Vote Dec 14 on Lifting Sanctions Against Venezuela's Delcy Rodríguez",
-      "summary": "The EU Foreign Affairs Council is scheduled to vote Dec 14 on removing Delcy Rodríguez from its sanctions list while renewing broader sanctions on 68 others. Spain has asked for a delay, and opposition party PP wants a 'no' vote pending prisoner releases.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://wisevoter.com/world/2026/12/11/eu-vote-delcy-rodriguez-sanctions",
-          "domain": "wisevoter.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://eurasiareview.com/12122026-spanish-standoff-threatens-eu-plan-to-lift-delcy-rodriguez-sanctions",
-          "domain": "eurasiareview.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.elconstitucional.es/en/national/the-acting-government-asks-the-european-union-to-postpone-the-vote-on-sanctions-against-venezuela-until-there-is-new-executive-in-spain-following-feijoo-request_12217_102.html",
-          "domain": "elconstitucional.es",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-12T06:14:33.925Z",
-      "lastUpdated": "2026-12-12T06:14:33.925Z",
-      "expiresAt": "2026-12-14T06:14:33.925Z",
-      "isBreaking": false
-    },
-    {
-      "id": "af32123400f1",
-      "headline": "Ukrainian Drones Strike Russian Baltic Port and Chemical/Explosives Plant",
-      "summary": "Ukrainian drones struck Russia's Ust-Luga Baltic port and the Acron chemical plant, which produces ammonium nitrate, in Veliky Novgorod overnight Dec 10-11, sparking fires at both sites.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 60,
-      "lon": 90,
-      "locationName": "Ust-Luga, Leningrad Oblast, Russia",
-      "countryCode": "RU",
-      "sources": [
-        {
-          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
-          "domain": "meduza.io",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://kyivpost.com/post/92660",
-          "domain": "kyivpost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ukrinform.net/rubric-ato/4194065-drones-attack-russias-ustluga-port-explosivesproducing-chemical-plant-media.html",
-          "domain": "ukrinform.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-12T06:14:33.925Z",
-      "lastUpdated": "2026-12-12T06:14:33.925Z",
-      "expiresAt": "2026-12-14T06:14:33.925Z",
-      "isBreaking": false
-    },
-    {
-      "id": "78676d5a00b0",
-      "headline": "Germany in Talks to Deploy Long-Range Missile-Defense Radars in Poland and Romania",
-      "summary": "Germany is negotiating with Poland and Romania to deploy Hensoldt TRL-4D radars with a range of over 400km on NATO's eastern flank under the Freyja missile-defense program against Russian ballistic missiles. Data could potentially be shared with Ukraine, and a deal could close by year-end.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 52.2297,
-      "lon": 21.0122,
-      "locationName": "Warsaw, Poland",
-      "countryCode": "PL",
-      "sources": [
-        {
-          "url": "https://www.irishtimes.com/world/europe/2026/12/11/germany-to-install-anti-ballistic-radars-on-natos-eastern-flank/",
-          "domain": "irishtimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
-          "domain": "meduza.io",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://english.nv.ua/nation/germany-in-talks-to-deploy-radars-in-poland-and-romania-to-detect-russian-ballistic-missiles-ft-50667192.html",
-          "domain": "nv.ua",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-12T06:14:33.925Z",
-      "lastUpdated": "2026-12-12T06:14:33.925Z",
-      "expiresAt": "2026-12-14T06:14:33.925Z",
-      "isBreaking": false
-    },
-    {
-      "id": "475d537faa35",
-      "headline": "Rubio Calls Sudan War a 'Proxy War,' Urges Immediate 90-Day Ceasefire",
-      "summary": "US Secretary of State Marco Rubio described Sudan's civil war as a 'proxy war' and possibly the world's worst humanitarian crisis, urging an immediate 90-day humanitarian ceasefire. The statement comes amid intensifying fighting between the Sudanese army and the Rapid Support Forces.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 15.5007,
-      "lon": 32.5599,
-      "locationName": "Khartoum, Sudan",
-      "countryCode": "SD",
-      "sources": [
-        {
-          "url": "https://thedefensepost.com/2026/12/10/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan/",
-          "domain": "thedefensepost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://sudantribune.com/article/322183",
-          "domain": "sudantribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://aa.com.tr/en/americas/us-pressing-for-90-day-humanitarian-ceasefire-in-sudan-says-rubio/4153692",
-          "domain": "aa.com.tr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
       "firstSeen": "2026-12-11T06:07:00.471Z",
       "lastUpdated": "2026-12-11T06:07:00.471Z",
       "expiresAt": "2026-12-13T06:07:00.471Z",
@@ -3387,6 +3599,202 @@
       "isBreaking": false
     },
     {
+      "id": "5ce862ccb11b",
+      "headline": "December Tornado Outbreak Hits US South and Midwest — 64 Confirmed Tornadoes",
+      "summary": "The National Weather Service confirmed 64 tornadoes Dec 4-7 across a swath from Texas to North Carolina, including southern Illinois and southeastern Michigan. An EF3 destroyed 31 buildings and injured about 36 in Siloam Springs, Arkansas, in Oklahoma's second December outbreak of five-plus tornadoes since 1951.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 36.1881,
+      "lon": -94.5405,
+      "locationName": "Siloam Springs, Arkansas, United States",
+      "countryCode": "US",
+      "subdivision": "US-AR",
+      "sources": [
+        {
+          "url": "https://www.accuweather.com/en/severe-weather/more-than-60-tornadoes-confirmed-from-weekend-outbreak-as-arkansas-ef3-leaves-36-injured/1969793",
+          "domain": "accuweather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://weather.com/2026/12/10/storms/severe/severe-outbreak-recap-south-arkansas-ef3-tornado",
+          "domain": "weather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://beinsure.com/news/64-tornadoes-hit-us-as-oklahoma-records-exceptional-december-hailstorm/",
+          "domain": "beinsure.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-12T06:14:33.925Z",
+      "lastUpdated": "2026-12-12T06:14:33.925Z",
+      "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0f3c2d273485",
+      "headline": "EU Foreign Ministers Set to Vote Dec 14 on Lifting Sanctions Against Venezuela's Delcy Rodríguez",
+      "summary": "The EU Foreign Affairs Council is scheduled to vote Dec 14 on removing Delcy Rodríguez from its sanctions list while renewing broader sanctions on 68 others. Spain has asked for a delay, and opposition party PP wants a 'no' vote pending prisoner releases.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "locationName": "Brussels, Belgium",
+      "countryCode": "BE",
+      "sources": [
+        {
+          "url": "https://wisevoter.com/world/2026/12/11/eu-vote-delcy-rodriguez-sanctions",
+          "domain": "wisevoter.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://eurasiareview.com/12122026-spanish-standoff-threatens-eu-plan-to-lift-delcy-rodriguez-sanctions",
+          "domain": "eurasiareview.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.elconstitucional.es/en/national/the-acting-government-asks-the-european-union-to-postpone-the-vote-on-sanctions-against-venezuela-until-there-is-new-executive-in-spain-following-feijoo-request_12217_102.html",
+          "domain": "elconstitucional.es",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-12T06:14:33.925Z",
+      "lastUpdated": "2026-12-12T06:14:33.925Z",
+      "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "af32123400f1",
+      "headline": "Ukrainian Drones Strike Russian Baltic Port and Chemical/Explosives Plant",
+      "summary": "Ukrainian drones struck Russia's Ust-Luga Baltic port and the Acron chemical plant, which produces ammonium nitrate, in Veliky Novgorod overnight Dec 10-11, sparking fires at both sites.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 60,
+      "lon": 90,
+      "locationName": "Ust-Luga, Leningrad Oblast, Russia",
+      "countryCode": "RU",
+      "sources": [
+        {
+          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+          "domain": "meduza.io",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://kyivpost.com/post/92660",
+          "domain": "kyivpost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ukrinform.net/rubric-ato/4194065-drones-attack-russias-ustluga-port-explosivesproducing-chemical-plant-media.html",
+          "domain": "ukrinform.net",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-12T06:14:33.925Z",
+      "lastUpdated": "2026-12-12T06:14:33.925Z",
+      "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "78676d5a00b0",
+      "headline": "Germany in Talks to Deploy Long-Range Missile-Defense Radars in Poland and Romania",
+      "summary": "Germany is negotiating with Poland and Romania to deploy Hensoldt TRL-4D radars with a range of over 400km on NATO's eastern flank under the Freyja missile-defense program against Russian ballistic missiles. Data could potentially be shared with Ukraine, and a deal could close by year-end.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 52.2297,
+      "lon": 21.0122,
+      "locationName": "Warsaw, Poland",
+      "countryCode": "PL",
+      "sources": [
+        {
+          "url": "https://www.irishtimes.com/world/europe/2026/12/11/germany-to-install-anti-ballistic-radars-on-natos-eastern-flank/",
+          "domain": "irishtimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
+          "domain": "meduza.io",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://english.nv.ua/nation/germany-in-talks-to-deploy-radars-in-poland-and-romania-to-detect-russian-ballistic-missiles-ft-50667192.html",
+          "domain": "nv.ua",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-12T06:14:33.925Z",
+      "lastUpdated": "2026-12-12T06:14:33.925Z",
+      "expiresAt": "2026-12-14T06:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "475d537faa35",
+      "headline": "Rubio Calls Sudan War a 'Proxy War,' Urges Immediate 90-Day Ceasefire",
+      "summary": "US Secretary of State Marco Rubio described Sudan's civil war as a 'proxy war' and possibly the world's worst humanitarian crisis, urging an immediate 90-day humanitarian ceasefire. The statement comes amid intensifying fighting between the Sudanese army and the Rapid Support Forces.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 15.5007,
+      "lon": 32.5599,
+      "locationName": "Khartoum, Sudan",
+      "countryCode": "SD",
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/10/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan/",
+          "domain": "thedefensepost.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://sudantribune.com/article/322183",
+          "domain": "sudantribune.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://aa.com.tr/en/americas/us-pressing-for-90-day-humanitarian-ceasefire-in-sudan-says-rubio/4153692",
+          "domain": "aa.com.tr",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-11T06:07:00.471Z",
+      "lastUpdated": "2026-12-11T06:07:00.471Z",
+      "expiresAt": "2026-12-13T06:07:00.471Z",
+      "isBreaking": false
+    },
+    {
       "id": "d82f9bc22020",
       "headline": "Kentucky Measles Outbreak Reaches 301 Cases, State's Largest in About 30 Years",
       "summary": "Kentucky's Department of Public Health confirmed the 2026 measles case count has reached 301 across 17 counties, the state's largest outbreak in roughly 30 years, with 39 hospitalizations and no deaths reported. Christian County has the most cases, with 81.",
@@ -3724,6 +4132,52 @@
       "firstSeen": "2026-12-11T06:07:00.471Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-13T18:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "01803b3d3c48",
+      "headline": "Major Water Main Break Prompts Town-Wide Boil-Water Advisory in Leesburg, Virginia",
+      "summary": "A major water main break roughly 13 feet underground near River Creek Parkway was discovered around 5:30 p.m. on Dec. 11, 2026, cutting water service to about 10 homes in Leesburg, Virginia. The town issued a town-wide boil-water advisory with no estimate yet for when repairs will be completed.",
+      "category": "society",
+      "severity": 2,
+      "lat": 39.1157,
+      "lon": -77.5636,
+      "locationName": "Leesburg, Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VA",
+      "sources": [
+        {
+          "url": "https://www.leesburgva.gov/Home/Components/News/News/13060/5957",
+          "domain": "leesburgva.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.loudoun.gov/m/newsflash/home/detail/11034",
+          "domain": "loudoun.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://wtop.com/virginia/2026/12/major-water-main-break-affecting-entire-leesburg-area/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.dcnewsnow.com/news/local-news/virginia/loudoun-county/leesburg-residents-asked-to-conserve-water-after-major-water-main-break/",
+          "domain": "dcnewsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 74,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -4102,6 +4556,45 @@
       "isBreaking": false
     },
     {
+      "id": "c7a9cea9ea3b",
+      "headline": "Former UFC Fighters and Bookmakers Indicted in Las Vegas Fight-Fixing Scheme",
+      "summary": "A federal grand jury in Brooklyn indicted former UFC fighters James Krause, Darrick Minner and Jeffrey Molina, along with bookmakers Brett Steigh and Shalom Weingarten, on conspiracy charges including wire fraud, sports bribery and money laundering. Prosecutors allege they rigged outcomes of UFC bouts, including a November 2022 Las Vegas fight, to profit from fraudulent wagers.",
+      "category": "society",
+      "severity": 2,
+      "lat": 36.1699,
+      "lon": -115.1398,
+      "locationName": "Las Vegas, Nevada, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NV",
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/former-ufc-fighters-indicted-alleged-scheme-match-fixing/story?id=138825149",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.reviewjournal.com/sports/mma-ufc/former-ufc-fighters-gamblers-indicted-in-alleged-fight-fixing-scheme-3925266/",
+          "domain": "reviewjournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-11T15:25:46.532Z",
+      "lastUpdated": "2026-12-11T15:25:46.532Z",
+      "expiresAt": "2026-12-13T03:25:46.532Z",
+      "isBreaking": false
+    },
+    {
       "id": "493da7ead07c",
       "headline": "Bougainville Leaders Reaffirm 2027 Independence Target After PNG Parliament Rejection",
       "summary": "Bougainville leaders reaffirmed a target of September 1, 2027 for a unilateral independence declaration, following Papua New Guinea's parliament voting 81-25 on December 2 to reject ratification of the independence referendum. PM Marape has instead proposed a 15-year path to self-government.",
@@ -4139,42 +4632,147 @@
       "isBreaking": false
     },
     {
-      "id": "c7a9cea9ea3b",
-      "headline": "Former UFC Fighters and Bookmakers Indicted in Las Vegas Fight-Fixing Scheme",
-      "summary": "A federal grand jury in Brooklyn indicted former UFC fighters James Krause, Darrick Minner and Jeffrey Molina, along with bookmakers Brett Steigh and Shalom Weingarten, on conspiracy charges including wire fraud, sports bribery and money laundering. Prosecutors allege they rigged outcomes of UFC bouts, including a November 2022 Las Vegas fight, to profit from fraudulent wagers.",
+      "id": "e1332da9989f",
+      "headline": "Penn State Trustees Approve $1 Sale of Three Closing Commonwealth Campuses",
+      "summary": "On Dec. 11, 2026, Penn State's Board of Trustees approved $1 sales of its closing Fayette, Mont Alto, and New Kensington campuses to the Fayette County Educational Authority, the PA Dept. of Conservation and Natural Resources, and the Westmoreland County Industrial Development Corp., respectively. The deals are part of Penn State's plan to shutter seven Commonwealth Campuses by 2027 amid declining enrollment.",
       "category": "society",
       "severity": 2,
-      "lat": 36.1699,
-      "lon": -115.1398,
-      "locationName": "Las Vegas, Nevada, USA",
+      "lat": 40.7982,
+      "lon": -77.8599,
+      "locationName": "University Park, Pennsylvania, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-NV",
+      "subdivision": "US-PA",
       "sources": [
         {
-          "url": "https://abcnews.com/US/former-ufc-fighters-indicted-alleged-scheme-match-fixing/story?id=138825149",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
+          "url": "https://www.wpxi.com/news/local/penn-state-approves-1-sales-3-closing-campuses-including-2-western-pennsylvania/OPY27CPWPFBTJLGAUZ4TZY6YSE/",
+          "domain": "wpxi.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
+          "url": "https://triblive.com/local/valley-news-dispatch/penn-state-sells-new-kensington-fayette-campuses-to-county-development-agencies/",
+          "domain": "triblive.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.reviewjournal.com/sports/mma-ufc/former-ufc-fighters-gamblers-indicted-in-alleged-fight-fixing-scheme-3925266/",
-          "domain": "reviewjournal.com",
+          "url": "https://www.statecollege.com/articles/psu-news/penn-state-trustees-approve-sale-of-3-closing-campuses-for-1-each/",
+          "domain": "statecollege.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wtaj.com/news/regional-news/penn-state-approves-sale-of-three-branch-campuses-for-1-each/",
+          "domain": "wtaj.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 60,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
+      "trustScore": 57,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "10e19c391025",
+      "headline": "Teamsters Strike at New Hampshire Grocery Distributor Drags Into Second Month",
+      "summary": "More than 255 Teamsters Local 633 warehouse workers and drivers at Associated Grocers Northeast in Pembroke, New Hampshire, have been on strike since Nov. 2, 2026 over the company's proposal to end pension contributions in favor of a 401(k) match. Talks failed Dec. 9; the next session is set for Dec. 17, while New Hampshire grocery stores report empty shelves.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 43.1409,
+      "lon": -71.4578,
+      "locationName": "Pembroke, New Hampshire, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NH",
+      "sources": [
+        {
+          "url": "https://www.nhpr.org/nh-news/2026-11-26/associated-grocers-strike-continues-pembroke-nh-newhampshire",
+          "domain": "nhpr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.concordmonitor.com/2026/12/09/associated-grocers-teamsters-strike-resumed/",
+          "domain": "concordmonitor.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://indepthnh.org/2026/12/09/no-end-in-sight-for-associated-grocers-strike/",
+          "domain": "indepthnh.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://granitestatereport.com/2026/12/10/associated-grocers-strike-talks-fail-nlrb-charges-teamsters-local-633-replacement-workers/",
+          "domain": "granitestatereport.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5f54f971b87c",
+      "headline": "Houston ISD Superintendent Mike Miles Resigns Amid State Takeover",
+      "summary": "State-appointed Houston ISD Superintendent Mike Miles resigned on Dec. 10, 2026, after more than three years leading the district through Texas's state takeover, which is set to end in January 2027. The board unanimously accepted his resignation and approved a roughly $821,428 separation package, naming Chief of Schools Kasey Bailey interim superintendent.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "locationName": "Houston, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.houstonpublicmedia.org/articles/education/2026/12/10/568923/mike-miles-resigns-houston-isd-superintendent-chief-of-schools-kasey-bailey-named-interim/",
+          "domain": "houstonpublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.houstonchronicle.com/news/houston-texas/education/hisd/article/miles-resigns-interim-named-22571079.php",
+          "domain": "houstonchronicle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.click2houston.com/news/local/2026/12/11/houston-isd-board-accepts-resignation-of-superintendent-mike-miles/",
+          "domain": "click2houston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.chron.com/news/houston-texas/education/article/superintendent-mike-miles-leaving-houston-isd-22574917.php",
+          "domain": "chron.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
       "isBreaking": false
     },
     {
@@ -4261,6 +4859,46 @@
       "isBreaking": false
     },
     {
+      "id": "a9427e29e989",
+      "headline": "Measles Outbreak Confirmed in Weston County, Wyoming, Doubling State's 2026 Case Count",
+      "summary": "The Wyoming Department of Health confirmed seven measles cases in Weston County, all linked to a single transmission chain, bringing Wyoming's 2026 statewide total to 13 cases. This is the state's second outbreak of the year, after a Teton County cluster in July.",
+      "category": "health",
+      "severity": 2,
+      "lat": 43.8555,
+      "lon": -104.2008,
+      "locationName": "Newcastle, Wyoming, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WY",
+      "sources": [
+        {
+          "url": "https://health.wyo.gov/seventh-wyoming-measles-case-of-2026-reported-from-weston-county/",
+          "domain": "wyo.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wyomingpublicmedia.org/health/2026-12-09/health-department-confirms-measles-outbreak-in-weston-county",
+          "domain": "wyomingpublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://capcity.news/latest-news/2026/12/09/department-of-health-measles-outbreak-confirmed-in-weston-county/",
+          "domain": "capcity.news",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-11T15:25:46.532Z",
+      "lastUpdated": "2026-12-11T15:25:46.532Z",
+      "expiresAt": "2026-12-13T03:25:46.532Z",
+      "isBreaking": false
+    },
+    {
       "id": "28708002bae3",
       "headline": "EU Negotiators Agree Digital Euro Legal Framework With Free Basic Payments",
       "summary": "The European Parliament and Council agreed on December 10 on a legal framework for a digital euro, guaranteeing free basic payment services and free merchant fees for transactions under €10. The deal includes cash-protection safeguards, including a ban on 'no cash accepted' signage.",
@@ -4299,40 +4937,40 @@
       "isBreaking": false
     },
     {
-      "id": "a9427e29e989",
-      "headline": "Measles Outbreak Confirmed in Weston County, Wyoming, Doubling State's 2026 Case Count",
-      "summary": "The Wyoming Department of Health confirmed seven measles cases in Weston County, all linked to a single transmission chain, bringing Wyoming's 2026 statewide total to 13 cases. This is the state's second outbreak of the year, after a Teton County cluster in July.",
-      "category": "health",
+      "id": "4ae246bafff2",
+      "headline": "Cape Air Plane's Nose Gear Collapses on Landing at Boston Logan Airport",
+      "summary": "Cape Air Flight 1830, a Cessna 402C arriving from Bar Harbor, Maine, suffered a nose gear collapse while landing at Boston Logan on the morning of Dec. 10. All seven passengers and two crew were uninjured, and the FAA is investigating.",
+      "category": "society",
       "severity": 2,
-      "lat": 43.8555,
-      "lon": -104.2008,
-      "locationName": "Newcastle, Wyoming, USA",
+      "lat": 42.3656,
+      "lon": -71.0096,
+      "locationName": "Boston, Massachusetts, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-WY",
+      "subdivision": "US-MA",
       "sources": [
         {
-          "url": "https://health.wyo.gov/seventh-wyoming-measles-case-of-2026-reported-from-weston-county/",
-          "domain": "wyo.gov",
-          "reliability": 85,
+          "url": "https://www.bostonglobe.com/2026/12/10/metro/cape-air-logan-landing-issue/",
+          "domain": "bostonglobe.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wcvb.com/article/cape-air-landing-issue-logan-airport/74663697",
+          "domain": "wcvb.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cbsnews.com/boston/news/cape-air-landing-gear-logan-airport-boston/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
-        },
-        {
-          "url": "https://www.wyomingpublicmedia.org/health/2026-12-09/health-department-confirms-measles-outbreak-in-weston-county",
-          "domain": "wyomingpublicmedia.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://capcity.news/latest-news/2026/12/09/department-of-health-measles-outbreak-confirmed-in-weston-county/",
-          "domain": "capcity.news",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
         }
       ],
-      "trustScore": 55,
+      "trustScore": 54,
       "firstSeen": "2026-12-11T15:25:46.532Z",
       "lastUpdated": "2026-12-11T15:25:46.532Z",
       "expiresAt": "2026-12-13T03:25:46.532Z",
@@ -4377,46 +5015,6 @@
       "isBreaking": false
     },
     {
-      "id": "4ae246bafff2",
-      "headline": "Cape Air Plane's Nose Gear Collapses on Landing at Boston Logan Airport",
-      "summary": "Cape Air Flight 1830, a Cessna 402C arriving from Bar Harbor, Maine, suffered a nose gear collapse while landing at Boston Logan on the morning of Dec. 10. All seven passengers and two crew were uninjured, and the FAA is investigating.",
-      "category": "society",
-      "severity": 2,
-      "lat": 42.3656,
-      "lon": -71.0096,
-      "locationName": "Boston, Massachusetts, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MA",
-      "sources": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/10/metro/cape-air-logan-landing-issue/",
-          "domain": "bostonglobe.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wcvb.com/article/cape-air-landing-issue-logan-airport/74663697",
-          "domain": "wcvb.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cbsnews.com/boston/news/cape-air-landing-gear-logan-airport-boston/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
       "id": "f60f7acdcef4",
       "headline": "Peruvian Air Force Helicopter Crash in VRAEM Kills 8 of 9 Aboard",
       "summary": "A Peruvian Air Force Mi-17 crashed after rescuing three army personnel from Sanabamba in the VRAEM valley, killing eight of nine people aboard. Pilot Enzo Espinoza Roque was the sole survivor.",
@@ -4452,6 +5050,86 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-12T06:14:33.925Z",
       "expiresAt": "2026-12-13T18:14:33.925Z",
+      "isBreaking": false
+    },
+    {
+      "id": "dcfc30781fb9",
+      "headline": "Researchers Find Powassan Virus in Illinois Ticks as State Confirms Second Human Case",
+      "summary": "University of Illinois researchers found 7 of 261 black-legged ticks collected across 21 sites infected with Powassan virus, most in Winnebago County. The CDC confirmed a second human Illinois Powassan case, in Kane County, in 2026, following the state's first-ever case in 2025; nationally the CDC has tallied 47 cases this year.",
+      "category": "health",
+      "severity": 2,
+      "lat": 42.2711,
+      "lon": -89.094,
+      "locationName": "Rockford, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://www.shawlocal.com/news/2026/12/11/ticks-carrying-potentially-deadly-virus-found-in-northern-illinois-human-case-reported-in-kane-county/",
+          "domain": "shawlocal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.mystateline.com/news/rockford/experts-on-powassan-ticks/",
+          "domain": "mystateline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/science/articles/experts-weigh-powassan-infected-ticks-231316819.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "f65225117cab",
+      "headline": "Indiana Schools Receive A-F Letter Grades for First Time in Eight Years",
+      "summary": "Gov. Mike Braun and the Indiana Department of Education released A-F school accountability letter grades on Dec. 9, the first time since the practice was paused eight years ago. About 70% of schools earned an A or B in this inaugural 'Year Zero' baseline year.",
+      "category": "society",
+      "severity": 2,
+      "lat": 39.7684,
+      "lon": -86.1581,
+      "locationName": "Indianapolis, Indiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IN",
+      "sources": [
+        {
+          "url": "https://wowo.com/braun-restores-a-f-grades-for-indiana-schools-after-eight-year-pause/",
+          "domain": "wowo.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/indiana-schools-receive-first-letter-174617403.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://wsbt.com/news/instagram/indiana-schools-see-a-f-report-cards-for-first-time-in-8-years-education-student-success-needs-assessment-weights-accountability-most-pass-b-data-improvement-improve-kids-students-elementary-middle-high-school-charter",
+          "domain": "wsbt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-11T15:25:46.532Z",
+      "lastUpdated": "2026-12-11T15:25:46.532Z",
+      "expiresAt": "2026-12-13T03:25:46.532Z",
       "isBreaking": false
     },
     {
@@ -4562,40 +5240,33 @@
       "isBreaking": false
     },
     {
-      "id": "f65225117cab",
-      "headline": "Indiana Schools Receive A-F Letter Grades for First Time in Eight Years",
-      "summary": "Gov. Mike Braun and the Indiana Department of Education released A-F school accountability letter grades on Dec. 9, the first time since the practice was paused eight years ago. About 70% of schools earned an A or B in this inaugural 'Year Zero' baseline year.",
-      "category": "society",
+      "id": "d303d9269520",
+      "headline": "Georgia Approves Record $44 Million in Transportation Infrastructure Bank Funding for 20 Projects",
+      "summary": "Gov. Brian Kemp and the State Road and Tollway Authority board approved $44 million through the Georgia Transportation Infrastructure Bank for 20 projects statewide, the program's largest annual commitment to date. Fifteen of the 20 projects are in rural communities.",
+      "category": "economy",
       "severity": 2,
-      "lat": 39.7684,
-      "lon": -86.1581,
-      "locationName": "Indianapolis, Indiana, USA",
+      "lat": 33.749,
+      "lon": -84.388,
+      "locationName": "Atlanta, Georgia, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-IN",
+      "subdivision": "US-GA",
       "sources": [
         {
-          "url": "https://wowo.com/braun-restores-a-f-grades-for-indiana-schools-after-eight-year-pause/",
-          "domain": "wowo.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/indiana-schools-receive-first-letter-174617403.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
+          "url": "https://gov.georgia.gov/press-releases/2026-12-09/gov-kemp-announces-record-44-million-local-transportation-and-airport",
+          "domain": "georgia.gov",
+          "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://wsbt.com/news/instagram/indiana-schools-see-a-f-report-cards-for-first-time-in-8-years-education-student-success-needs-assessment-weights-accountability-most-pass-b-data-improvement-improve-kids-students-elementary-middle-high-school-charter",
-          "domain": "wsbt.com",
+          "url": "https://www.wabe.org/kemp-announces-44-million-for-georgia-transportation-and-airport-infrastructure-initiatives/",
+          "domain": "wabe.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 51,
+      "trustScore": 50,
       "firstSeen": "2026-12-11T15:25:46.532Z",
       "lastUpdated": "2026-12-11T15:25:46.532Z",
       "expiresAt": "2026-12-13T03:25:46.532Z",
@@ -4633,33 +5304,82 @@
       "isBreaking": false
     },
     {
-      "id": "d303d9269520",
-      "headline": "Georgia Approves Record $44 Million in Transportation Infrastructure Bank Funding for 20 Projects",
-      "summary": "Gov. Brian Kemp and the State Road and Tollway Authority board approved $44 million through the Georgia Transportation Infrastructure Bank for 20 projects statewide, the program's largest annual commitment to date. Fifteen of the 20 projects are in rural communities.",
-      "category": "economy",
+      "id": "d2c9d27f7b51",
+      "headline": "New Jersey Senate Panel Advances Vehicular-Homicide Crackdown Bill 'Javi's Law'",
+      "summary": "On Dec. 10, 2026, the New Jersey Senate Judiciary Committee voted 11-0 to advance S-2043, creating a rebuttable presumption of pretrial detention for reckless vehicular homicide and allowing license forfeiture as a bail condition. The bill is inspired by the death of 8-year-old Javier Velez, killed by a drunk driver in Atlantic County in 2023.",
+      "category": "politics",
       "severity": 2,
-      "lat": 33.749,
-      "lon": -84.388,
-      "locationName": "Atlanta, Georgia, USA",
+      "lat": 40.2171,
+      "lon": -74.7429,
+      "locationName": "Trenton, New Jersey, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-GA",
+      "subdivision": "US-NJ",
       "sources": [
         {
-          "url": "https://gov.georgia.gov/press-releases/2026-12-09/gov-kemp-announces-record-44-million-local-transportation-and-airport",
-          "domain": "georgia.gov",
-          "reliability": 85,
-          "bias": "center"
+          "url": "https://hudsoncountyview.com/stack-bill-to-strengthen-penalties-for-n-j-vehicular-homicides-clears-senate-panel/",
+          "domain": "hudsoncountyview.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.wabe.org/kemp-announces-44-million-for-georgia-transportation-and-airport-infrastructure-initiatives/",
-          "domain": "wabe.org",
+          "url": "https://newjerseymonitor.com/2026/12/10/nj-senate-panel-moves-to-expand-pretrial-incarceration-of-reckless-deadly-drivers/",
+          "domain": "newjerseymonitor.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.onnj.com/new-jersey-vehicular-homicide-bill-advances/",
+          "domain": "onnj.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 50,
+      "trustScore": 49,
+      "firstSeen": "2026-12-12T15:25:04.720Z",
+      "lastUpdated": "2026-12-12T15:25:04.720Z",
+      "expiresAt": "2026-12-14T03:25:04.720Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0eee9416efcd",
+      "headline": "Tornado-Warned Storm Damages Trees, Power Lines in Grover, North Carolina",
+      "summary": "A tornado-warned supercell struck Grover, North Carolina around 4:45 p.m. on Dec. 10, snapping trees and power lines over several blocks and cutting power to over 1,000 Duke Energy customers in Cleveland County. Tornado warnings also covered counties in North and South Carolina; NWS survey teams deployed Dec. 11 to confirm a touchdown, with no injuries reported.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 35.17,
+      "lon": -81.46,
+      "locationName": "Grover, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
+      "sources": [
+        {
+          "url": "https://www.wbtv.com/2026/12/11/no-injuries-powerful-tornado-warned-storm-races-through-cleveland-county/",
+          "domain": "wbtv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wlos.com/news/local/grover-tornado-sighting-north-carolina-weather-storm-hail-outages-power-cleveland-county-thunderstorm",
+          "domain": "wlos.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wsoctv.com/news/local/residents-describe-frightening-storm-that-battered-cleveland-county/6PKXYNP4BJB53K2735HZETZK3Y/",
+          "domain": "wsoctv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
       "firstSeen": "2026-12-11T15:25:46.532Z",
       "lastUpdated": "2026-12-11T15:25:46.532Z",
       "expiresAt": "2026-12-13T03:25:46.532Z",
@@ -5251,252 +5971,6 @@
       "isBreaking": false
     },
     {
-      "id": "0eee9416efcd",
-      "headline": "Tornado-Warned Storm Damages Trees, Power Lines in Grover, North Carolina",
-      "summary": "A tornado-warned supercell struck Grover, North Carolina around 4:45 p.m. on Dec. 10, snapping trees and power lines over several blocks and cutting power to over 1,000 Duke Energy customers in Cleveland County. Tornado warnings also covered counties in North and South Carolina; NWS survey teams deployed Dec. 11 to confirm a touchdown, with no injuries reported.",
-      "category": "climate",
-      "severity": 2,
-      "lat": 35.17,
-      "lon": -81.46,
-      "locationName": "Grover, North Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NC",
-      "sources": [
-        {
-          "url": "https://www.wbtv.com/2026/12/11/no-injuries-powerful-tornado-warned-storm-races-through-cleveland-county/",
-          "domain": "wbtv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wlos.com/news/local/grover-tornado-sighting-north-carolina-weather-storm-hail-outages-power-cleveland-county-thunderstorm",
-          "domain": "wlos.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wsoctv.com/news/local/residents-describe-frightening-storm-that-battered-cleveland-county/6PKXYNP4BJB53K2735HZETZK3Y/",
-          "domain": "wsoctv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8cd43a0ade1f",
-      "headline": "Manufactured-Home Residents Rally at South Carolina State House Over Rising Lot Rents",
-      "summary": "Manufactured-home residents from South Carolina and Michigan rallied at the State House on Dec. 10, urging the SC Retirement System Investment Commission to reconsider roughly $1.3 billion in pension-fund investments with Carlyle Group and Brookfield Asset Management. They say the firms' acquisitions of mobile-home communities triggered steep lot-rent increases.",
-      "category": "society",
-      "severity": 2,
-      "lat": 34.0007,
-      "lon": -81.0348,
-      "locationName": "Columbia, South Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-SC",
-      "sources": [
-        {
-          "url": "https://www.wistv.com/2026/12/11/senior-mobile-home-residents-protest-poor-living-conditions-demand-accountability-private-equity-firms/",
-          "domain": "wistv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abcnews4.com/news/state/2026-12-10-manufactured-home-residents-urge-sc-pension-fund-to-reconsider-private-equity-investments-community-hoa-retirement-system-investment-commission",
-          "domain": "abcnews4.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wach.com/news/local/mobile-home-residents-rally-at-south-carolina-state-house-over-rising-lot-rent",
-          "domain": "wach.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2b1d7c37e4bd",
-      "headline": "Public Hearing Held on Power Plant for Planned OpenAI Data Center in Pike County, Ohio",
-      "summary": "The Ohio Power Siting Board held a public hearing the evening of Dec. 10 at Piketon High School on a proposed 1.77-gigawatt natural gas power plant needed to supply a planned 10-gigawatt OpenAI/SoftBank/SB Energy data center campus about 60 miles south of Columbus. A further expert-testimony hearing is scheduled for January.",
-      "category": "economy",
-      "severity": 2,
-      "lat": 38.9595,
-      "lon": -83.0046,
-      "locationName": "Piketon, Ohio, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OH",
-      "sources": [
-        {
-          "url": "https://www.fox19.com/2026/12/11/natural-gas-plants-massive-ohio-data-center-project-draw-support-criticism/",
-          "domain": "fox19.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://constructionreviewonline.com/ports-energy-center-ohio-proposes-gas-plant-to-support-worlds-largest-data-center-in-pike-county/",
-          "domain": "constructionreviewonline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.sciotopost.com/public-meetings-on-part-of-massive-data-center-planned-for-pike-county-tonight/",
-          "domain": "sciotopost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
-      "id": "181b997bc17b",
-      "headline": "$177 Million Hospital Tower Set to Open at University Hospital in Madison, Easing ER Pressure",
-      "summary": "UW Health announced its new six-story, $177 million C2 tower at University Hospital will open in phases starting Dec. 15, adding 30 emergency department treatment rooms, including the system's first dedicated psychiatric emergency wing. The tower also adds 54 inpatient rooms and 21 prep/recovery beds to relieve ER capacity strain.",
-      "category": "health",
-      "severity": 2,
-      "lat": 43.0731,
-      "lon": -89.4012,
-      "locationName": "Madison, Wisconsin, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WI",
-      "sources": [
-        {
-          "url": "https://www.wisbusiness.com/2026/university-hospital-177-million-expansion-opens-dec-15/",
-          "domain": "wisbusiness.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://civicmedia.us/news/2026/12/10/uw-health-completes-177-million-university-hospital-tower",
-          "domain": "civicmedia.us",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.beckershospitalreview.com/capital/uw-health-hospital-to-open-177m-tower/",
-          "domain": "beckershospitalreview.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
-      "id": "5ee515eb10dc",
-      "headline": "Avian Flu Suspected in Die-Off of About 90 Wild Birds at Grand Lake, Oklahoma",
-      "summary": "Oklahoma Department of Wildlife Conservation biologists say preliminary testing points to highly pathogenic avian influenza (H5N1) in the deaths of roughly 90 wild birds, mostly double-crested cormorants, plus Canada geese and American white pelicans, at Grand Lake in northeast Oklahoma. Confirmatory testing is pending; public risk is assessed as low.",
-      "category": "climate",
-      "severity": 2,
-      "lat": 36.595,
-      "lon": -94.774,
-      "locationName": "Grove, Oklahoma, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OK",
-      "sources": [
-        {
-          "url": "https://www.kosu.org/local-news/2026-12-11/avian-flu-likely-caused-deaths-of-90-wild-birds-in-northeast-oklahoma",
-          "domain": "kosu.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://kfor.com/news/test-detects-bird-flu-at-grand-lake/",
-          "domain": "kfor.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.fourstateshomepage.com/news/local/wildlife-officials-suspect-bird-flu-in-grand-lake-sightings/",
-          "domain": "fourstateshomepage.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2c6da2ab6770",
-      "headline": "Culvert Failure Buckles US Highway 20 Near Burnt Woods, Severing Main Oregon Coast-to-Corvallis Route",
-      "summary": "A culvert beneath US Highway 20 near Burnt Woods failed the night of Dec. 10, causing the roadway to buckle and forcing closure of the highway in both directions with no reopening estimate as of Dec. 11. ODOT established a detour via Oregon Highway 180.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 44.619,
-      "lon": -123.618,
-      "locationName": "Burnt Woods, Oregon, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OR",
-      "sources": [
-        {
-          "url": "https://www.kgw.com/article/traffic/incidents/highway-us-20-closed-west-of-philomath-after-roadway-buckles-newport-corvallis/283-b3e8fd7b-dbb3-49f4-be75-8063e042803f",
-          "domain": "kgw.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kptv.com/2026/12/11/partial-road-collapse-closes-hwy-20-west-philomath/",
-          "domain": "kptv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.klcc.org/news-briefs/2026-12-10/highway-20-closed-between-newport-and-corvallis-due-to-major-sinkhole",
-          "domain": "klcc.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-11T15:25:46.532Z",
-      "expiresAt": "2026-12-13T03:25:46.532Z",
-      "isBreaking": false
-    },
-    {
       "id": "23258cab4c8c",
       "headline": "Tropical Cyclone Yani Forms Near Tokelau",
       "summary": "A tropical low under cyclone watch over Tokelau strengthened into Category One Tropical Cyclone Yani. Tokelau issued a severe weather and strong wind advisory warning of flooding as the system moves toward Cook Islands waters.",
@@ -5681,13 +6155,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 129,
-    "carried": 64,
-    "updated": 23,
-    "expired": 39,
+    "multiSource": 138,
+    "carried": 123,
+    "updated": 1,
+    "expired": 5,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 9.04,
-    "budgetUsd": 12
+    "costUsd": 4.29,
+    "budgetUsd": 8
   }
 }
