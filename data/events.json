@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:05:38.127Z",
+  "generatedAt": "2026-12-16T15:25:45.050Z",
   "mode": "daily",
   "events": [
     {
@@ -435,6 +435,51 @@
       "isBreaking": false
     },
     {
+      "id": "ba4ab464bf52",
+      "headline": "Hochul Declares Emergency, Activates National Guard as Blizzard Hits New York; Shapiro Declares Parallel Emergency in Pennsylvania",
+      "summary": "Gov. Kathy Hochul declared a state of emergency across about 22 New York counties, including Long Island, NYC and the Lower Hudson Valley, ahead of a nor'easter forecast to bring 18-24 inches of snow, the first NYC blizzard warning since 2017. She activated 100 National Guard members and put 5,600 utility workers on standby. Gov. Josh Shapiro separately declared a disaster emergency in Pennsylvania, imposing PennDOT Tier 4 vehicle restrictions as the storm brought heavy rain, wind and snow there.",
+      "category": "disaster",
+      "severity": 4,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationName": "New York, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-declares-state-emergency-blizzard-set-hit-long-island-new-york-city-and-lower",
+          "domain": "ny.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/news/new-york-noreaster-gov-hochul-state-of-emergency/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://6abc.com/post/winter-storm-2026-pennsylvania-gov-josh-shapiro-signs-disaster-emergency-stay-off-roads-can/18457539/",
+          "domain": "6abc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-signs-proclamation-of-disaster-emergency",
+          "domain": "pa.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 78,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-20T15:25:45.050Z",
+      "isBreaking": false
+    },
+    {
       "id": "56f17dd8daca",
       "headline": "Myanmar Junta Airstrikes Kill Dozens More Civilians in Rakhine and Magway",
       "summary": "Myanmar military airstrikes killed 43 civilians, including infants, and injured 74 across Rakhine State over two weeks ending Dec 6, according to Arakan Army figures, while a separate strike near a school in Sinbaungwe, Magway Region, killed 12 children. Broader November-December junta airstrikes reportedly killed over 70 people nationwide; UNICEF has called for greater child protection.",
@@ -695,88 +740,6 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-14T06:08:48.473Z",
       "expiresAt": "2026-12-18T06:08:48.473Z",
-      "isBreaking": false
-    },
-    {
-      "id": "5264db0d38e0",
-      "headline": "Gunman in Body Armor Kills Volunteer in Attack at Milwaukee Islamic Center",
-      "summary": "On Dec. 11, 2026 around 1:15 p.m., 19-year-old Kaiden Fitterer, wearing ballistic body armor marked with a swastika, opened fire outside the Islamic Da'wa Center in Milwaukee, killing a 21-year-old volunteer and wounding at least one other person before a bystander fatally shot him. The attack was apparently livestreamed; police say it appears to be a targeted attack on the Muslim community, and the FBI is assisting.",
-      "category": "society",
-      "severity": 4,
-      "lat": 43.0749,
-      "lon": -87.9423,
-      "locationName": "Milwaukee, Wisconsin, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WI",
-      "sources": [
-        {
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-          "domain": "npr.org",
-          "reliability": 87,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims",
-          "domain": "wpr.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 69,
-      "firstSeen": "2026-12-12T15:25:04.720Z",
-      "lastUpdated": "2026-12-12T15:25:04.720Z",
-      "expiresAt": "2026-12-16T15:25:04.720Z",
-      "isBreaking": false
-    },
-    {
-      "id": "005e1fd6b9e8",
-      "headline": "Car Bombing Kills Ukrainian Brigadier General Serhiy Sirchenko in Kyiv",
-      "summary": "A car bomb on Velyka Zhytomyrska Street in Kyiv killed Brig. Gen. Serhiy Sirchenko along with Lt. Col. Bohdan Kalynyuk and Maj. Viktor Romanyuk. Ukraine is calling it a terrorist attack and the first targeted killing of a senior officer during the war.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "locationName": "Kyiv, Ukraine",
-      "countryCode": "UA",
-      "sources": [
-        {
-          "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
-          "domain": "themoscowtimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.washingtontimes.com/news/2026/dec/11/kyiv-car-bomb-kills-senior-ukrainian-commander-attack-russia-says/",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-12-12T06:14:33.925Z",
-      "lastUpdated": "2026-12-12T06:14:33.925Z",
-      "expiresAt": "2026-12-16T06:14:33.925Z",
       "isBreaking": false
     },
     {
@@ -1792,50 +1755,6 @@
       "isBreaking": false
     },
     {
-      "id": "3c7e18edba00",
-      "headline": "Zelensky and UK's Burnham Confront Russia Over Ukraine Ahead of Miami G20",
-      "summary": "The UN Security Council held a Ukraine briefing on Dec 14 requested by Kyiv and several allies, citing over 1,500 Russian strikes on energy infrastructure since September. Zelensky criticized Trump for inviting Russia's Lavrov and Putin (by video) to the Miami G20 while excluding Ukraine; UK PM Andy Burnham said he would confront Putin directly over the war and present casualty intelligence.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 40.7489,
-      "lon": -73.968,
-      "locationName": "New York, United States",
-      "countryCode": "US",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://press.un.org/en/2026/sc16517.doc.htm",
-          "domain": "un.org",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.itv.com/news/2026-12-14/andy-burnham-prepared-for-putin-confrontation-at-g20",
-          "domain": "itv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 78,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
-      "isBreaking": false
-    },
-    {
       "id": "250eaaa977fa",
       "headline": "33 Gazans Killed in First 100 Hours Under Israel's New PM Eisenkot",
       "summary": "Israeli strikes killed 33 Palestinians and wounded 88 in Gaza during the first 100 hours of Naftali Bennett-successor Gadi Eisenkot's premiership, as his security cabinet weighed Iran policy. Hardline coalition partners Likud and Ben Gvir criticized the new government's approach.",
@@ -2081,39 +2000,49 @@
       "isBreaking": false
     },
     {
-      "id": "b149511ecffb",
-      "headline": "Twin Drone Attacks Kill 6 Colombian Soldiers Near Venezuela Border",
-      "summary": "Two explosive-drone attacks struck Colombian army units in Ábrego, Norte de Santander, on Dec 13, killing 6 soldiers and wounding 9 others. No group claimed responsibility, though officials suspect ELN or FARC-dissident factions. President de la Espriella vowed a forceful response.",
-      "category": "conflict",
+      "id": "2dbcc15482e9",
+      "headline": "California Supreme Court Indicates Newsom Is One Vote Short on Mass Death-Row Commutation Plan",
+      "summary": "Following a Dec. 15, 2026 hearing, Chief Justice Patricia Guerrero indicated the California Supreme Court was one vote short, 3-2 with one justice recused, of the four votes needed to approve Gov. Gavin Newsom's request to commute sentences for death-row inmates with multiple felony convictions. Newsom could still commute roughly 166 single-felony cases regardless; Guerrero set a Friday deadline for further filings.",
+      "category": "politics",
       "severity": 3,
-      "lat": 8.0833,
-      "lon": -73.2167,
-      "locationName": "Ábrego, Norte de Santander, Colombia",
-      "countryCode": "CO",
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
       "sources": [
         {
-          "url": "https://www.france24.com/en/live-news/20261213-six-soldiers-killed-in-drone-attack-in-colombia-army",
-          "domain": "france24.com",
-          "reliability": 84,
+          "url": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807",
+          "domain": "abcnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-13/separate-drone-attacks-in-colombia-kill-6-soldiers-and-wound-9-others",
+          "url": "https://www.usnews.com/news/us/articles/2026-12-14/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences",
           "domain": "usnews.com",
           "reliability": 75,
           "bias": "center"
+        },
+        {
+          "url": "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row",
+          "domain": "kqed.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wtop.com/national/2026/12/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
       "trustScore": 72,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -2182,43 +2111,6 @@
       "isBreaking": false
     },
     {
-      "id": "b56548eada40",
-      "headline": "China Intensifies Military Activity Around Taiwan Amid 'Reunification' Rhetoric",
-      "summary": "Taiwan's defense ministry recorded 23 PLA aircraft sorties and 9 PLAN vessels on Dec 5, with 18 aircraft crossing the median line, part of a seven-day stretch with up to 78 total sorties. After Taiwan's ruling DPP won five cities and counties from the KMT in local elections, Beijing's Taiwan Affairs Office director told a visiting KMT delegation that the trend toward 'reunification' 'cannot be stopped.'",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 25.033,
-      "lon": 121.5654,
-      "locationName": "Taipei, Taiwan",
-      "countryCode": "TW",
-      "sources": [
-        {
-          "url": "https://www.mnd.gov.tw/en/news/pressrelease/85545/436",
-          "domain": "mnd.gov.tw",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.taiwannews.com.tw/news/6485049",
-          "domain": "taiwannews.com.tw",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868698",
-          "domain": "taipeitimes.com",
-          "reliability": 72,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 67,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
-      "isBreaking": false
-    },
-    {
       "id": "09b5acad00b9",
       "headline": "IMF Releases $900 Million for Argentina as US Renews $20 Billion Currency Swap",
       "summary": "The IMF completed its third review of Argentina's Extended Fund Facility, unlocking about $900 million in funding. The US Treasury separately confirmed it renewed a $20 billion currency swap line for Argentina through the October 2027 election.",
@@ -2246,66 +2138,6 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
-      "isBreaking": false
-    },
-    {
-      "id": "93ee70e7a374",
-      "headline": "BP Strikes $3.6 Billion North Sea Exit Deal With Serica Energy",
-      "summary": "BP announced a $3.6 billion deal to sell North Sea oil and gas assets to Serica Energy, marking a further step in BP's retreat from the aging basin. The deal, announced December 14, brings BP's North Sea production closer to an end.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 59,
-      "lon": 1.5,
-      "locationName": "North Sea, United Kingdom",
-      "countryCode": "GB",
-      "sources": [
-        {
-          "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-15T06:03:32.949Z",
-      "lastUpdated": "2026-12-15T06:03:32.949Z",
-      "expiresAt": "2026-12-17T06:03:32.949Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8bf5d0922495",
-      "headline": "Poland Repeatedly Intercepts Russian Reconnaissance Aircraft Over Baltic Sea",
-      "summary": "Polish Air Force jets intercepted a Russian Il-20 reconnaissance aircraft flying without a transponder or flight plan over international Baltic waters at least four times between Dec 1-6. None entered Polish airspace, but officials say the flights pose a collision risk; Poland recorded 12 such interceptions in 2026, compared with three each in the prior two years.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 54.58,
-      "lon": 16.86,
-      "locationName": "Baltic Sea near Ustka, Poland",
-      "countryCode": "PL",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/06/poland-intercepts-Russian-reconnaissance-plane-over-Baltic/2521796595241/",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
       "isBreaking": false
     },
     {
@@ -2454,6 +2286,36 @@
       "isBreaking": false
     },
     {
+      "id": "93ee70e7a374",
+      "headline": "BP Strikes $3.6 Billion North Sea Exit Deal With Serica Energy",
+      "summary": "BP announced a $3.6 billion deal to sell North Sea oil and gas assets to Serica Energy, marking a further step in BP's retreat from the aging basin. The deal, announced December 14, brings BP's North Sea production closer to an end.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 59,
+      "lon": 1.5,
+      "locationName": "North Sea, United Kingdom",
+      "countryCode": "GB",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/14/BP-deal-brings-North-Sea-closer/9011797239836",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-12-15T06:03:32.949Z",
+      "lastUpdated": "2026-12-15T06:03:32.949Z",
+      "expiresAt": "2026-12-17T06:03:32.949Z",
+      "isBreaking": false
+    },
+    {
       "id": "7ce90383e010",
       "headline": "Zelensky Says He's Ready to Step Down to Help End War With Russia",
       "summary": "President Volodymyr Zelensky said in an interview he is willing to step aside and forgo re-election if it would help end Russia's war on Ukraine, as peace negotiations continue.",
@@ -2481,6 +2343,53 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
+      "isBreaking": false
+    },
+    {
+      "id": "94f05bd3fd91",
+      "headline": "Arkansas Supreme Court Confirms 82 Bar Exam Scores Improperly Altered; Licenses to Be Suspended",
+      "summary": "The Arkansas Supreme Court confirmed that a former Office of Professional Programs director altered bar exam scores for 82 examinees between 2020 and 2025, moving some from failing to passing. The former director faces 65 counts of tampering with public records, and affected attorneys' licenses are to be suspended effective Jan. 15, 2027 unless they appeal or retake the exam.",
+      "category": "society",
+      "severity": 3,
+      "lat": 34.7465,
+      "lon": -92.2896,
+      "locationName": "Little Rock, Arkansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AR",
+      "sources": [
+        {
+          "url": "https://www.kark.com/news/arkansas-courts/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-changed-to-passing/",
+          "domain": "kark.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thehill.com/homenews/state-watch/6264121-arkansas-bar-exam-scandal-supreme-court/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        },
+        {
+          "url": "https://katv.com/news/local/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-raised-to-passing",
+          "domain": "katv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://arkansasadvocate.com/2026/12/09/arkansas-explained-whats-happening-with-the-state-bar-exam-scandal/",
+          "domain": "arkansasadvocate.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -2551,40 +2460,42 @@
       "isBreaking": false
     },
     {
-      "id": "18c2306a9743",
-      "headline": "Gunmen Kidnap 25 Students, Kill Teacher in Kogi State, Nigeria",
-      "summary": "Armed gunmen attacked a secondary school in Ogga, Kogi State, on the night of Dec 8-9, abducting 25 students and killing teacher Seun Abraham, though some of the roughly 85 students present escaped. A joint police, DSS, army and navy operation has been launched; no group has claimed responsibility.",
-      "category": "society",
+      "id": "09359cdd97c7",
+      "headline": "Trump Administration Halts FEMA Disaster Payments to Minnesota Amid Grant Lawsuit",
+      "summary": "FEMA's regional director said disaster payments to Minnesota were halted 'effective immediately,' days after OMB Director Vought called the state 'grossly mismanaged.' Minnesota is among 25 states and D.C. suing FEMA and DHS, and a federal judge issued a Dec 14 order vacating immigration- and election-related conditions on FY2026 emergency management grants.",
+      "category": "politics",
       "severity": 3,
-      "lat": 7.95,
-      "lon": 5.77,
-      "locationName": "Ogga, Kogi State, Nigeria",
-      "countryCode": "NG",
+      "lat": 44.9537,
+      "lon": -93.09,
+      "locationName": "St. Paul, Minnesota, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MN",
       "sources": [
         {
-          "url": "https://www.washingtonpost.com/world/2026/12/09/gunmen-kidnap-students-kogi-nigeria/fbef9af6-f40e-11f1-86fa-1c77a3d526b5_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say/",
-          "domain": "thehill.com",
-          "reliability": 76,
+          "url": "https://www.cbsnews.com/minnesota/news/trump-administration-halts-all-minnesota-fema-disaster-payments/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://dailytrust.com/teacher-killed-25-students-abducted-in-kogi-school-attack-police/",
-          "domain": "dailytrust.com",
+          "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/",
+          "domain": "washingtontimes.com",
+          "reliability": 58,
+          "bias": "right"
+        },
+        {
+          "url": "https://www.ksbw.com/article/judge-orders-dhs-fema-to-drop-grant-immigration-conditions/74702812",
+          "domain": "ksbw.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 59,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
+      "trustScore": 56,
+      "firstSeen": "2026-12-15T15:25:22.114Z",
+      "lastUpdated": "2026-12-15T15:25:22.114Z",
+      "expiresAt": "2026-12-17T15:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -2652,83 +2563,6 @@
       "firstSeen": "2026-12-15T06:03:32.949Z",
       "lastUpdated": "2026-12-15T06:03:32.949Z",
       "expiresAt": "2026-12-17T06:03:32.949Z",
-      "isBreaking": false
-    },
-    {
-      "id": "09359cdd97c7",
-      "headline": "Trump Administration Halts FEMA Disaster Payments to Minnesota Amid Grant Lawsuit",
-      "summary": "FEMA's regional director said disaster payments to Minnesota were halted 'effective immediately,' days after OMB Director Vought called the state 'grossly mismanaged.' Minnesota is among 25 states and D.C. suing FEMA and DHS, and a federal judge issued a Dec 14 order vacating immigration- and election-related conditions on FY2026 emergency management grants.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 44.9537,
-      "lon": -93.09,
-      "locationName": "St. Paul, Minnesota, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MN",
-      "sources": [
-        {
-          "url": "https://www.cbsnews.com/minnesota/news/trump-administration-halts-all-minnesota-fema-disaster-payments/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
-        },
-        {
-          "url": "https://www.ksbw.com/article/judge-orders-dhs-fema-to-drop-grant-immigration-conditions/74702812",
-          "domain": "ksbw.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 56,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "7869fab94fb3",
-      "headline": "Pacific-Wide El Niño Drought Now Affects Over a Million People",
-      "summary": "A UN assessment on Dec 11 found El Niño-driven drought has exposed more than a million people across the Pacific to drought risk, including about 400,000 children. Fiji recorded its lowest rainfall in over a century in Ba, Nadi and Nabouwalu, affecting 114 schools, while Solomon Islands' capital Honiara faces its worst water crisis in decades, with rolling 48-hour cutoffs affecting 87 schools.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": -18.1416,
-      "lon": 178.4419,
-      "locationName": "Suva, Fiji",
-      "countryCode": "FJ",
-      "sources": [
-        {
-          "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062",
-          "domain": "abc.net.au",
-          "reliability": 86,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.climatecentre.org/18558/un-more-than-a-million-people-now-affected-by-pacific-drought-scientists-say-driven-by-el-nino/",
-          "domain": "climatecentre.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink",
-          "domain": "internazionale.it",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-13T06:06:03.562Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
       "isBreaking": false
     },
     {
@@ -2809,126 +2643,6 @@
       "firstSeen": "2026-12-15T15:25:22.114Z",
       "lastUpdated": "2026-12-15T15:25:22.114Z",
       "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "bae41ba87120",
-      "headline": "Bloomington, Indiana Mall Shooting Kills 19-Year-Old, Sparks IU Lockdown",
-      "summary": "A 19-year-old was shot and killed inside a Foot Locker store at College Mall in Bloomington, Indiana, during an apparent dispute Sunday afternoon, and the suspect fled the scene. Nearby Indiana University issued an active-shooter alert and lockdown, though police said there was no imminent threat off campus.",
-      "category": "society",
-      "severity": 3,
-      "lat": 39.1653,
-      "lon": -86.5264,
-      "locationName": "Bloomington, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.wrtv.com/news/crime/19-year-old-shot-and-killed-inside-foot-locker-store-at-college-mall-in-bloomington-suspect-flees/",
-          "domain": "wrtv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.washingtonpost.com/national/2026/12/13/bloomington-indiana-active-shooter-mall/252defc0-f749-11f1-bec4-04625276562d_story.html",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://fox59.com/news/police-investigating-an-active-shooter-at-college-mall-near-indiana-university/",
-          "domain": "fox59.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
-      "isBreaking": false
-    },
-    {
-      "id": "cafdc9360008",
-      "headline": "Nevada Declares Emergency After Partial Collapse of I-80's Carlin Tunnel",
-      "summary": "A 14-plus vehicle crash and major fire caused a partial structural collapse of the Carlin Tunnel on I-80 in Elko County, Nevada, closing the interstate in both directions. Gov. Joe Lombardo signed a 45-day state-of-emergency declaration, and an emergency shelter has been opened.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 40.7219,
-      "lon": -116.1094,
-      "locationName": "Carlin, Nevada, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NV",
-      "sources": [
-        {
-          "url": "https://www.gov.nv.gov/press-releases/governor-lombardo-declares-state-of-emergency-in-elko-county-following-partial-collapse-of-carlin-tunnel/",
-          "domain": "nv.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.reviewjournal.com/local/local-nevada/lombardo-declares-emergency-after-fiery-14-vehicle-crash-in-tunnel-closes-i-80-3926307/",
-          "domain": "reviewjournal.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kolotv.com/2026/12/12/governor-declares-emergency-after-partial-collapse-carlin-tunnel/",
-          "domain": "kolotv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
-      "isBreaking": false
-    },
-    {
-      "id": "34902c47d663",
-      "headline": "Santa Ana Winds Trigger Red Flag Warnings and Power Shutoffs Across California",
-      "summary": "Strong, dry Santa Ana winds with gusts of 45-65 mph triggered red flag fire warnings across Southern California over the weekend of Dec. 12-13, prompting Southern California Edison to weigh and implement public safety power shutoffs affecting tens of thousands of customers. PG&E separately warned of possible weekend shutoffs in parts of Northern California due to elevated wildfire risk.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "locationName": "Los Angeles, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/santa-ana-wind-event-red-fag-warning-southern-california-fire-danger/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://abc7.com/post/red-flag-warnings-take-effect-socal-strong-santa-ana-winds-raise-fire-concerns/19939252/",
-          "domain": "abc7.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/santa-ana-winds-southern-california/3982293/",
-          "domain": "nbclosangeles.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
       "isBreaking": false
     },
     {
@@ -3032,83 +2746,167 @@
       "isBreaking": false
     },
     {
-      "id": "18566d50fd5c",
-      "headline": "Portland Faces $110 Million Budget Gap; Economist Warns of Lasting Downturn",
-      "summary": "Portland, Oregon's updated general-fund forecast shows a roughly $110-111 million deficit, the city's second nine-figure budget gap in a row. City Economist Peter Hulseman said Multnomah County has lost about 21,000 jobs since early 2023 and warned the slump could become a lasting structural 'new normal.'",
-      "category": "economy",
+      "id": "1163ab14e56d",
+      "headline": "Six People Found Dead in Overnight House Fire Near Maine-New Hampshire Border",
+      "summary": "Six people died in a house fire reported around 1:30 a.m. on Dec. 15, 2026, at a residence on Flat Ground Road in Acton, Maine. The Maine State Fire Marshal's Office is investigating; the cause is undetermined and victims' identities are pending DNA confirmation. It is described as Maine's deadliest house fire since 2014.",
+      "category": "disaster",
       "severity": 3,
-      "lat": 45.5152,
-      "lon": -122.6784,
-      "locationName": "Portland, Oregon, USA",
+      "lat": 43.534,
+      "lon": -70.9242,
+      "locationName": "Acton, Maine, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-OR",
+      "subdivision": "US-ME",
       "sources": [
         {
-          "url": "https://www.koin.com/news/portland/unacceptable-city-of-portland-faces-111m-general-fund-gap-next-year/",
-          "domain": "koin.com",
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/maine-fire-six-people-unaccounted-for/",
+          "domain": "bostonglobe.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/portland-essentially-recession-could-become-003205671.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
+          "url": "https://www.wmur.com/article/acton-maine-fire-investigation/74712810",
+          "domain": "wmur.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://wisevoter.com/world/us/or/portland/2026/12/12/portland-economist-recession-since-2023-budget-shortfall",
-          "domain": "wisevoter.com",
+          "url": "https://www.wabi.tv/2026/12/15/maine-state-fire-marshals-office-investigating-fire-acton/",
+          "domain": "wabi.tv",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
       "isBreaking": false
     },
     {
-      "id": "3987e1c9d24f",
-      "headline": "Thousands Rally in Bellevue and Seattle Demanding Justice for Jacky Liang",
-      "summary": "At least 4,000 people gathered in Bellevue's Downtown Park on Dec. 12, with hundreds more at a separate rally in Seattle's Chinatown-International District, as part of nationwide 'National Jacky Liang Day' demonstrations against anti-Asian violence. The rallies followed the death of Jie Cai 'Jacky' Liang, a Chinese immigrant chef who died from injuries suffered in a New York City subway attack.",
-      "category": "society",
+      "id": "cf02180d612d",
+      "headline": "Supreme Court Tosses Out Lower-Court Finding That Alabama Map Discriminates Against Black Voters",
+      "summary": "The U.S. Supreme Court vacated a three-judge panel's ruling that Alabama's redrawn congressional map intentionally discriminates against Black voters under the Voting Rights Act and equal protection. Justice Ketanji Brown Jackson dissented. The case now returns to the lower courts for further proceedings.",
+      "category": "politics",
       "severity": 3,
-      "lat": 47.6101,
-      "lon": -122.2015,
-      "locationName": "Bellevue, Washington, USA",
+      "lat": 32.3792,
+      "lon": -86.3077,
+      "locationName": "Montgomery, Alabama, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AL",
+      "sources": [
+        {
+          "url": "https://wtop.com/us-politics/2026/12/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news4jax.com/news/politics/2026/12/16/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters/",
+          "domain": "news4jax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wpxi.com/news/politics/supreme-court-tosses/7Y5QHLD5BQ7DTA2LWSTW4BUP7U/",
+          "domain": "wpxi.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b4a3b70f344d",
+      "headline": "Deadly 13-Vehicle Pileup Hits Indianapolis Interstate Ramp During First Snow",
+      "summary": "At least two people were killed in a 13-vehicle pileup around 3:45am on a ramp linking northbound I-69 to westbound I-465 in Indianapolis during the city's first snowfall of the season. Dozens of other crashes were reported across the area.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 39.7684,
+      "lon": -86.1581,
+      "locationName": "Indianapolis, Indiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IN",
+      "sources": [
+        {
+          "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026",
+          "domain": "foxweather.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wthr.com/article/weather/weather-impact/rain-changes-to-snow-today-across-indiana-weather-impact-updates-indianapolis-indiana/531-d1cac3ca-0b39-4e63-a3ee-b62f0c95cb5d",
+          "domain": "wthr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://fox59.com/indiana-news/deadly-crash-under-investigation-on-indys-south-side/",
+          "domain": "fox59.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-15T15:25:22.114Z",
+      "lastUpdated": "2026-12-15T15:25:22.114Z",
+      "expiresAt": "2026-12-17T15:25:22.114Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8519446fdee9",
+      "headline": "Washington Gov. Ferguson Freezes Hiring and Pay Raises Amid Projected $4 Billion Shortfall",
+      "summary": "Gov. Bob Ferguson barred Washington state agencies from wage increases, new hires and contracts over $5,000, citing a projected $4 billion budget shortfall through fiscal 2028, though nonpartisan Senate staff estimate it closer to $1.5 billion. Potential cuts include closing psychiatric wards at state hospitals and the WSP Marysville crime lab.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 47.0379,
+      "lon": -122.9007,
+      "locationName": "Olympia, Washington, USA",
       "countryCode": "US",
       "scope": "us",
       "subdivision": "US-WA",
       "sources": [
         {
-          "url": "https://www.seattletimes.com/seattle-news/thousands-demand-justice-at-jacky-liang-rallies-in-bellevue-seattle/",
+          "url": "https://washingtonstatestandard.com/2026/12/10/heres-why-wa-has-one-budget-deficit-and-two-views-of-how-big-it-is/",
+          "domain": "washingtonstatestandard.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.seattletimes.com/seattle-news/politics/was-budget-crunch-could-mean-pain-for-public-services/",
           "domain": "seattletimes.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/thousands-gather-seattle-bellevue-death-062108945.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.fox13seattle.com/video/fmc-fo61vo82ebzxom51",
-          "domain": "fox13seattle.com",
+          "url": "https://www.kiro7.com/news/local/washington-governor-bars-state-agencies-wage-hikes-hiring/WI2TUYGFXZG6JLNNOVAEWTSCTU/",
+          "domain": "kiro7.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
+      "trustScore": 49,
+      "firstSeen": "2026-12-15T15:25:22.114Z",
+      "lastUpdated": "2026-12-15T15:25:22.114Z",
+      "expiresAt": "2026-12-17T15:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -3226,170 +3024,6 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
-      "isBreaking": false
-    },
-    {
-      "id": "b4a3b70f344d",
-      "headline": "Deadly 13-Vehicle Pileup Hits Indianapolis Interstate Ramp During First Snow",
-      "summary": "At least two people were killed in a 13-vehicle pileup around 3:45am on a ramp linking northbound I-69 to westbound I-465 in Indianapolis during the city's first snowfall of the season. Dozens of other crashes were reported across the area.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 39.7684,
-      "lon": -86.1581,
-      "locationName": "Indianapolis, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026",
-          "domain": "foxweather.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wthr.com/article/weather/weather-impact/rain-changes-to-snow-today-across-indiana-weather-impact-updates-indianapolis-indiana/531-d1cac3ca-0b39-4e63-a3ee-b62f0c95cb5d",
-          "domain": "wthr.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://fox59.com/indiana-news/deadly-crash-under-investigation-on-indys-south-side/",
-          "domain": "fox59.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8519446fdee9",
-      "headline": "Washington Gov. Ferguson Freezes Hiring and Pay Raises Amid Projected $4 Billion Shortfall",
-      "summary": "Gov. Bob Ferguson barred Washington state agencies from wage increases, new hires and contracts over $5,000, citing a projected $4 billion budget shortfall through fiscal 2028, though nonpartisan Senate staff estimate it closer to $1.5 billion. Potential cuts include closing psychiatric wards at state hospitals and the WSP Marysville crime lab.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 47.0379,
-      "lon": -122.9007,
-      "locationName": "Olympia, Washington, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WA",
-      "sources": [
-        {
-          "url": "https://washingtonstatestandard.com/2026/12/10/heres-why-wa-has-one-budget-deficit-and-two-views-of-how-big-it-is/",
-          "domain": "washingtonstatestandard.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.seattletimes.com/seattle-news/politics/was-budget-crunch-could-mean-pain-for-public-services/",
-          "domain": "seattletimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kiro7.com/news/local/washington-governor-bars-state-agencies-wage-hikes-hiring/WI2TUYGFXZG6JLNNOVAEWTSCTU/",
-          "domain": "kiro7.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "3f70a7f9e08e",
-      "headline": "Florida Telemedicine Owner Convicted in $784 Million Medicare Fraud Scheme",
-      "summary": "A federal jury in New Jersey convicted Creaghan Harry on all seven counts for running a telemedicine scheme that used foreign call centers to push unneeded orthotic braces on Medicare beneficiaries. Medicare paid out more than $247 million of the $784 million billed in the scheme, according to prosecutors.",
-      "category": "society",
-      "severity": 3,
-      "lat": 40.7357,
-      "lon": -74.1724,
-      "locationName": "Newark, New Jersey, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NJ",
-      "sources": [
-        {
-          "url": "https://newjersey.news12.com/2026/12/12/new-jersey-jury-convicts-florida-man-for-role-in-784m-medicare-fraud-scheme/5sT3FrycXW2iVpj4o8U74V",
-          "domain": "news12.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.law360.com/governmentcontracts/articles/2566074",
-          "domain": "law360.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://dailyvoice.com/article/ferrari-yacht-784m-medicare-fraud-nj-jury-convicts-telemedicine-company-owner/",
-          "domain": "dailyvoice.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4d82c479e03e",
-      "headline": "Missouri Rejects Federal Grace Period for New Medicaid Work Requirements",
-      "summary": "Missouri's Department of Social Services declined a six-month federal grace period before terminating Medicaid coverage for people who fail to meet new work requirements taking effect Jan. 1, 2027, citing a roughly $3 million reprogramming cost. An estimated 30,000 Missourians could lose coverage as a result.",
-      "category": "health",
-      "severity": 3,
-      "lat": 38.5767,
-      "lon": -92.1735,
-      "locationName": "Jefferson City, Missouri, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MO",
-      "sources": [
-        {
-          "url": "https://www.kbia.org/missouri-news/2026-12-11/missouri-turns-down-grace-period-for-medicaid-work-requirements",
-          "domain": "kbia.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.newstribune.com/news/2026/dec/14/missouri-turns-down-grace-period-for-medicaid/",
-          "domain": "newstribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://missouriindependent.com/2026/12/02/missouri-details-medicaid-work-requirements-as-decision-on-grace-period-nears/",
-          "domain": "missouriindependent.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
       "isBreaking": false
     },
     {
@@ -3548,72 +3182,6 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4c2e7b0e52a4",
-      "headline": "Suspected Boko Haram Attack Kills 14, Abducts Child in Adamawa State, Nigeria",
-      "summary": "Suspected Boko Haram militants attacked the Mbalwaha community in Adamawa State on the night of Dec 8, killing 14 people and abducting a 9-year-old girl. The attackers burned 40-50 houses, a church and food stores, forcing residents to flee into the bush and a nearby school.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 10.3,
-      "lon": 13,
-      "locationName": "Mbalwaha, Adamawa State, Nigeria",
-      "countryCode": "NG",
-      "sources": [
-        {
-          "url": "https://dailytrust.com/boko-haram-kills-14-in-adamawa/",
-          "domain": "dailytrust.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://21stcenturychronicle.com/boko-haram-kills-14-kidnaps-six-burns-50-houses-in-adamawa/",
-          "domain": "21stcenturychronicle.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-14T06:08:48.473Z",
-      "lastUpdated": "2026-12-14T06:08:48.473Z",
-      "expiresAt": "2026-12-16T06:08:48.473Z",
-      "isBreaking": false
-    },
-    {
-      "id": "d3557b259bcc",
-      "headline": "UPMC Plans Over $1 Billion in Cuts Across 40-Plus Hospitals in Four States",
-      "summary": "UPMC is planning more than $1 billion in cuts across its 40-plus hospital network in Pennsylvania, Ohio, New York and Maryland amid Medicaid budget pressure. UPMC Children's Hospital of Pittsburgh faces a $90-110 million cut including roughly 30 fewer pediatricians, and Montefiore Hospital is closing its inpatient rehabilitation unit.",
-      "category": "health",
-      "severity": 3,
-      "lat": 40.4406,
-      "lon": -79.9959,
-      "locationName": "Pittsburgh, Pennsylvania, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-PA",
-      "sources": [
-        {
-          "url": "https://www.wesanews.org/health-science-tech/2026-12-11/upmc-close-rehabilitation-services-montefiore-hospital",
-          "domain": "wesanews.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.publicsource.org/upmc-childrens-hospital-budget-cuts/",
-          "domain": "publicsource.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-14T15:25:31.048Z",
-      "expiresAt": "2026-12-16T15:25:31.048Z",
       "isBreaking": false
     },
     {
@@ -3806,6 +3374,44 @@
       "isBreaking": false
     },
     {
+      "id": "ad51b585367f",
+      "headline": "Two Planes Clip Tails on JFK Airport Taxiway, Three Injured",
+      "summary": "An El Al Boeing 787 struck the tail of a Delta-operated Endeavor Air CRJ-900 during pushback at JFK's Terminal 4 around 12:10am on Dec 15, 2026. Three people sustained minor injuries, and the FAA is investigating the taxiway collision.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 40.6413,
+      "lon": -73.7781,
+      "locationName": "Queens, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.usnews.com/news/us/articles/2026-12-15/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-cnn-reports",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/15/two-planes-collide-on-tarmac-at-jfk-airport-three-people-injured/",
+          "domain": "forbes.com",
+          "reliability": 68,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 70,
+      "firstSeen": "2026-12-15T15:25:22.114Z",
+      "lastUpdated": "2026-12-15T15:25:22.114Z",
+      "expiresAt": "2026-12-17T03:25:22.114Z",
+      "isBreaking": false
+    },
+    {
       "id": "bbc5463456a0",
       "headline": "ASEAN Postpones Special Meeting on Thailand-Cambodia Border Dispute to December 22",
       "summary": "A planned ASEAN Special Foreign Ministers' Meeting addressing the Thailand-Cambodia border standoff has been postponed to December 22. Border checkpoints between the two countries remain shut as bilateral talks continue.",
@@ -3864,44 +3470,6 @@
       "isBreaking": false
     },
     {
-      "id": "ad51b585367f",
-      "headline": "Two Planes Clip Tails on JFK Airport Taxiway, Three Injured",
-      "summary": "An El Al Boeing 787 struck the tail of a Delta-operated Endeavor Air CRJ-900 during pushback at JFK's Terminal 4 around 12:10am on Dec 15, 2026. Three people sustained minor injuries, and the FAA is investigating the taxiway collision.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 40.6413,
-      "lon": -73.7781,
-      "locationName": "Queens, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.usnews.com/news/us/articles/2026-12-15/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-cnn-reports",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/15/two-planes-collide-on-tarmac-at-jfk-airport-three-people-injured/",
-          "domain": "forbes.com",
-          "reliability": 68,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 70,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T03:25:22.114Z",
-      "isBreaking": false
-    },
-    {
       "id": "23258cab4c8c",
       "headline": "Cyclone Yani Batters Cook Islands' Pukapuka Atoll, No Injuries Reported",
       "summary": "Severe Tropical Cyclone Yani, a Category 3 storm, passed over Pukapuka atoll in the Cook Islands on December 14-15 under a state of emergency. No injuries were reported, though roofing and structural damage occurred across the remote atoll.",
@@ -3951,6 +3519,84 @@
       "firstSeen": "2026-12-12T06:14:33.925Z",
       "lastUpdated": "2026-12-15T06:03:32.949Z",
       "expiresAt": "2026-12-16T18:03:32.949Z",
+      "isBreaking": false
+    },
+    {
+      "id": "bfbde1c7156e",
+      "headline": "Broward School Board Votes to Close Nine Schools for 2027-28, Pauses Further Closures",
+      "summary": "The Broward County, Florida school board voted 5-4 on Dec. 15, 2026 to close nine under-enrolled schools for the 2027-28 year, citing a more than 10,000-student enrollment drop and over 61,000 empty seats district-wide. A judge separately blocked closure of Lloyd Estates Elementary, and the board paused further closures for a year.",
+      "category": "society",
+      "severity": 2,
+      "lat": 26.1224,
+      "lon": -80.1373,
+      "locationName": "Fort Lauderdale, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
+      "sources": [
+        {
+          "url": "https://www.wlrn.org/education/2026-12-15/broward-county-school-board-votes-to-close-9-schools-but-pauses-more-closures-for-a-year",
+          "domain": "wlrn.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/local/fort-lauderdale/2026/12/16/broward-school-closures-2027-list-enrollment-decline",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cbsnews.com/miami/news/broward-county-school-closures-vote-december-2026/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5f5668d05729",
+      "headline": "Entire Howe, Oklahoma Police Department Resigns Over Tasing of 70-Year-Old Driver",
+      "summary": "All four members of the Howe, Oklahoma police department, including the chief, resigned following backlash over bodycam footage showing an officer pepper-spraying and tasing a 70-year-old woman during a Dec 6 traffic stop. The Heavener Police Department and LeFlore County Sheriff's Office are now covering the town.",
+      "category": "society",
+      "severity": 2,
+      "lat": 34.9743,
+      "lon": -94.6372,
+      "locationName": "Howe, Oklahoma, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OK",
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://kfor.com/news/local/entire-howe-police-department-resigns-following-disturbing-traffic-stop-of-70-year-old-woman/",
+          "domain": "kfor.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-12-15T15:25:22.114Z",
+      "lastUpdated": "2026-12-15T15:25:22.114Z",
+      "expiresAt": "2026-12-17T03:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -4065,42 +3711,42 @@
       "isBreaking": false
     },
     {
-      "id": "5f5668d05729",
-      "headline": "Entire Howe, Oklahoma Police Department Resigns Over Tasing of 70-Year-Old Driver",
-      "summary": "All four members of the Howe, Oklahoma police department, including the chief, resigned following backlash over bodycam footage showing an officer pepper-spraying and tasing a 70-year-old woman during a Dec 6 traffic stop. The Heavener Police Department and LeFlore County Sheriff's Office are now covering the town.",
-      "category": "society",
+      "id": "f6ecd1f9cc3a",
+      "headline": "New Jersey Sues to Shut Down Raw Dog Food Maker Over Bacterial Contamination",
+      "summary": "New Jersey's attorney general and Department of Agriculture filed a complaint seeking to shut down RAAW Energy LLC, a raw-meat dog food maker in Howell/Adelphia, after samples tested positive for Campylobacter, Listeria, Salmonella and E. coli. Products were distributed to New York, New Jersey, Connecticut, Massachusetts and Pennsylvania, and more than 180 lots have already been recalled.",
+      "category": "health",
       "severity": 2,
-      "lat": 34.9743,
-      "lon": -94.6372,
-      "locationName": "Howe, Oklahoma, USA",
+      "lat": 40.1612,
+      "lon": -74.1935,
+      "locationName": "Howell Township, New Jersey, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-OK",
+      "subdivision": "US-NJ",
       "sources": [
         {
-          "url": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://kfor.com/news/local/entire-howe-police-department-resigns-following-disturbing-traffic-stop-of-70-year-old-woman/",
-          "domain": "kfor.com",
+          "url": "https://www.petfoodindustry.com/safety-quality/pet-food-safety/news/16581338/new-jersey-sues-raaw-energy-over-raw-pet-food-contamination",
+          "domain": "petfoodindustry.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
-          "domain": "thehill.com",
-          "reliability": 76,
+          "url": "https://www.njoag.gov/wp-content/uploads/2026/12/2026-1211_RAAW-Verified-Complaint.pdf",
+          "domain": "njoag.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/pet-food-sold-ny-nj-124104974.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         }
       ],
-      "trustScore": 67,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T03:25:22.114Z",
+      "trustScore": 65,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -4143,34 +3789,50 @@
       "isBreaking": false
     },
     {
-      "id": "39c0e5cfa56a",
-      "headline": "US Indicts 20 in Arizona-to-Mexico Gun Trafficking Ring",
-      "summary": "Federal prosecutors unsealed a 79-count indictment against 20 people accused of trafficking firearms from Arizona into Mexico, in an operation dubbed 'Belt-Fed Christmas.' The announcement was made in Phoenix on December 14 as part of a broader crackdown on cross-border arms smuggling.",
+      "id": "60cdf8658dde",
+      "headline": "Portland Public Schools Board Votes to Close Nine Elementary Schools by 2028",
+      "summary": "The Portland Public Schools board voted 4-3 in the early hours of Dec. 16, 2026, after a contentious meeting with protests, to close nine elementary schools: Beach, Buckman, Creston, Peninsula and Sabin will close in fall 2027, and Lewis, Marysville, Irvington and Woodmere will close in 2028. The board amended the superintendent's original 10-school plan to spare Rose City Park Elementary and its Vietnamese dual-language program, citing a decade-long enrollment decline.",
       "category": "society",
       "severity": 2,
-      "lat": 33.4484,
-      "lon": -112.074,
-      "locationName": "Phoenix, Arizona, United States",
+      "lat": 45.5152,
+      "lon": -122.6784,
+      "locationName": "Portland, Oregon, USA",
       "countryCode": "US",
-      "subdivision": "US-AZ",
+      "scope": "us",
+      "subdivision": "US-OR",
       "sources": [
         {
-          "url": "https://www.justice.gov/usao-az/pr/20-indicted-homeland-security-task-forces-operation-belt-fed-christmas-resulting",
-          "domain": "justice.gov",
-          "reliability": 85,
+          "url": "https://www.opb.org/article/2026/12/16/portland-school-board-narrowly-approves-plan-to-close-9-elementary-schools/",
+          "domain": "opb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/local/portland/2026/12/16/pps-elementary-school-closures-vote",
+          "domain": "axios.com",
+          "reliability": 80,
           "bias": "center"
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/feds-add-20-naughty-list-221929318.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
+          "url": "https://www.koin.com/news/portland/pps-public-schools-board-votes-close-9-elementary-schools/",
+          "domain": "koin.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://katu.com/news/local/portland-public-schools-board-approves-school-closures",
+          "domain": "katu.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 60,
-      "firstSeen": "2026-12-15T06:03:32.949Z",
-      "lastUpdated": "2026-12-15T06:03:32.949Z",
-      "expiresAt": "2026-12-16T18:03:32.949Z",
+      "trustScore": 61,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -4210,6 +3872,276 @@
       "firstSeen": "2026-12-15T15:25:22.114Z",
       "lastUpdated": "2026-12-15T15:25:22.114Z",
       "expiresAt": "2026-12-17T03:25:22.114Z",
+      "isBreaking": false
+    },
+    {
+      "id": "39c0e5cfa56a",
+      "headline": "US Indicts 20 in Arizona-to-Mexico Gun Trafficking Ring",
+      "summary": "Federal prosecutors unsealed a 79-count indictment against 20 people accused of trafficking firearms from Arizona into Mexico, in an operation dubbed 'Belt-Fed Christmas.' The announcement was made in Phoenix on December 14 as part of a broader crackdown on cross-border arms smuggling.",
+      "category": "society",
+      "severity": 2,
+      "lat": 33.4484,
+      "lon": -112.074,
+      "locationName": "Phoenix, Arizona, United States",
+      "countryCode": "US",
+      "subdivision": "US-AZ",
+      "sources": [
+        {
+          "url": "https://www.justice.gov/usao-az/pr/20-indicted-homeland-security-task-forces-operation-belt-fed-christmas-resulting",
+          "domain": "justice.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/feds-add-20-naughty-list-221929318.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-15T06:03:32.949Z",
+      "lastUpdated": "2026-12-15T06:03:32.949Z",
+      "expiresAt": "2026-12-16T18:03:32.949Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0a5c9d4117f1",
+      "headline": "Seattle Police Fatally Shoot 50-Year-Old Man During Felony-Warrant Arrest on Capitol Hill",
+      "summary": "Seattle police shot and killed a 50-year-old man on Dec. 15, 2026 at an apartment complex on Capitol Hill while attempting to arrest him on a felony warrant. An altercation preceded the shooting, and it remains unclear if the man was armed. The King County Independent Force Investigation Team is investigating; no officers were injured.",
+      "category": "society",
+      "severity": 2,
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "locationName": "Seattle, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.seattletimes.com/seattle-news/law-justice/seattle-police-reportedly-shoot-person-on-capitol-hill/",
+          "domain": "seattletimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://komonews.com/newsletter-daily/suspect-shot-by-police-in-capitol-hill-near-cal-anderson-park-interstate-5-i-5-shooting-ois-dead-investigation-response",
+          "domain": "komonews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fox13seattle.com/news/police-shoot-suspect-seattle-capitol-hill",
+          "domain": "fox13seattle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/seattle-officers-shoot-suspect-capitol-230240732.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 58,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "48e67aaefd8a",
+      "headline": "Criminal Cyberattack Cripples Shared Omaha-Douglas County IT Systems; FBI Investigating",
+      "summary": "A cyberattack disabled shared IT systems for the City of Omaha and Douglas County, Nebraska starting Dec. 13, 2026, cutting off phones, email and network access for roughly 70 government entities including the Omaha Police Department and Mayor's Office. The FBI, Nebraska State Patrol, Omaha Police and the Douglas County Sheriff are investigating it as a criminal act; 911 remains fully operational, but full restoration could take weeks.",
+      "category": "society",
+      "severity": 2,
+      "lat": 41.2565,
+      "lon": -95.9345,
+      "locationName": "Omaha, Nebraska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NE",
+      "sources": [
+        {
+          "url": "https://nebraskaexaminer.com/2026/12/15/omaha-computer-outage-deemed-criminal-officials-involve-state-patrol-and-fbi/",
+          "domain": "nebraskaexaminer.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wowt.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
+          "domain": "wowt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thereader.com/2026/12/15/fbi-investigating-cyberattack-on-omaha-douglas-county-it-systems/",
+          "domain": "thereader.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://nebraskapublicmedia.org/en/news/news-articles/fbi-investigating-cyberattack-on-omaha-douglas-county-it-systems/",
+          "domain": "nebraskapublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d71ba956dc90",
+      "headline": "Pritzker Signs Local Stadium Authority Act, Clearing Path for Bears Stadium in Illinois",
+      "summary": "Illinois Gov. JB Pritzker signed the Local Stadium Authority Act on Dec. 15, 2026, allowing Cook County municipalities with at least 70,000 residents to form local stadium authorities to pursue developments with pro teams such as the Chicago Bears, who would receive a property-tax exemption on the building. The Bears have until Jan. 19, 2027 to submit a stadium proposal to Chicago; nothing is finalized yet.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "locationName": "Chicago, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://capitolnewsillinois.com/news/pritzker-signs-stadium-authority-bill-clearing-path-for-bears-to-build-in-illinois/",
+          "domain": "capitolnewsillinois.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://chicago.suntimes.com/bears-stadium/2026/12/15/gov-jb-pritzker-chicago-bears-stadium-bill-signed-into-law",
+          "domain": "suntimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wgntv.com/news/illinois/gov-jb-pritzker-signs-local-stadium-authority-act-bipartisan-legislation-that-provides-framework-to-keep-bears-in-illinois/",
+          "domain": "wgntv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50790548/illinois-governor-signs-act-aimed-keep-bears-illinois",
+          "domain": "espn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8ef5adb93df0",
+      "headline": "Meta's Louisiana AI Data Center Construction Linked to Surge in Road Crashes Near Holly Ridge",
+      "summary": "Crashes on rural roads around Holly Ridge in Richland Parish, Louisiana, where Meta is building its $27 billion 'Hyperion' data center, rose from 8 in 2024 to at least 265 this year, according to sheriff's office records reviewed by journalists. More than 100 drivers have been cited for driving without a license amid surging construction and commuter traffic near an elementary school.",
+      "category": "society",
+      "severity": 2,
+      "lat": 32.6898,
+      "lon": -91.7387,
+      "locationName": "Holly Ridge, Louisiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-LA",
+      "sources": [
+        {
+          "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+          "domain": "wwno.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wbhm.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+          "domain": "wbhm.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://typeinvestigations.org/investigation/2026/12/15/meta-louisiana-data-center-speeding-rural-roads-danger-zone-records/",
+          "domain": "typeinvestigations.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wrkf.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+          "domain": "wrkf.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "01477df47f19",
+      "headline": "Search Suspended for Missing 82-Year-Old Woman After Landslide Buries Sequim Beach Park",
+      "summary": "An 82-year-old woman went missing near a county beach park in Sequim, Washington after walking her dog; her car and unattended dog were found, along with a dog toy near a large bluff landslide that grew about 30% over the following day. A search by boat, drone and K-9 was suspended for safety, and the park was closed due to continued bluff instability; no foul play is suspected.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 48.0818,
+      "lon": -123.1065,
+      "locationName": "Sequim, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.seattletimes.com/seattle-news/sequim-woman-82-missing-at-park-where-bluff-landslide-covered-beach/",
+          "domain": "seattletimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.sequimgazette.com/2026/12/15/updated-sequim-woman-still-missing-near-port-williams/",
+          "domain": "sequimgazette.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.king5.com/article/news/local/missing-womans-dog-leads-to-discovery-of-landslide-in-sequim/281-2ac991ae-568d-47de-896a-4833c76a4087",
+          "domain": "king5.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.peninsuladailynews.com/2026/12/15/search-underway-for-missing-woman-at-port-williams-beach/",
+          "domain": "peninsuladailynews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -4429,36 +4361,6 @@
       "isBreaking": false
     },
     {
-      "id": "5564a87ecd2e",
-      "headline": "Anti-Government Protesters in Jerusalem Target Arab Drivers; Police Make Arrests",
-      "summary": "Protesters opposing Israel's new government targeted Arab drivers in Jerusalem; police arrested three people and used water cannon to disperse crowds amid continuing political tension after PM Eisenkot's swearing-in.",
-      "category": "society",
-      "severity": 2,
-      "lat": 31.7683,
-      "lon": 35.2137,
-      "locationName": "Jerusalem, Israel",
-      "countryCode": "IL",
-      "sources": [
-        {
-          "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.jpost.com/israel-election-2026/2026-12-16/live-updates-918355",
-          "domain": "jpost.com",
-          "reliability": 72,
-          "bias": "center-right"
-        }
-      ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-16T06:05:38.127Z",
-      "lastUpdated": "2026-12-16T06:05:38.127Z",
-      "expiresAt": "2026-12-17T18:05:38.127Z",
-      "isBreaking": false
-    },
-    {
       "id": "f7ba6081ead5",
       "headline": "Chicago Mayor Names Angel Novalez as Next Police Superintendent",
       "summary": "Mayor Brandon Johnson selected CPD Chief Angel Novalez, a 26-year department veteran, as his pick for police superintendent over two other finalists. Novalez would become only the second Latino to lead the Chicago Police Department; the pick now goes to the City Council for confirmation.",
@@ -4499,6 +4401,36 @@
       "isBreaking": false
     },
     {
+      "id": "5564a87ecd2e",
+      "headline": "Anti-Government Protesters in Jerusalem Target Arab Drivers; Police Make Arrests",
+      "summary": "Protesters opposing Israel's new government targeted Arab drivers in Jerusalem; police arrested three people and used water cannon to disperse crowds amid continuing political tension after PM Eisenkot's swearing-in.",
+      "category": "society",
+      "severity": 2,
+      "lat": 31.7683,
+      "lon": 35.2137,
+      "locationName": "Jerusalem, Israel",
+      "countryCode": "IL",
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-16/live-updates-918355",
+          "domain": "jpost.com",
+          "reliability": 72,
+          "bias": "center-right"
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-16T06:05:38.127Z",
+      "lastUpdated": "2026-12-16T06:05:38.127Z",
+      "expiresAt": "2026-12-17T18:05:38.127Z",
+      "isBreaking": false
+    },
+    {
       "id": "beb4a42f2bc3",
       "headline": "Serbia Closes Candidate Registration for December 27 Presidential Election",
       "summary": "Candidate registration has closed for Serbia's December 27 presidential election, with three candidates qualifying: Srđan Saičić, Ivica Dačić, and Miodrag Karić. The vote comes amid ongoing political tension following months of student-led protests.",
@@ -4530,6 +4462,293 @@
       "isBreaking": false
     },
     {
+      "id": "97c70ef948f5",
+      "headline": "Former NYC Buildings Commissioner Eric Ulrich Convicted of Bribery in Mixed Verdict",
+      "summary": "A Manhattan Supreme Court justice found former NYC Buildings Commissioner Eric Ulrich guilty on Dec. 15, 2026 of two bribery counts totaling $4,300 and one count of filing a false financial disclosure, after a nearly two-month bench trial. He was acquitted of the top bribery charge, and co-defendant Michael Mazzio was cleared entirely. Sentencing is set for Feb. 23, 2027; Ulrich is the first member of former Mayor Eric Adams' inner circle convicted of corruption.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 40.7831,
+      "lon": -73.9712,
+      "locationName": "New York, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.cityandstateny.com/politics/2026/12/eric-ulrich-convicted-bribery-case/417799/",
+          "domain": "cityandstateny.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.amny.com/news/eric-ulrich-found-guilty-of-accepting-bribes-filing-false-finance-reports-in-split-verdict/",
+          "domain": "amny.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://queenseagle.com/all/2026/12/15/eric-ulrich-found-guilty-of-bribery",
+          "domain": "queenseagle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "58380af7d750",
+      "headline": "Connecticut Regulators Flag Ongoing Staffing, Safety Hazards at Teen Psychiatric Hospital",
+      "summary": "An outside monitoring report found Solnit South, UConn Health's teen psychiatric facility in Middletown, Connecticut, operating at roughly half capacity, 24 of 50 licensed beds, due to severe staffing shortages, with over 100 weekend shifts unfilled and staff mandated into double or triple shifts. UConn Health is targeting 35 beds by early 2027.",
+      "category": "health",
+      "severity": 2,
+      "lat": 41.5623,
+      "lon": -72.6506,
+      "locationName": "Middletown, Connecticut, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CT",
+      "sources": [
+        {
+          "url": "https://ctmirror.org/2026/12/14/ct-teen-psychiatric-facility-solnit-south-uconn-health/",
+          "domain": "ctmirror.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://hartfordbusiness.com/article/report-says-uconn-health-faces-persistent-staffing-safety-issues-at-middletown-teen-psychiatric-hospital/",
+          "domain": "hartfordbusiness.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.beckersbehavioralhealth.com/patient-safety/connecticut-youth-psych-hospital-runs-at-half-capacity-amid-staffing-crisis/",
+          "domain": "beckersbehavioralhealth.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "28546cbc40bb",
+      "headline": "Gov. Stein Declares Emergency for North Carolina's Outer Banks After Repeated Highway 12 Storm Damage",
+      "summary": "North Carolina Gov. Josh Stein declared a state of emergency on Dec. 14, 2026 for Dare and Hyde counties after a coastal storm caused major overwash and erosion damage to Highway 12 between the Marc Basnight Bridge and Rodanthe, and on Ocracoke Island, following earlier storms this fall. Ferry service was suspended in both counties, and the state is seeking federal aid while planning to relocate a highway segment near Pea Island.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 35.5996,
+      "lon": -75.4685,
+      "locationName": "Rodanthe, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
+      "sources": [
+        {
+          "url": "https://coastalreview.org/2026/12/governor-declares-another-state-of-emergency-for-nc-12/",
+          "domain": "coastalreview.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.witn.com/2026/12/14/gov-josh-stein-declares-state-emergency-hyde-dare-counties/",
+          "domain": "witn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.qcnews.com/news/u-s/north-carolina/state-of-emergency-declared-for-nc-12-after-repeated-coastal-storm-damage/",
+          "domain": "qcnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "159b9cbefa9a",
+      "headline": "Tennessee Woman Fired Over Charlie Kirk Social Media Posts Reaches $400,000 Settlement With State",
+      "summary": "Pam Owens, 79, reached a $400,000 settlement with Tennessee officials, announced Dec. 16, 2026, after being fired from the state Department of Commerce and Insurance over personal social-media posts about Charlie Kirk's assassination. The settlement includes $31,500 in back pay, $283,500 in damages and $85,000 in attorney's fees; the state admitted no wrongdoing. It is one of at least 49 similar lawsuits filed nationally.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 36.1627,
+      "lon": -86.7816,
+      "locationName": "Nashville, Tennessee, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TN",
+      "sources": [
+        {
+          "url": "https://www.seattletimes.com/nation-world/nation/a-tennessee-woman-fired-by-the-state-over-her-charlie-kirk-posts-reaches-a-400000-settlement/",
+          "domain": "seattletimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wtnh.com/news/ap-us-news/ap-a-tennessee-woman-fired-by-the-state-over-her-charlie-kirk-posts-reaches-a-400000-settlement/",
+          "domain": "wtnh.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news4jax.com/news/national/2026/12/16/a-tennessee-woman-fired-by-the-state-over-her-charlie-kirk-posts-reaches-a-400000-settlement/",
+          "domain": "news4jax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "783e445b14de",
+      "headline": "Nearly 800 Michigan Auto-Supply Workers Face Layoffs as Four Plants Cut Staff or Close",
+      "summary": "Four Michigan auto suppliers announced layoffs totaling roughly 800 jobs: Dakkota Integrated Systems is closing its Detroit plant, cutting about 400 jobs by March 31, 2027, after losing a Stellantis contract; Detroit Chassis is temporarily laying off 175 workers at its Lynch Road plant; Autokiniton is closing a Detroit stamping plant, affecting 136 jobs starting Jan. 18, 2027; and ADAC Automotive is cutting 98 jobs in Saranac by mid-2027.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 42.3314,
+      "lon": -83.0458,
+      "locationName": "Detroit, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.cbtnews.com/nearly-800-michigan-layoffs/",
+          "domain": "cbtnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.spokesman.com/stories/2026/dec/11/layoffs-and-closures-are-piling-up-among-michigans/",
+          "domain": "spokesman.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.newsbreak.com/steel-horse-rides-322399644/5056753386957-autokiniton-is-closing-its-detroit-stamping-plant-that-serves-ford-gm-stellantis-and-tesla-putting-136-jobs-at-risk-from-january-18-among-four-suppliers-cutting-806-jobs",
+          "domain": "newsbreak.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "969226c4854e",
+      "headline": "Wyoming Measles Outbreak in Weston County Grows to 29 Cases; Unrelated Case Found in Sheridan County",
+      "summary": "Wyoming's Department of Health confirmed the Weston County measles outbreak has grown to 29 cases among unvaccinated adults and children in a single transmission chain. A separate, unrelated case was confirmed in Sheridan County, with possible exposure on Dec. 8 at a medical imaging clinic, bringing Wyoming's 2026 statewide total to 36 cases.",
+      "category": "health",
+      "severity": 2,
+      "lat": 43.8554,
+      "lon": -104.2144,
+      "locationName": "Newcastle, Wyoming, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WY",
+      "sources": [
+        {
+          "url": "https://www.wyomingpublicmedia.org/health/2026-12-14/measles-outbreak-in-weston-county-grows-sheridan-county-confirms-unconnected-case",
+          "domain": "wyomingpublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/",
+          "domain": "wyofile.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kotatv.com/2026/12/13/measles-case-confirmed-sheridan-county-weston-county-outbreak-reaches-29/",
+          "domain": "kotatv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "ce5f65bf2944",
+      "headline": "Utah Gov. Cox Signs Three Bills From Second Special Session, Reversing Part of Public-Union Bargaining Ban",
+      "summary": "On Dec. 11, 2026, Utah Gov. Spencer Cox signed three bills from the legislature's second special session: H.B. 2001, which reverses part of an earlier law's ban on collective bargaining for public-sector unions; S.B. 2001, Election Amendments; and S.B. 2002, Appellate Court Jurisdiction Amendments, tied to the state's redistricting and ballot-qualification legal fights.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 40.7608,
+      "lon": -111.891,
+      "locationName": "Salt Lake City, Utah, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-UT",
+      "sources": [
+        {
+          "url": "https://utahnewsdispatch.com/2025/12/09/utah-legislature-repeal-anti-collective-bargaining-law/",
+          "domain": "utahnewsdispatch.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ksltv.com/local-news/utah-gov-cox-calls-special-session-as-legislature-looks-to-repeal-collective-bargaining-ban/854836/",
+          "domain": "ksltv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://gsmglobalnews.com/article/d20261216-bfra23.html",
+          "domain": "gsmglobalnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
       "id": "1945b24ba912",
       "headline": "China's November Economic Data Misses Forecasts as Investment Slumps",
       "summary": "China's industrial output rose 4.6% year-on-year in November, below the 5% forecast, while retail sales grew just 0.5%. Fixed-asset investment fell 8.9% year-to-date, its sharpest decline since April 2020, raising fresh concerns about the strength of China's economic recovery.",
@@ -4558,129 +4777,6 @@
       "firstSeen": "2026-12-15T06:03:32.949Z",
       "lastUpdated": "2026-12-15T06:03:32.949Z",
       "expiresAt": "2026-12-16T18:03:32.949Z",
-      "isBreaking": false
-    },
-    {
-      "id": "1300ade30a91",
-      "headline": "Spartanburg County Approves Three Data Center Projects Worth $6.9 Billion",
-      "summary": "Spartanburg County Council in South Carolina unanimously approved three AIB data center projects worth a combined $6.9 billion and more than 160 megawatts after a roughly four-hour meeting amid resident opposition. The council also advanced a fourth project and created a 'Data Center Community Benefits Fund.'",
-      "category": "economy",
-      "severity": 2,
-      "lat": 34.9496,
-      "lon": -81.932,
-      "locationName": "Spartanburg, South Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-SC",
-      "sources": [
-        {
-          "url": "https://www.foxcarolina.com/2026/12/15/spartanburg-county-council-approves-3-data-centers-sweeping-unanimous-vote/",
-          "domain": "foxcarolina.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wspa.com/news/despite-resident-protest-spartanburg-co-council-approves-three-aib-data-centers/",
-          "domain": "wspa.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.postandcourier.com/spartanburg/news/spartanburg-county-data-center-called-meeting/article_365420ca-86e7-461e-9d2a-3e8880478c9e.html",
-          "domain": "postandcourier.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T03:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "89b653eea6d8",
-      "headline": "New Mexico Settles With Targa Resources for $14.5 Million, Orders Eunice Gas Plant Shutdown",
-      "summary": "New Mexico's Environment Department settled with Targa Resources over repeated air-quality violations at its Red Hills Gas Processing Plant, including unreported excess emissions. Targa agreed to shut the Eunice plant within five years, cutting about 1,600 tons of pollutants annually, and pay roughly $14 million to the state's general fund.",
-      "category": "climate",
-      "severity": 2,
-      "lat": 32.4379,
-      "lon": -103.163,
-      "locationName": "Eunice, New Mexico, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NM",
-      "sources": [
-        {
-          "url": "https://sourcenm.com/2026/12/14/new-mexico-environment-agency-settles-for-14-5m-with-gas-operator-over-alleged-pollution-violations/",
-          "domain": "sourcenm.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-gas-company-settle-violations-for-14-5m-and-plant-shutdown/article_d0dd5f7b-18c2-474b-b162-5973871180d2.html",
-          "domain": "santafenewmexican.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.houstonchronicle.com/business/energy/article/targa-resources-shut-new-mexico-gas-plant-14-5m-22577067.html",
-          "domain": "houstonchronicle.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T03:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "7bb3e803072e",
-      "headline": "NV Energy Delays New Demand Charge to July 2027 After Pressure From Governor-elect Ford",
-      "summary": "NV Energy pushed back a controversial daily demand charge based on peak 15-minute usage from January to July 2027 after Governor-elect Aaron Ford called it potentially unlawful. The change still needs utility regulator approval, and Ford plans legislation to permanently bar demand-based charges for residential and small-commercial customers.",
-      "category": "economy",
-      "severity": 2,
-      "lat": 36.1699,
-      "lon": -115.1398,
-      "locationName": "Las Vegas, Nevada, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NV",
-      "sources": [
-        {
-          "url": "https://lasvegassun.com/news/2026/dec/14/nv-energy-puts-demand-charge-on-hold-until-july/",
-          "domain": "lasvegassun.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.fox5vegas.com/2026/12/14/ford-announces-delay-nv-energy-demand-charge/",
-          "domain": "fox5vegas.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://news3lv.com/news/local/nv-energy-daily-demand-charge-delayed-after-agreement-with-governor-elect-aaron-ford",
-          "domain": "news3lv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T03:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -4933,12 +5029,12 @@
     "imagesResolved": 0,
     "sourcesWithImages": 0,
     "multiSource": 108,
-    "carried": 68,
-    "updated": 18,
-    "expired": 18,
+    "carried": 90,
+    "updated": 0,
+    "expired": 20,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 7.01,
-    "budgetUsd": 12
+    "costUsd": 4.73,
+    "budgetUsd": 8
   }
 }
