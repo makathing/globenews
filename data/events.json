@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:12:14.741Z",
+  "generatedAt": "2026-12-17T15:26:46.194Z",
   "mode": "daily",
   "events": [
     {
@@ -500,6 +500,51 @@
       "isBreaking": false
     },
     {
+      "id": "ba4ab464bf52",
+      "headline": "Hochul Declares Emergency, Activates National Guard as Blizzard Hits New York; Shapiro Declares Parallel Emergency in Pennsylvania",
+      "summary": "Gov. Kathy Hochul declared a state of emergency across about 22 New York counties, including Long Island, NYC and the Lower Hudson Valley, ahead of a nor'easter forecast to bring 18-24 inches of snow, the first NYC blizzard warning since 2017. She activated 100 National Guard members and put 5,600 utility workers on standby. Gov. Josh Shapiro separately declared a disaster emergency in Pennsylvania, imposing PennDOT Tier 4 vehicle restrictions as the storm brought heavy rain, wind and snow there.",
+      "category": "disaster",
+      "severity": 4,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationName": "New York, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-declares-state-emergency-blizzard-set-hit-long-island-new-york-city-and-lower",
+          "domain": "ny.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cbsnews.com/newyork/news/new-york-noreaster-gov-hochul-state-of-emergency/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://6abc.com/post/winter-storm-2026-pennsylvania-gov-josh-shapiro-signs-disaster-emergency-stay-off-roads-can/18457539/",
+          "domain": "6abc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-signs-proclamation-of-disaster-emergency",
+          "domain": "pa.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 78,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-20T15:25:45.050Z",
+      "isBreaking": false
+    },
+    {
       "id": "1b5d6d626c38",
       "headline": "Ecuador Raises El Niño Flood and Landslide Death Toll to 63, Declares National Emergency",
       "summary": "Ecuador declared a national emergency after months of El Niño-driven rains and landslides killed 63 people, injured 82 and affected roughly 235,000 nationwide since late August. Manabí and Santo Domingo de los Tsáchilas provinces were hit hardest.",
@@ -666,51 +711,6 @@
       "firstSeen": "2026-11-24T06:05:16.230Z",
       "lastUpdated": "2026-12-14T06:08:48.473Z",
       "expiresAt": "2026-12-18T06:08:48.473Z",
-      "isBreaking": false
-    },
-    {
-      "id": "ba4ab464bf52",
-      "headline": "Hochul Declares Emergency, Activates National Guard as Blizzard Hits New York; Shapiro Declares Parallel Emergency in Pennsylvania",
-      "summary": "Gov. Kathy Hochul declared a state of emergency across about 22 New York counties, including Long Island, NYC and the Lower Hudson Valley, ahead of a nor'easter forecast to bring 18-24 inches of snow, the first NYC blizzard warning since 2017. She activated 100 National Guard members and put 5,600 utility workers on standby. Gov. Josh Shapiro separately declared a disaster emergency in Pennsylvania, imposing PennDOT Tier 4 vehicle restrictions as the storm brought heavy rain, wind and snow there.",
-      "category": "disaster",
-      "severity": 4,
-      "lat": 40.7128,
-      "lon": -74.006,
-      "locationName": "New York, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.governor.ny.gov/news/governor-hochul-declares-state-emergency-blizzard-set-hit-long-island-new-york-city-and-lower",
-          "domain": "ny.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/news/new-york-noreaster-gov-hochul-state-of-emergency/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://6abc.com/post/winter-storm-2026-pennsylvania-gov-josh-shapiro-signs-disaster-emergency-stay-off-roads-can/18457539/",
-          "domain": "6abc.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-signs-proclamation-of-disaster-emergency",
-          "domain": "pa.gov",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 78,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-20T15:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -1133,46 +1133,6 @@
       "firstSeen": "2026-12-17T06:12:14.741Z",
       "lastUpdated": "2026-12-17T06:12:14.741Z",
       "expiresAt": "2026-12-21T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4f0db730b231",
-      "headline": "Wisconsin Measles Outbreak Becomes Largest in US in 2026 After CDC Finds Hundreds of Missed Cases",
-      "summary": "Wisconsin's measles count jumped to 2,388 confirmed/probable cases across 36 counties after a CDC Epi-Aid team's retrospective case-finding added 722 previously missed infections. It is now the nation's largest single-state outbreak in 2026 and the state's worst in over 35 years, with 4 deaths and 49 hospitalizations.",
-      "category": "health",
-      "severity": 4,
-      "lat": 43.0731,
-      "lon": -89.4012,
-      "locationName": "Madison, Wisconsin, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WI",
-      "sources": [
-        {
-          "url": "https://www.medicaldaily.com/wisconsin-measles-outbreak-2386-cases-cdc-482344",
-          "domain": "medicaldaily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wizmnews.com/2026/12/11/wisconsin-has-largest-measles-outbreak-in-u-s-this-year/",
-          "domain": "wizmnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.dhs.wisconsin.gov/news/releases/120126.htm",
-          "domain": "wisconsin.gov",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-13T15:24:38.028Z",
-      "lastUpdated": "2026-12-13T15:24:38.028Z",
-      "expiresAt": "2026-12-17T15:24:38.028Z",
       "isBreaking": false
     },
     {
@@ -1875,6 +1835,51 @@
       "isBreaking": false
     },
     {
+      "id": "564e9efc91dd",
+      "headline": "Hochul Announces $350 Million Subway Fare-Gate Expansion to 200 NYC Stations After Jacky Liang Killing",
+      "summary": "New York Gov. Kathy Hochul announced $350 million in new state funding to install modern fare gates at 50 additional NYC subway stations, expanding the MTA's rollout to 200 stations covering over 80% of daily ridership by 2029. The move follows public outcry over the fatal beating of Brooklyn chef Jacky Liang by assailants who allegedly entered the subway without paying.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "locationName": "New York, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.upi.com/Top_News/US/2026/12/15/new-york-gov-kathy-hochul-subway-gates-jacky-liang/2761797349091/",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-announces-mta-solicitation-secure-accessible-and-modern-fare-gates-future",
+          "domain": "ny.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.amny.com/nyc-transit/more-subway-station-fare-gates-hochul-jacky-liang/",
+          "domain": "amny.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 77,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T15:26:46.194Z",
+      "isBreaking": false
+    },
+    {
       "id": "69a831e83ffa",
       "headline": "Colombia Gives Cuban and Nicaraguan Diplomats 24 Hours to Leave After Severing Ties",
       "summary": "President de la Espriella formalized the rupture of relations with Cuba and Nicaragua, accusing both of human rights violations and giving their diplomats 24 hours to leave the country. Cuban President Díaz-Canel condemned the move as 'unjustified and hostile.'",
@@ -2017,6 +2022,52 @@
       "isBreaking": false
     },
     {
+      "id": "2dbcc15482e9",
+      "headline": "California Supreme Court Indicates Newsom Is One Vote Short on Mass Death-Row Commutation Plan",
+      "summary": "Following a Dec. 15, 2026 hearing, Chief Justice Patricia Guerrero indicated the California Supreme Court was one vote short, 3-2 with one justice recused, of the four votes needed to approve Gov. Gavin Newsom's request to commute sentences for death-row inmates with multiple felony convictions. Newsom could still commute roughly 166 single-felony cases regardless; Guerrero set a Friday deadline for further filings.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.usnews.com/news/us/articles/2026-12-14/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row",
+          "domain": "kqed.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wtop.com/national/2026/12/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 72,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
+      "isBreaking": false
+    },
+    {
       "id": "93ee70e7a374",
       "headline": "BP Finalizes $3.6 Billion North Sea Exit Deal With Serica Energy",
       "summary": "BP agreed to sell its remaining North Sea assets, including ETAP, Glen Lyon, Clair and Clair Ridge, to Serica Energy for up to $3.6 billion, ending more than 60 years of BP production in the basin. Serica will assume decommissioning liabilities, with BP setting aside roughly $1.3 billion.",
@@ -2086,52 +2137,6 @@
       "firstSeen": "2026-12-17T06:12:14.741Z",
       "lastUpdated": "2026-12-17T06:12:14.741Z",
       "expiresAt": "2026-12-19T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
-      "id": "2dbcc15482e9",
-      "headline": "California Supreme Court Indicates Newsom Is One Vote Short on Mass Death-Row Commutation Plan",
-      "summary": "Following a Dec. 15, 2026 hearing, Chief Justice Patricia Guerrero indicated the California Supreme Court was one vote short, 3-2 with one justice recused, of the four votes needed to approve Gov. Gavin Newsom's request to commute sentences for death-row inmates with multiple felony convictions. Newsom could still commute roughly 166 single-felony cases regardless; Guerrero set a Friday deadline for further filings.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 38.5816,
-      "lon": -121.4944,
-      "locationName": "Sacramento, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.usnews.com/news/us/articles/2026-12-14/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.kqed.org/news/12114197/california-supreme-court-considers-newsoms-move-to-clear-death-row",
-          "domain": "kqed.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://wtop.com/national/2026/12/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences/",
-          "domain": "wtop.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 72,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T15:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -2476,6 +2481,96 @@
       "isBreaking": false
     },
     {
+      "id": "e64c77c3064d",
+      "headline": "Congaree River Flooding Crests Near Columbia, South Carolina, Days After Regional Storm System",
+      "summary": "Moderate flooding along the Congaree River hit Calhoun, Lexington, and Richland counties by December 16-17, closing the lower boardwalk at Congaree National Park and parts of the West Columbia/Cayce Riverwalks, with a crest forecast around December 18. The flooding is a continuation of the same regional storm system that earlier produced a Florida tornado and South Carolina flooding.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 34.0007,
+      "lon": -81.0348,
+      "locationName": "Columbia, South Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-SC",
+      "sources": [
+        {
+          "url": "https://www.wistv.com/2026/12/14/first-alert-mild-with-decreasing-rain-chances-ahead-big-cooldown-this-week/",
+          "domain": "wistv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://govonestop.com/nws/south-carolina-severe-flood-warning-effective-12162026-2246-0",
+          "domain": "govonestop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.weather.gov/",
+          "domain": "weather.gov",
+          "reliability": 85,
+          "bias": "center",
+          "homepage": true
+        },
+        {
+          "url": "https://www.fox35orlando.com/news/video-ef-0-tornado-damages-homes-downs-trees-south-daytona",
+          "domain": "fox35orlando.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.clickorlando.com/news/local/2026/12/14/watch-crazy-video-catches-storms-sweep-through-south-daytona-neighborhood/",
+          "domain": "clickorlando.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.foxcarolina.com/2026/12/14/reedy-river-overflowing-several-downtown-greenville-locations/",
+          "domain": "foxcarolina.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://patch.com/florida/southtampa/tampa-bay-weather-radar-down-tornado-warnings-move-across-region-nws",
+          "domain": "patch.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.wfsu.org/2026-12-13/severe-weather-to-threaten-florida-in-waves-tornadoes-damaging-winds-and-flooding-possible",
+          "domain": "wfsu.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.8newsnow.com/news/national-news/ap-thunderstorms-to-bring-heavy-downpours-possible-tornadoes-to-parts-of-florida-and-south-georgia/",
+          "domain": "8newsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ryanhallyall.com/news/florida-severe-storm-risk-monday-dec-14-damaging-wind-a-few-tornadoes",
+          "domain": "ryanhallyall.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-12-14T15:25:31.048Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T15:26:46.194Z",
+      "isBreaking": false
+    },
+    {
       "id": "4ab71c45e558",
       "headline": "Bali Floods and Landslides Kill at Least 14 as Indonesia Issues Alerts for 142 Regencies",
       "summary": "A flash flood in Kintamani, Bali, killed four people on December 14, part of wider flooding and landslides across seven of Bali's nine regencies that have killed at least 14 and left two missing. Indonesia's disaster agency BNPB has issued alerts for 142 regencies nationwide through the end of December, with Aceh, West Sumatra and West Nusa Tenggara also affected.",
@@ -2617,148 +2712,65 @@
       "isBreaking": false
     },
     {
-      "id": "e64c77c3064d",
-      "headline": "Storm Spawns Tornado in Florida, Record Flooding in South Carolina, Radar Outage in Tampa",
-      "summary": "A storm system produced a confirmed EF-0 tornado that damaged homes in South Daytona, Florida, while South Carolina's Reedy River overflowed in downtown Greenville and the Congaree River was forecast to crest near 118.4 feet. The NWS Tampa Bay radar went offline, degrading tornado detection, and over 1,000 Duke Energy customers lost power in Spartanburg County.",
-      "category": "disaster",
+      "id": "8ef5adb93df0",
+      "headline": "Louisiana Regulators Approve Seven More Gas Plants to Power Meta's Hyperion AI Data Center",
+      "summary": "The Louisiana Public Service Commission voted 4-1 to approve seven additional Entergy Louisiana gas plants, about 5,278 megawatts and $12.9 billion, to power Meta's Hyperion AI data center campus on an expedited roughly eight-month timeline. This follows three gas plants already approved in 2025, bringing the total to 10 plants; Commissioner Davante Lewis cast the lone dissenting vote and the Sierra Club calls the approval unlawful.",
+      "category": "economy",
       "severity": 3,
-      "lat": 29.1733,
-      "lon": -81.0034,
-      "locationName": "South Daytona, Florida, USA",
+      "lat": 32.7801,
+      "lon": -91.8364,
+      "locationName": "Holly Ridge, Louisiana, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-FL",
+      "subdivision": "US-LA",
       "sources": [
         {
-          "url": "https://www.fox35orlando.com/news/video-ef-0-tornado-damages-homes-downs-trees-south-daytona",
-          "domain": "fox35orlando.com",
+          "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote",
+          "domain": "wwno.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.clickorlando.com/news/local/2026/12/14/watch-crazy-video-catches-storms-sweep-through-south-daytona-neighborhood/",
-          "domain": "clickorlando.com",
+          "url": "https://veritenews.org/2026/12/03/meta-data-center-louisiana-public-service-commission-lawsuit/",
+          "domain": "veritenews.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.foxcarolina.com/2026/12/14/reedy-river-overflowing-several-downtown-greenville-locations/",
-          "domain": "foxcarolina.com",
+          "url": "https://cleantechnica.com/2026/12/16/sierra-club-denounces-unlawful-louisiana-psc-approval-of-meta-gas-plants/",
+          "domain": "cleantechnica.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://patch.com/florida/southtampa/tampa-bay-weather-radar-down-tornado-warnings-move-across-region-nws",
-          "domain": "patch.com",
+          "url": "https://www.wbhm.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+          "domain": "wbhm.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://news.wfsu.org/2026-12-13/severe-weather-to-threaten-florida-in-waves-tornadoes-damaging-winds-and-flooding-possible",
-          "domain": "wfsu.org",
+          "url": "https://typeinvestigations.org/investigation/2026/12/15/meta-louisiana-data-center-speeding-rural-roads-danger-zone-records/",
+          "domain": "typeinvestigations.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.8newsnow.com/news/national-news/ap-thunderstorms-to-bring-heavy-downpours-possible-tornadoes-to-parts-of-florida-and-south-georgia/",
-          "domain": "8newsnow.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ryanhallyall.com/news/florida-severe-storm-risk-monday-dec-14-damaging-wind-a-few-tornadoes",
-          "domain": "ryanhallyall.com",
+          "url": "https://www.wrkf.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+          "domain": "wrkf.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 65,
-      "firstSeen": "2026-12-14T15:25:31.048Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4fb36cb842e1",
-      "headline": "CGI Vendor Cyberattack Leaves Utah, Arizona, Iowa, Michigan and Wyoming Payroll Systems Down",
-      "summary": "A cyberattack detected Dec 8 on a CGI-hosted server forced CGI to take all 'CGI Advantage' ERP environments offline, disrupting payroll and financial systems in at least seven states. Illinois and Alaska have been restored with no compromised data found, but Utah, Arizona, Iowa, Michigan and Wyoming remain offline, though officials say pay for the Dec 18 payday is guaranteed.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 40.7608,
-      "lon": -111.891,
-      "locationName": "Salt Lake City, Utah, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-UT",
-      "sources": [
-        {
-          "url": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/",
-          "domain": "utahnewsdispatch.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.standard.net/news/local/2026/dec/13/multistate-outage-hits-utahs-state-employee-payroll-system-after-cyberattack/",
-          "domain": "standard.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ksl.com/article/multistate-outage-hits-utahs-state-employee-payroll-system-after-cyberattack/51652012",
-          "domain": "ksl.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://alaskabeacon.com/2026/12/11/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack/",
-          "domain": "alaskabeacon.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/",
-          "domain": "adn.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://capitolnewsillinois.com/news/illinois-temporarily-unable-to-pay-employees-or-vendors-as-third-party-reports-cyber-threat/",
-          "domain": "capitolnewsillinois.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://dailyherald.com/2026/12/10/illinois-payroll-system-outage-cybersecurity-concerns-gov-jb-pritzker",
-          "domain": "dailyherald.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc7chicago.com/post/illinois-temporarily-unable-pay-employees-vendors-third-party-reports-cyber-threat/20143003/",
-          "domain": "abc7chicago.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-11T15:25:46.532Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T15:26:46.194Z",
       "isBreaking": false
     },
     {
@@ -2859,53 +2871,6 @@
       "isBreaking": false
     },
     {
-      "id": "94f05bd3fd91",
-      "headline": "Arkansas Supreme Court Confirms 82 Bar Exam Scores Improperly Altered; Licenses to Be Suspended",
-      "summary": "The Arkansas Supreme Court confirmed that a former Office of Professional Programs director altered bar exam scores for 82 examinees between 2020 and 2025, moving some from failing to passing. The former director faces 65 counts of tampering with public records, and affected attorneys' licenses are to be suspended effective Jan. 15, 2027 unless they appeal or retake the exam.",
-      "category": "society",
-      "severity": 3,
-      "lat": 34.7465,
-      "lon": -92.2896,
-      "locationName": "Little Rock, Arkansas, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AR",
-      "sources": [
-        {
-          "url": "https://www.kark.com/news/arkansas-courts/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-changed-to-passing/",
-          "domain": "kark.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://thehill.com/homenews/state-watch/6264121-arkansas-bar-exam-scandal-supreme-court/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        },
-        {
-          "url": "https://katv.com/news/local/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-raised-to-passing",
-          "domain": "katv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://arkansasadvocate.com/2026/12/09/arkansas-explained-whats-happening-with-the-state-bar-exam-scandal/",
-          "domain": "arkansasadvocate.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 60,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T15:25:45.050Z",
-      "isBreaking": false
-    },
-    {
       "id": "7ebce63a7a9d",
       "headline": "UK Names Russian FSB 'Centre16' Unit Behind June Cyberattack on Energy Sector, Imposes Sanctions",
       "summary": "The UK government said it is 'almost certain' Russia's FSB Centre16 unit carried out a June 2026 cyberattack on a UK energy-sector target, the first known such attack by Russia on UK infrastructure, and sanctioned the unit. Impact from the attack was reported as limited; a similar group hit Poland's grid in December 2025.",
@@ -2980,42 +2945,43 @@
       "isBreaking": false
     },
     {
-      "id": "09359cdd97c7",
-      "headline": "Trump Administration Halts FEMA Disaster Payments to Minnesota Amid Grant Lawsuit",
-      "summary": "FEMA's regional director said disaster payments to Minnesota were halted 'effective immediately,' days after OMB Director Vought called the state 'grossly mismanaged.' Minnesota is among 25 states and D.C. suing FEMA and DHS, and a federal judge issued a Dec 14 order vacating immigration- and election-related conditions on FY2026 emergency management grants.",
-      "category": "politics",
+      "id": "43b38360cd64",
+      "headline": "Missouri Governor Declares State of Emergency After AI-Driven Cyberattack Targets Unemployment System",
+      "summary": "Missouri Gov. Mike Kehoe signed an executive order on December 15 declaring a state of emergency after the state's unemployment insurance system detected suspicious activity and attempted unauthorized access. It is part of a reported wave of AI-driven cyberattacks targeting unemployment systems in at least 17 states.",
+      "category": "conflict",
       "severity": 3,
-      "lat": 44.9537,
-      "lon": -93.09,
-      "locationName": "St. Paul, Minnesota, USA",
+      "lat": 38.5767,
+      "lon": -92.1735,
+      "locationName": "Jefferson City, Missouri, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-MN",
+      "subdivision": "US-MO",
       "sources": [
         {
-          "url": "https://www.cbsnews.com/minnesota/news/trump-administration-halts-all-minnesota-fema-disaster-payments/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
+          "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+          "domain": "mo.gov",
+          "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://www.washingtontimes.com/news/2026/dec/14/judge-orders-trump-administration-remove-immigration-enforcement/",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
+          "url": "https://www.kctv5.com/2026/12/15/kehoe-declares-state-emergency-defend-missouri-systems-cyberattacks/",
+          "domain": "kctv5.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://www.ksbw.com/article/judge-orders-dhs-fema-to-drop-grant-immigration-conditions/74702812",
-          "domain": "ksbw.com",
+          "url": "https://www.govtech.com/security/missouri-declares-state-of-emergency-amid-reports-of-ai-cyber-attacks",
+          "domain": "govtech.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 56,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T15:26:46.194Z",
       "isBreaking": false
     },
     {
@@ -3054,86 +3020,6 @@
       "firstSeen": "2026-12-17T06:12:14.741Z",
       "lastUpdated": "2026-12-17T06:12:14.741Z",
       "expiresAt": "2026-12-19T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9f7ab993752d",
-      "headline": "Ohio Reports First Measles Death in Decades as Outbreak Tops 495 Cases",
-      "summary": "A 17-year-old unvaccinated resident of Wayne County died of measles, Ohio's first measles death since record-keeping began in 1982. The statewide outbreak has reached 495 cases, about ten times last year's total, with roughly 50 hospitalizations; Gov. DeWine is urging vaccination.",
-      "category": "health",
-      "severity": 3,
-      "lat": 40.8051,
-      "lon": -81.9351,
-      "locationName": "Wooster, Ohio, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OH",
-      "sources": [
-        {
-          "url": "https://odh.ohio.gov/media-center/odh-news-releases/measles-death-121326",
-          "domain": "ohio.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://ohiocapitaljournal.com/2026/12/14/ohio-teenager-dies-from-measles-gov-mike-dewine-urges-people-to-get-vaccinated/",
-          "domain": "ohiocapitaljournal.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wlwt.com/article/ohio-teenager-dies-of-measles/74688660",
-          "domain": "wlwt.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "bd88a669a8f9",
-      "headline": "California Sues Trump Administration and RWE Over $1.22 Billion Offshore Wind Buyout",
-      "summary": "California's attorney general and Energy Commission sued over a $1.22 billion deal paying RWE to cancel offshore wind leases, including the 1.6-gigawatt Canopy floating wind project off Humboldt County. It is the third such challenge by California, alleging violations including the Administrative Procedure Act and Coastal Zone Management Act; New York's AG separately led an 8-state coalition challenging a related lease cancellation the same day.",
-      "category": "climate",
-      "severity": 3,
-      "lat": 38.5816,
-      "lon": -121.4944,
-      "locationName": "Sacramento, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://www.energy.ca.gov/news/2026-12/ag-bonta-cec-announce-lawsuit-challenging-trump-administrations-third-unlawful",
-          "domain": "ca.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://keyt.com/news/california/2026/12/14/lawsuit-challenges-trump-administrations-offshore-wind-energy-termination-deal/",
-          "domain": "keyt.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.offshorewind.biz/2026/12/15/nine-states-sue-trump-administration-over-rwe-offshore-wind-lease-buyouts",
-          "domain": "offshorewind.biz",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -3241,6 +3127,88 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1163ab14e56d",
+      "headline": "Six People Found Dead in Overnight House Fire Near Maine-New Hampshire Border",
+      "summary": "Six people died in a house fire reported around 1:30 a.m. on Dec. 15, 2026, at a residence on Flat Ground Road in Acton, Maine. The Maine State Fire Marshal's Office is investigating; the cause is undetermined and victims' identities are pending DNA confirmation. It is described as Maine's deadliest house fire since 2014.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 43.534,
+      "lon": -70.9242,
+      "locationName": "Acton, Maine, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ME",
+      "sources": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/15/metro/maine-fire-six-people-unaccounted-for/",
+          "domain": "bostonglobe.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wmur.com/article/acton-maine-fire-investigation/74712810",
+          "domain": "wmur.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wabi.tv/2026/12/15/maine-state-fire-marshals-office-investigating-fire-acton/",
+          "domain": "wabi.tv",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
+      "isBreaking": false
+    },
+    {
+      "id": "cf02180d612d",
+      "headline": "Supreme Court Tosses Out Lower-Court Finding That Alabama Map Discriminates Against Black Voters",
+      "summary": "The U.S. Supreme Court vacated a three-judge panel's ruling that Alabama's redrawn congressional map intentionally discriminates against Black voters under the Voting Rights Act and equal protection. Justice Ketanji Brown Jackson dissented. The case now returns to the lower courts for further proceedings.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 32.3792,
+      "lon": -86.3077,
+      "locationName": "Montgomery, Alabama, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AL",
+      "sources": [
+        {
+          "url": "https://wtop.com/us-politics/2026/12/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news4jax.com/news/politics/2026/12/16/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters/",
+          "domain": "news4jax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wpxi.com/news/politics/supreme-court-tosses/7Y5QHLD5BQ7DTA2LWSTW4BUP7U/",
+          "domain": "wpxi.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T15:25:45.050Z",
       "isBreaking": false
     },
     {
@@ -3436,170 +3404,6 @@
       "firstSeen": "2026-12-16T06:05:38.127Z",
       "lastUpdated": "2026-12-16T06:05:38.127Z",
       "expiresAt": "2026-12-18T06:05:38.127Z",
-      "isBreaking": false
-    },
-    {
-      "id": "1163ab14e56d",
-      "headline": "Six People Found Dead in Overnight House Fire Near Maine-New Hampshire Border",
-      "summary": "Six people died in a house fire reported around 1:30 a.m. on Dec. 15, 2026, at a residence on Flat Ground Road in Acton, Maine. The Maine State Fire Marshal's Office is investigating; the cause is undetermined and victims' identities are pending DNA confirmation. It is described as Maine's deadliest house fire since 2014.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 43.534,
-      "lon": -70.9242,
-      "locationName": "Acton, Maine, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-ME",
-      "sources": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/15/metro/maine-fire-six-people-unaccounted-for/",
-          "domain": "bostonglobe.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wmur.com/article/acton-maine-fire-investigation/74712810",
-          "domain": "wmur.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wabi.tv/2026/12/15/maine-state-fire-marshals-office-investigating-fire-acton/",
-          "domain": "wabi.tv",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T15:25:45.050Z",
-      "isBreaking": false
-    },
-    {
-      "id": "cf02180d612d",
-      "headline": "Supreme Court Tosses Out Lower-Court Finding That Alabama Map Discriminates Against Black Voters",
-      "summary": "The U.S. Supreme Court vacated a three-judge panel's ruling that Alabama's redrawn congressional map intentionally discriminates against Black voters under the Voting Rights Act and equal protection. Justice Ketanji Brown Jackson dissented. The case now returns to the lower courts for further proceedings.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 32.3792,
-      "lon": -86.3077,
-      "locationName": "Montgomery, Alabama, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AL",
-      "sources": [
-        {
-          "url": "https://wtop.com/us-politics/2026/12/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
-          "domain": "wtop.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.news4jax.com/news/politics/2026/12/16/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters/",
-          "domain": "news4jax.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wpxi.com/news/politics/supreme-court-tosses/7Y5QHLD5BQ7DTA2LWSTW4BUP7U/",
-          "domain": "wpxi.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T15:25:45.050Z",
-      "isBreaking": false
-    },
-    {
-      "id": "b4a3b70f344d",
-      "headline": "Deadly 13-Vehicle Pileup Hits Indianapolis Interstate Ramp During First Snow",
-      "summary": "At least two people were killed in a 13-vehicle pileup around 3:45am on a ramp linking northbound I-69 to westbound I-465 in Indianapolis during the city's first snowfall of the season. Dozens of other crashes were reported across the area.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 39.7684,
-      "lon": -86.1581,
-      "locationName": "Indianapolis, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026",
-          "domain": "foxweather.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wthr.com/article/weather/weather-impact/rain-changes-to-snow-today-across-indiana-weather-impact-updates-indianapolis-indiana/531-d1cac3ca-0b39-4e63-a3ee-b62f0c95cb5d",
-          "domain": "wthr.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://fox59.com/indiana-news/deadly-crash-under-investigation-on-indys-south-side/",
-          "domain": "fox59.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8519446fdee9",
-      "headline": "Washington Gov. Ferguson Freezes Hiring and Pay Raises Amid Projected $4 Billion Shortfall",
-      "summary": "Gov. Bob Ferguson barred Washington state agencies from wage increases, new hires and contracts over $5,000, citing a projected $4 billion budget shortfall through fiscal 2028, though nonpartisan Senate staff estimate it closer to $1.5 billion. Potential cuts include closing psychiatric wards at state hospitals and the WSP Marysville crime lab.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 47.0379,
-      "lon": -122.9007,
-      "locationName": "Olympia, Washington, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WA",
-      "sources": [
-        {
-          "url": "https://washingtonstatestandard.com/2026/12/10/heres-why-wa-has-one-budget-deficit-and-two-views-of-how-big-it-is/",
-          "domain": "washingtonstatestandard.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.seattletimes.com/seattle-news/politics/was-budget-crunch-could-mean-pain-for-public-services/",
-          "domain": "seattletimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kiro7.com/news/local/washington-governor-bars-state-agencies-wage-hikes-hiring/WI2TUYGFXZG6JLNNOVAEWTSCTU/",
-          "domain": "kiro7.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-15T15:25:22.114Z",
-      "lastUpdated": "2026-12-15T15:25:22.114Z",
-      "expiresAt": "2026-12-17T15:25:22.114Z",
       "isBreaking": false
     },
     {
@@ -3893,6 +3697,113 @@
       "isBreaking": false
     },
     {
+      "id": "94f05bd3fd91",
+      "headline": "Arkansas Supreme Court Justice Rhonda Wood to Resign Amid Fallout From Bar Exam Scandal",
+      "summary": "Arkansas Supreme Court Associate Justice Rhonda Wood announced on December 16 she will resign effective February 1, 2027, citing personal reasons while apologizing for not doing more to prevent the bar-exam scandal, calling it \"catastrophic.\" The announcement comes amid a broader scandal in which ex-employee Nancie Givens faces 65 counts of tampering with public records for allegedly altering bar exam scores affecting 82 test-takers.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 34.7465,
+      "lon": -92.2896,
+      "locationName": "Little Rock, Arkansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AR",
+      "sources": [
+        {
+          "url": "https://www.arkansasbusiness.com/article/arkansas-supreme-court-justice-rhonda-wood-resigns/",
+          "domain": "arkansasbusiness.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ualrpublicradio.org/local-regional-news/2026-12-16/justice-rhonda-wood-resigning-from-arkansas-supreme-court",
+          "domain": "ualrpublicradio.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kait8.com/2026/12/16/justice-wood-says-she-did-not-participate-bar-exam-score-manipulation-announces-resignation/",
+          "domain": "kait8.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kark.com/news/arkansas-courts/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-changed-to-passing/",
+          "domain": "kark.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thehill.com/homenews/state-watch/6264121-arkansas-bar-exam-scandal-supreme-court/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        },
+        {
+          "url": "https://katv.com/news/local/arkansas-supreme-court-says-82-bar-exam-scores-were-improperly-raised-to-passing",
+          "domain": "katv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://arkansasadvocate.com/2026/12/09/arkansas-explained-whats-happening-with-the-state-bar-exam-scandal/",
+          "domain": "arkansasadvocate.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "bfbde1c7156e",
+      "headline": "Broward School Board Votes to Close Nine Schools for 2027-28, Pauses Further Closures",
+      "summary": "The Broward County, Florida school board voted 5-4 on Dec. 15, 2026 to close nine under-enrolled schools for the 2027-28 year, citing a more than 10,000-student enrollment drop and over 61,000 empty seats district-wide. A judge separately blocked closure of Lloyd Estates Elementary, and the board paused further closures for a year.",
+      "category": "society",
+      "severity": 2,
+      "lat": 26.1224,
+      "lon": -80.1373,
+      "locationName": "Fort Lauderdale, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
+      "sources": [
+        {
+          "url": "https://www.wlrn.org/education/2026-12-15/broward-county-school-board-votes-to-close-9-schools-but-pauses-more-closures-for-a-year",
+          "domain": "wlrn.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/local/fort-lauderdale/2026/12/16/broward-school-closures-2027-list-enrollment-decline",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.cbsnews.com/miami/news/broward-county-school-closures-vote-december-2026/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 67,
+      "firstSeen": "2026-12-16T15:25:45.050Z",
+      "lastUpdated": "2026-12-16T15:25:45.050Z",
+      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "isBreaking": false
+    },
+    {
       "id": "32e3a996090c",
       "headline": "Trinidad Court Orders 3-Month Detention of TT$2.1 Million Seized From Ex-PM Rowley",
       "summary": "A Trinidad and Tobago court ordered police to retain TT$2.1 million in cash seized from former Prime Minister Keith Rowley's properties until March 2027, as a corruption investigation continues.",
@@ -3952,42 +3863,42 @@
       "isBreaking": false
     },
     {
-      "id": "bfbde1c7156e",
-      "headline": "Broward School Board Votes to Close Nine Schools for 2027-28, Pauses Further Closures",
-      "summary": "The Broward County, Florida school board voted 5-4 on Dec. 15, 2026 to close nine under-enrolled schools for the 2027-28 year, citing a more than 10,000-student enrollment drop and over 61,000 empty seats district-wide. A judge separately blocked closure of Lloyd Estates Elementary, and the board paused further closures for a year.",
+      "id": "bdbd561a17db",
+      "headline": "Virginia Suspends Unescorted Privileges at Mental Health Institute After String of Patient Escapes",
+      "summary": "Virginia officials suspended unescorted off-grounds privileges for patients found not guilty by reason of insanity at Northern Virginia Mental Health Institute after five patients \"walked away\" in 2026, including one man who fled on a one-way flight to Tajikistan. Gov. Spanberger said she will seek funding for GPS ankle monitors.",
       "category": "society",
       "severity": 2,
-      "lat": 26.1224,
-      "lon": -80.1373,
-      "locationName": "Fort Lauderdale, Florida, USA",
+      "lat": 38.8823,
+      "lon": -77.1711,
+      "locationName": "Falls Church, Virginia, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-FL",
+      "subdivision": "US-VA",
       "sources": [
         {
-          "url": "https://www.wlrn.org/education/2026-12-15/broward-county-school-board-votes-to-close-9-schools-but-pauses-more-closures-for-a-year",
-          "domain": "wlrn.org",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/12/northern-virginia-mental-health-institute-another-patient-with-violent-past-escaped/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.foxnews.com/us/police-hunt-for-violent-man-who-escaped-virginia-mental-health-facility",
+          "domain": "foxnews.com",
+          "reliability": 62,
+          "bias": "right"
+        },
+        {
+          "url": "https://wjla.com/news/local/falls-church-psychiatric-hospital-escapee-back-in-custody-internal-investigation-underway-edward-smith",
+          "domain": "wjla.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
-        },
-        {
-          "url": "https://www.axios.com/local/fort-lauderdale/2026/12/16/broward-school-closures-2027-list-enrollment-decline",
-          "domain": "axios.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cbsnews.com/miami/news/broward-county-school-closures-vote-december-2026/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
         }
       ],
-      "trustScore": 67,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T03:25:45.050Z",
+      "trustScore": 65,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
       "isBreaking": false
     },
     {
@@ -4220,54 +4131,6 @@
       "isBreaking": false
     },
     {
-      "id": "8ef5adb93df0",
-      "headline": "Meta's Louisiana AI Data Center Construction Linked to Surge in Road Crashes Near Holly Ridge",
-      "summary": "Crashes on rural roads around Holly Ridge in Richland Parish, Louisiana, where Meta is building its $27 billion 'Hyperion' data center, rose from 8 in 2024 to at least 265 this year, according to sheriff's office records reviewed by journalists. More than 100 drivers have been cited for driving without a license amid surging construction and commuter traffic near an elementary school.",
-      "category": "society",
-      "severity": 2,
-      "lat": 32.6898,
-      "lon": -91.7387,
-      "locationName": "Holly Ridge, Louisiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-LA",
-      "sources": [
-        {
-          "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
-          "domain": "wwno.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wbhm.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
-          "domain": "wbhm.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://typeinvestigations.org/investigation/2026/12/15/meta-louisiana-data-center-speeding-rural-roads-danger-zone-records/",
-          "domain": "typeinvestigations.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wrkf.org/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
-          "domain": "wrkf.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-12-16T15:25:45.050Z",
-      "lastUpdated": "2026-12-16T15:25:45.050Z",
-      "expiresAt": "2026-12-18T03:25:45.050Z",
-      "isBreaking": false
-    },
-    {
       "id": "01477df47f19",
       "headline": "Search Suspended for Missing 82-Year-Old Woman After Landslide Buries Sequim Beach Park",
       "summary": "An 82-year-old woman went missing near a county beach park in Sequim, Washington after walking her dog; her car and unattended dog were found, along with a dog toy near a large bluff landslide that grew about 30% over the following day. A search by boat, drone and K-9 was suspended for safety, and the park was closed due to continued bluff instability; no foul play is suspected.",
@@ -4316,6 +4179,246 @@
       "isBreaking": false
     },
     {
+      "id": "d0206c0f27ad",
+      "headline": "Winter Storm Dumps Up to 8 Inches of Snow Across Vermont, New Hampshire and Maine, Disrupts Boston Flights",
+      "summary": "A fast-moving winter storm dropped 2-8 inches of snow across Vermont's Northeast Kingdom and northern Maine on December 16, prompting NWS winter storm warnings and travel advisories in New Hampshire. Boston's Logan Airport recorded over 100 flight delays, and parts of Massachusetts saw their first measurable snow of the season.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 44.2601,
+      "lon": -72.5754,
+      "locationName": "Montpelier, Vermont, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VT",
+      "sources": [
+        {
+          "url": "https://www.boston.com/travel/flights/2026/12/14/lights-delayed-cancelled-at-logan-airport/",
+          "domain": "boston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thecompanychronicle.com/story/vermont-winter-storm-warning-flash-freeze-maine-december-16-2026",
+          "domain": "thecompanychronicle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://forecast.weather.gov/product.php?site=NWS&issuedby=SPD&product=PMD",
+          "domain": "weather.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "cddb5965955d",
+      "headline": "Massachusetts to Close Plymouth Addiction Treatment Center MASAC by Year's End, Laying Off Nearly 200",
+      "summary": "Massachusetts will close MASAC, a prison-run involuntary addiction treatment facility in Plymouth, laying off nearly 200 employees by December 31. Residents will be transferred to programs in Worcester, Danvers, and New Bedford, following a 2024 state law requiring the closure.",
+      "category": "health",
+      "severity": 2,
+      "lat": 41.9584,
+      "lon": -70.6673,
+      "locationName": "Plymouth, Massachusetts, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MA",
+      "sources": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/14/business/plymouth-addiction-treatment-center-close-lay-off-almost-200-employees/",
+          "domain": "bostonglobe.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wgbh.org/news/local/2026-12-15/state-officials-to-close-controversial-prison-based-addiction-treatment-facility-in-plymouth",
+          "domain": "wgbh.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://malegislature.gov/Bills/194/HD5168.pdf",
+          "domain": "malegislature.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6c56988d3cfb",
+      "headline": "West Virginia Auditor's Office Deputy Resigns Weeks After Federal Indictment in Tax-Deed Fraud Case",
+      "summary": "David Cole, deputy chief of staff to West Virginia Auditor Mark Hunt, resigned December 14, weeks after a federal grand jury indicted him alongside Hunt, General Counsel Frederic Caudill, a tax clerk, and a former special counsel on theft-of-property and false-statement charges tied to an alleged tax-deed property scheme. Hunt remains in office; trial is set for February 2, 2027.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 38.3498,
+      "lon": -81.6326,
+      "locationName": "Charleston, West Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WV",
+      "sources": [
+        {
+          "url": "https://www.justice.gov/usao-sdwv/pr/federal-grand-jury-indicts-west-virginia-state-auditor-mark-hunt-and-office-employees",
+          "domain": "justice.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.newsandsentinel.com/news/local-news/2026/12/state-auditors-office-deputy-cole-resigns-weeks-after-federal-indictment/",
+          "domain": "newsandsentinel.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wowktv.com/news/west-virginia/indicted-deputy-chief-of-staff-resigns-from-west-virginia-auditors-office/",
+          "domain": "wowktv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "9ae0a2b11859",
+      "headline": "Fire at LyondellBasell Petrochemical Plant in Channelview, Texas Prompts Shelter-in-Place, No Injuries",
+      "summary": "A fire broke out around 10:45am on December 16 at LyondellBasell's North Plant in Channelview, producing a large black smoke plume that prompted school closures and a shelter-in-place advisory north of Highway 90. The advisory was lifted after a few hours with no injuries or off-site impacts, though some hot spots remained overnight.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 29.7866,
+      "lon": -95.1105,
+      "locationName": "Channelview, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas",
+          "domain": "bloomberg.com",
+          "reliability": 88,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.click2houston.com/news/local/2026/12/16/channelview-plant-explosion-closes-schools-activates-shelter-in-place-order/",
+          "domain": "click2houston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.houstonpublicmedia.org/articles/news/public-safety/2026/12/16/569322/houston-fire-shelter-in-place-lyondellbasell-channelview/",
+          "domain": "houstonpublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0d6bb5d59ab8",
+      "headline": "Washington Land Commissioner Directs Rulemaking Toward Possible Data-Center Moratorium on State Lands",
+      "summary": "Washington Commissioner of Public Lands Dave Upthegrove directed the Department of Natural Resources on December 15 to begin rulemaking toward a possible moratorium on leasing state trust lands and waters for data-center development. He cited AI's pace outstripping safety assurances and gaps in understanding water and power use; no existing data-center leases are currently on state lands.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 47.0379,
+      "lon": -122.9007,
+      "locationName": "Olympia, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://dnr.wa.gov/news/2026/commissioner-upthegrove-pursues-moratorium-data-center-leases-state-lands-and-waters",
+          "domain": "wa.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.knkx.org/2026-12-16/wa-dnr-to-consider-ai-data-center-moratorium-on-state-lands",
+          "domain": "knkx.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://mynorthwest.com/local/wa-moratorium-data-center-ai/4312779",
+          "domain": "mynorthwest.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d422827b83a7",
+      "headline": "Hawaii Regulators Reject Reworld's Cleanup Plan for H-POWER Diesel Spill as Incomplete",
+      "summary": "Hawaii's Department of Health says a fuel recovery work plan submitted by Reworld, operator of the H-POWER waste-to-energy plant, is incomplete, lacking measures such as added monitoring wells, following a roughly 403,000-gallon diesel pipeline leak discovered earlier in 2026 at Campbell Industrial Park. Only about 6,000 gallons have been recovered since June despite a December 3 administrative order requiring expedited recovery.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 21.3469,
+      "lon": -158.0858,
+      "locationName": "Kapolei, Hawaii, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-HI",
+      "sources": [
+        {
+          "url": "https://governor.hawaii.gov/newsroom/news-release-doh-h-power-fuel-recovery-plan-incomplete/",
+          "domain": "hawaii.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.thegardenisland.com/2026/12/16/hawaii-news/reworld-h-power-recovery-plan-incomplete/",
+          "domain": "thegardenisland.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/12/hawaii-news/reworld-h-power-recovery-plan-incomplete/",
+          "domain": "staradvertiser.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
       "id": "5564a87ecd2e",
       "headline": "Anti-Government Protesters in Jerusalem Target Arab Drivers; Police Make Arrests",
       "summary": "Protesters opposing Israel's new government targeted Arab drivers in Jerusalem; police arrested three people and used water cannon to disperse crowds amid continuing political tension after PM Eisenkot's swearing-in.",
@@ -4346,42 +4449,372 @@
       "isBreaking": false
     },
     {
-      "id": "cc6dd63fd330",
-      "headline": "Nigeria's National Electricity Grid Collapses to Near Zero, Blacking Out Major Cities",
-      "summary": "A 'major system disturbance' caused Nigeria's national grid generation to collapse from 2,830.75MW to just 0.5MW within an hour after transmission line trips removed about 839MW of capacity. The blackout hit Abuja, Lagos and Benin City.",
-      "category": "disaster",
+      "id": "62386886cee8",
+      "headline": "Florida Board of Education Adopts First Major Science Standards Rewrite in 18 Years",
+      "summary": "Florida's State Board of Education voted on December 16 to adopt a rewrite of K-12 science standards, the first major revision since 2008, including explicit evolution instruction and a new \"Science of Nutrition\" strand. Full implementation is slated for the 2029-30 school year.",
+      "category": "politics",
       "severity": 2,
-      "lat": 9.08,
-      "lon": 7.49,
-      "locationName": "Nigeria",
-      "countryCode": "NG",
+      "lat": 30.4383,
+      "lon": -84.2807,
+      "locationName": "Tallahassee, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
       "sources": [
         {
-          "url": "https://allafrica.com/stories/202612170127.html",
-          "domain": "allafrica.com",
+          "url": "https://www.cfpublic.org/education/2026-12-16/florida-adopts-first-major-rewrite-of-science-standards-in-18-years",
+          "domain": "cfpublic.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.legit.ng/nigeria/1747110-breaking-national-grid-collapses-power-outage-hits-abuja-kogi-states/",
-          "domain": "legit.ng",
+          "url": "https://www.wusf.org/education/2026-12-03/theory-of-evolution-included-revised-proposal-school-science-standards",
+          "domain": "wusf.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://blueprint.ng/abuja-lagos-benin-others-nigeria-plunged-into-nationwide-blackout/",
-          "domain": "blueprint.ng",
+          "url": "https://www.clickorlando.com/news/florida/2026/12/17/new-science-standards-are-coming-to-florida-classrooms-heres-what-to-expect/",
+          "domain": "clickorlando.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-17T06:12:14.741Z",
-      "lastUpdated": "2026-12-17T06:12:14.741Z",
-      "expiresAt": "2026-12-18T18:12:14.741Z",
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "eeae968ecc23",
+      "headline": "West Virginia Supreme Court Upholds Logan County School Closure as State Board Approves 10 More Closures",
+      "summary": "The West Virginia Supreme Court granted a writ of prohibition dissolving a circuit court order that had blocked closure of South Man Elementary in Logan County. Separately, the state Board of Education voted to approve closure of 10 schools across Boone, Logan, Mingo, Nicholas, and Raleigh counties.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 37.8498,
+      "lon": -81.9926,
+      "locationName": "Logan, West Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WV",
+      "sources": [
+        {
+          "url": "https://westvirginiawatch.com/2026/12/17/wv-supreme-court-dissolves-logan-county-court-decision-in-school-closure-case/",
+          "domain": "westvirginiawatch.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wvmetronews.com/2026/12/16/west-virginia-supreme-court-rules-in-favor-of-state-logan-county-boe-in-dispute-over-south-man-elementary-school/",
+          "domain": "wvmetronews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wvgazettemail.com/news/education/wv-board-of-education-shutters-10-schools-as-closure-wave-continues-to-sweep-state/article_7fc651e6-391f-4c3d-8ccc-66699a10907b.html",
+          "domain": "wvgazettemail.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "744132adb1e0",
+      "headline": "Ohio Legislature Passes Bill Regulating Data-Center Tax Breaks and Water Use, Sends to Governor DeWine",
+      "summary": "Ohio lawmakers merged two bills and passed sweeping data-center legislation in an overnight session ending near 4am on December 17, with the Senate voting 21-11 and the House 53-40. The bill caps local tax abatements for data centers at 50% and requires community benefit agreements and water-use reporting; it now goes to Gov. DeWine.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 39.9612,
+      "lon": -82.9988,
+      "locationName": "Columbus, Ohio, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OH",
+      "sources": [
+        {
+          "url": "https://www.toledoblade.com/local/politics/2026/12/17/data-centers-1-290/stories/20261216101",
+          "domain": "toledoblade.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wlwt.com/article/ohio-lawmakers-data-center-regulation-bill-hb-646/74731448",
+          "domain": "wlwt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/",
+          "domain": "ohiocapitaljournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "506e71dd57d3",
+      "headline": "Michigan House Passes Surprise Overnight Vote Expanding FOIA to Cover Governor's Office and Legislature",
+      "summary": "The Michigan House passed Senate Bills 1 and 2 in a lame-duck session around 3am on December 17, with most Democrats having already left the floor. The bills extend the state's public records law to cover the governor's office and Legislature for the first time and now head to Gov. Whitmer.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 42.7325,
+      "lon": -84.5555,
+      "locationName": "Lansing, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.crainsdetroit.com/politics-policy/cdb-foia-governor-legislature-bills-20261217/",
+          "domain": "crainsdetroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://michiganadvance.com/2026/12/17/house-passes-foia-reform-expanding-disclosure-to-governors-office-and-the-legislature/",
+          "domain": "michiganadvance.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wmuk.org/2026-12-17/foia-bills-head-to-michigan-governor-in-lame-duck-surprise",
+          "domain": "wmuk.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "413e04a5cba0",
+      "headline": "Illinois Appellate Court Allows Highland Park Shooting Survivors' Lawsuit Against Smith & Wesson to Proceed",
+      "summary": "An Illinois Appellate Court affirmed a lower-court ruling allowing about 80 plaintiffs in 25 consolidated lawsuits from the 2022 Highland Park parade shooting to continue suing Smith & Wesson and two gun dealers. The court held that federal liability protections do not bar claims that the company's marketing targeted at-risk young men; the case is remanded to Lake County Circuit Court.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 42.1817,
+      "lon": -87.8003,
+      "locationName": "Highland Park, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://www.dailyherald.com/2026/12/12/highland-park-shooting-victims-lawsuit-can-proceed-appellate-court-says/",
+          "domain": "dailyherald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.bloomberglaw.com/litigation/mass-shooting-suits-against-smith-wesson-proceed-in-illinois",
+          "domain": "bloomberglaw.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.nprillinois.org/news/2026-12-17/survivors-from-the-highland-park-parade-shooting-can-continue-to-sue-a-gunmaker-for-damages-first-listen",
+          "domain": "nprillinois.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "47e4967591a4",
+      "headline": "Hunger Strikes Reported at Four Texas ICE Detention Facilities Over Conditions; ICE Denies Protests",
+      "summary": "Detainees at the South Texas ICE Processing Center in Pearsall, Montgomery Processing Center in Conroe, El Paso Processing Center, and T. Don Hutto Detention Center in Taylor report hunger strikes protesting unsanitary conditions, spoiled food, and inadequate medical care. ICE denies organized hunger strikes are occurring, while Detention Watch Network estimates about 1,000 detainees nationwide have been on hunger strikes since late November.",
+      "category": "society",
+      "severity": 2,
+      "lat": 28.8914,
+      "lon": -99.0945,
+      "locationName": "Pearsall, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.texastribune.org/2026/12/15/hunger-strikes-texas-ice-facilities-immigrants-detainee/",
+          "domain": "texastribune.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.tpr.org/border-immigration/2026-12-09/detainees-at-pearsall-immigration-detention-center-say-they-are-on-hunger-strike-ice-denies-protest",
+          "domain": "tpr.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ksat.com/news/texas/2026/12/15/detainees-report-hunger-strikes-at-four-texas-ice-facilities-over-living-conditions/",
+          "domain": "ksat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b844a3b6d4d7",
+      "headline": "Alaska Governor Moves to Cancel Cascade Point Ferry Terminal Amid Indigenous Sacred-Land Dispute",
+      "summary": "Alaska Gov. Jonathan Kreiss-Tomkins announced in his first budget plan that he would pull funding for the Cascade Point ferry terminal project in Berners Bay and redirect it to the Alaska Marine Highway System. The move follows sustained Lingit activist protests over ancestral village and burial grounds at the site.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 58.3019,
+      "lon": -134.4197,
+      "locationName": "Juneau, Alaska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AK",
+      "sources": [
+        {
+          "url": "https://www.ktoo.org/2026/12/15/gov-kreiss-tomkins-announces-plan-to-cancel-cascade-point-ferry-terminal-as-contention-over-cultural-sites-continues/",
+          "domain": "ktoo.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.chilkatvalleynews.com/2026/12/15/kreiss-tomkins-seeks-661-bsa-increase-cancellation-of-cascade-point-ferry-terminal-in-first-budget/",
+          "domain": "chilkatvalleynews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://khns.org/gov-kreiss-tomkins-announces-plan-to-cancel-cascade-point-ferry-terminal/",
+          "domain": "khns.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b65c02542d28",
+      "headline": "Seattle Public Schools Unveils Scaled-Back Plan to Close Nine Schools Amid Budget Shortfall",
+      "summary": "Seattle Public Schools Superintendent Ben Shuldiner presented an updated plan on December 16 to close nine schools and merge about 1,300 students and 200 staff into 11 receiving campuses starting in the 2027-2028 school year. The plan, scaled down from an October 2026 draft of 21 closures, responds to an $87-100 million budget deficit; a board vote is expected in late February or early March 2027.",
+      "category": "society",
+      "severity": 2,
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "locationName": "Seattle, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.kuow.org/education/2026-12-16/9-seattle-schools-to-close-under-updated-merger-plan",
+          "domain": "kuow.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.westsideseattle.com/robinson-papers/2026/12/16/seattle-public-schools-unveils-proposal-close-nine-schools-and-merge",
+          "domain": "westsideseattle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fox13seattle.com/news/seattle-proposes-closing-9-schools",
+          "domain": "fox13seattle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
+      "id": "baa3b08b75bd",
+      "headline": "Oregon State Police Investigate Fatal Police Shooting of Woman in Burns",
+      "summary": "A Burns Police Department officer fatally shot an adult woman on December 15 following a confrontation in the parking lot of a local convenience store. Under Oregon law, an independent multi-agency investigation is underway involving Oregon State Police, the Harney County Sheriff's Office, Hines Police Department, and the county district attorney.",
+      "category": "society",
+      "severity": 2,
+      "lat": 43.5865,
+      "lon": -119.0541,
+      "locationName": "Burns, Oregon, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OR",
+      "sources": [
+        {
+          "url": "https://bendbulletin.com/2026/12/16/oregon-state-police-investigates-burns-police-officer-who-shot-woman/",
+          "domain": "bendbulletin.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.opb.org/article/2026/12/16/burns-police-shot-woman-dies/",
+          "domain": "opb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://katu.com/newsletter-daily/burns-police-officer-shoots-kills-woman-after-confrontation",
+          "domain": "katu.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
       "isBreaking": false
     },
     {
@@ -4672,6 +5105,79 @@
       "isBreaking": false
     },
     {
+      "id": "cc6dd63fd330",
+      "headline": "Nigeria's National Electricity Grid Collapses to Near Zero, Blacking Out Major Cities",
+      "summary": "A 'major system disturbance' caused Nigeria's national grid generation to collapse from 2,830.75MW to just 0.5MW within an hour after transmission line trips removed about 839MW of capacity. The blackout hit Abuja, Lagos and Benin City.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 9.08,
+      "lon": 7.49,
+      "locationName": "Nigeria",
+      "countryCode": "NG",
+      "sources": [
+        {
+          "url": "https://allafrica.com/stories/202612170127.html",
+          "domain": "allafrica.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.legit.ng/nigeria/1747110-breaking-national-grid-collapses-power-outage-hits-abuja-kogi-states/",
+          "domain": "legit.ng",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://blueprint.ng/abuja-lagos-benin-others-nigeria-plunged-into-nationwide-blackout/",
+          "domain": "blueprint.ng",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-17T06:12:14.741Z",
+      "lastUpdated": "2026-12-17T06:12:14.741Z",
+      "expiresAt": "2026-12-18T18:12:14.741Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d53ed824092b",
+      "headline": "Winter Storm Watch Issued for Idaho Panhandle, Montana and Wyoming Mountains, Up to Three Feet of Snow Forecast",
+      "summary": "The National Weather Service issued winter storm watches on December 16 for the Idaho Panhandle, western Montana, and Washington Cascades, covering December 17-20. Forecasters expect 10-20 inches of snow, locally up to three feet in the mountains, with winds gusting to 40 mph.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 47.6777,
+      "lon": -116.7805,
+      "locationName": "Coeur d'Alene, Idaho, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ID",
+      "sources": [
+        {
+          "url": "https://govonestop.com/nws/idaho-severe-winter-storm-watch-effective-12162026-1404",
+          "domain": "govonestop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thecompanychronicle.com/story/northwest-winter-storm-watch-cascades-idaho-montana-december-18-20-2026",
+          "domain": "thecompanychronicle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-17T15:26:46.194Z",
+      "lastUpdated": "2026-12-17T15:26:46.194Z",
+      "expiresAt": "2026-12-19T03:26:46.194Z",
+      "isBreaking": false
+    },
+    {
       "id": "566b1c3b405f",
       "headline": "Colombia Agrees 10.1% Minimum Wage Increase for 2027",
       "summary": "Colombia's government, unions and employers reached a tripartite agreement raising the minimum wage by 10.1% for 2027, to about 1,927,746 pesos per month.",
@@ -4795,13 +5301,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 102,
-    "carried": 58,
-    "updated": 24,
-    "expired": 28,
+    "multiSource": 114,
+    "carried": 93,
+    "updated": 3,
+    "expired": 7,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 7.91,
-    "budgetUsd": 12
+    "costUsd": 3.86,
+    "budgetUsd": 8
   }
 }
