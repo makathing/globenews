@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:05:20.059Z",
+  "generatedAt": "2026-12-21T15:25:29.026Z",
   "mode": "daily",
   "events": [
     {
@@ -893,49 +893,6 @@
       "isBreaking": false
     },
     {
-      "id": "b2e6f98b2e71",
-      "headline": "EU and India Sign Landmark Free Trade Agreement in Brussels",
-      "summary": "The EU and India signed their first-ever free trade agreement at a summit in Brussels, the largest trade deal either side has concluded, covering roughly €180 billion in annual trade. Tariffs will be eliminated or reduced on 96.6% of EU goods exports to India, though the deal still requires European Parliament consent.",
-      "category": "economy",
-      "severity": 4,
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "locationName": "Brussels, Belgium",
-      "countryCode": "BE",
-      "sources": [
-        {
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
-          "domain": "europa.eu",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
-        },
-        {
-          "url": "https://www.thedailystar.net/business/economy/news/fta-talks-eu-begin-dec-15-4357101",
-          "domain": "thedailystar.net",
-          "reliability": 70,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-eu-begin-fta-exploratory-talks-brussels-today-1633456",
-          "domain": "tbsnews.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 73,
-      "firstSeen": "2026-12-15T06:03:32.949Z",
-      "lastUpdated": "2026-12-17T06:12:14.741Z",
-      "expiresAt": "2026-12-21T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
       "id": "19f700c08f53",
       "headline": "US Military Strike Kills Three in Caribbean Boat Interdiction, Toll Nears 253 Since September",
       "summary": "A US military strike on a vessel in the Caribbean on 17 December killed three people, part of an ongoing campaign against alleged drug-trafficking boats. The strike brings the cumulative death toll from similar US operations in the region to roughly 253 since September 2025. The campaign has drawn criticism from regional governments and human rights groups over its legality.",
@@ -1029,6 +986,38 @@
       "isBreaking": false
     },
     {
+      "id": "a9614749fa0e",
+      "headline": "Ohio Supreme Court Upholds Ban on Hormone Therapy, Puberty Blockers for Trans Youth",
+      "summary": "In a 6-1 ruling on Dec. 20, the Ohio Supreme Court's Republican majority upheld House Bill 68's ban on gender-affirming hormone therapy and puberty blockers for minors, overturning a lower court decision. The law also bars transition surgeries for minors and transgender participation in girls' and women's school sports.",
+      "category": "health",
+      "severity": 4,
+      "lat": 39.9612,
+      "lon": -82.9988,
+      "locationName": "Columbus, Ohio, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OH",
+      "sources": [
+        {
+          "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 66,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-25T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
       "id": "12464cbb8731",
       "headline": "Sudanese Army Drone Strikes Hit Nyala Night Market and Dereig Camp, Killing at Least 10 Civilians",
       "summary": "On Dec 19-20, 2026, drone strikes attributed to the Sudanese military hit the Tunkunj night market and Dereig displacement camp in RSF-held Nyala, killing at least 10 civilians including four children.",
@@ -1078,43 +1067,6 @@
       "firstSeen": "2026-12-17T06:12:14.741Z",
       "lastUpdated": "2026-12-20T06:04:21.733Z",
       "expiresAt": "2026-12-24T06:04:21.733Z",
-      "isBreaking": false
-    },
-    {
-      "id": "c320e02ab252",
-      "headline": "Flooding Across Romania, Poland, Czechia and Austria Kills 16, Forces Mass Evacuations",
-      "summary": "Torrential rain caused severe flooding and mass evacuations across Romania, Poland, the Czech Republic and Austria, killing at least 16 people. Polish Prime Minister Donald Tusk declared a disaster area, with roughly $260 million in emergency payouts announced.",
-      "category": "disaster",
-      "severity": 4,
-      "lat": 45.4353,
-      "lon": 28.008,
-      "locationName": "Galați, Romania",
-      "countryCode": "RO",
-      "sources": [
-        {
-          "url": "https://www.pbs.org/newshour/world/death-toll-rises-across-central-europe-as-torrential-rain-and-flooding-force-mass-evacuations",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.courthousenews.com/central-europe-flooding-leaves-16-dead-in-romania-poland-czech-republic-and-austria/",
-          "domain": "courthousenews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/flooding-central-europe-leaves-5-094429687.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-17T06:12:14.741Z",
-      "lastUpdated": "2026-12-17T06:12:14.741Z",
-      "expiresAt": "2026-12-21T06:12:14.741Z",
       "isBreaking": false
     },
     {
@@ -1360,84 +1312,6 @@
       "isBreaking": false
     },
     {
-      "id": "02ed05e91500",
-      "headline": "Drone Attack Near Colombian President's Helicopter Kills Two in Pasto; Petro Disputes Official Account",
-      "summary": "An explosive-laden drone allegedly targeting President Abelardo de la Espriella's helicopter missed and struck a house in Pasto, killing two civilians and critically wounding another. Four suspects linked to FARC dissidents were arrested, but former president Gustavo Petro publicly disputed that the attack occurred, accusing the government of jailing innocent people.",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 1.2136,
-      "lon": -77.2811,
-      "locationName": "Pasto, Colombia",
-      "countryCode": "CO",
-      "sources": [
-        {
-          "url": "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502",
-          "domain": "latintimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://militarnyi.com/en/news/killed-by-drone-for-colombian-president/",
-          "domain": "militarnyi.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-15/petro-niega-el-presunto-atentado-con-dron-contra-abelardo-de-la-espriella-el-atentado-no-existio-7505559/",
-          "domain": "libertaddigital.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-17T06:12:14.741Z",
-      "lastUpdated": "2026-12-17T06:12:14.741Z",
-      "expiresAt": "2026-12-21T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
-      "id": "41975560be03",
-      "headline": "ICJ Rules Myanmar Committed Genocide Against Rohingya; ICC Seeks Arrest Warrant for Min Aung Hlaing",
-      "summary": "The International Court of Justice ruled 9-6 that Myanmar committed genocide against the Rohingya, estimated to have killed around 100,000 people, marking the first-ever state genocide finding by the ICJ. Myanmar's junta leader Min Aung Hlaing separately faces an ICC arrest warrant application; Myanmar dismissed the ruling as 'unfair.'",
-      "category": "conflict",
-      "severity": 4,
-      "lat": 20.15,
-      "lon": 92.9,
-      "locationName": "Rakhine State, Myanmar",
-      "countryCode": "MM",
-      "sources": [
-        {
-          "url": "https://www.amnesty.org/en/latest/news/2026/11/historic-un-ruling-that-myanmar-committed-genocide-against-rohingya-is-rare-victory-for-survivors/",
-          "domain": "amnesty.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wral.com/news/ap/c76dc-myanmar-dismisses-un-court-ruling-finding-country-responsible-of-rohingya-genocide-as-unfair/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/",
-          "domain": "rfa.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-17T06:12:14.741Z",
-      "lastUpdated": "2026-12-17T06:12:14.741Z",
-      "expiresAt": "2026-12-21T06:12:14.741Z",
-      "isBreaking": false
-    },
-    {
       "id": "9b436fe2cc03",
       "headline": "Malaysia's Barisan Nasional Quits Anwar's Unity Government, Raising Early Election Prospect",
       "summary": "Malaysia's Barisan Nasional coalition withdrew all its ministers from Prime Minister Anwar Ibrahim's unity government, raising the prospect of an early election. The move marks a significant blow to the ruling coalition's parliamentary stability.",
@@ -1497,6 +1371,40 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-25T06:05:20.059Z",
+      "isBreaking": false
+    },
+    {
+      "id": "4614445289b2",
+      "headline": "Two Bay County, Michigan Deputies Shot, Critically Wounded; Suspect Killed in Shootout",
+      "summary": "Deputies Jacob Richardson and Chris VanHorn were shot and critically wounded during a Dec. 18 welfare check in Portsmouth Township, triggering a standoff. The suspect died exchanging gunfire with police; one deputy was reported conscious and improving by Dec. 20.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 43.5945,
+      "lon": -83.8889,
+      "locationName": "Portsmouth Township, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.wnem.com/2026/12/20/bay-county-deputies-identified-after-shooting-one-conscious-improving/",
+          "domain": "wnem.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.abc12.com/news/crime/two-police-officers-injured-in-bay-county-shooting/article_54537156-fcbe-495a-ab62-9552e11077ca.html",
+          "domain": "abc12.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-25T15:25:29.026Z",
       "isBreaking": false
     },
     {
@@ -1895,51 +1803,6 @@
       "isBreaking": false
     },
     {
-      "id": "c37d06686205",
-      "headline": "Thailand-Cambodia Border Evacuees Top 500,000 Combined as Fighting Continues",
-      "summary": "Cambodia's National Committee for Disaster Management reports more than 490,000 people evacuated, while Thailand reports over 400,000 evacuated from border provinces amid the renewed Thailand-Cambodia border conflict. The combined evacuee total now exceeds 500,000, up from the previously reported 385,000.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 14.1858,
-      "lon": 103.8336,
-      "locationName": "Oddar Meanchey, Cambodia",
-      "countryCode": "KH",
-      "sources": [
-        {
-          "url": "https://phnompenhpost.com/national/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/",
-          "domain": "phnompenhpost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/1/6/thai-army-says-cambodia-claims-new-border-strike-was-accident-amid-truce",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.reuters.com/",
-          "domain": "reuters.com",
-          "reliability": 95,
-          "bias": "center",
-          "homepage": true
-        },
-        {
-          "url": "https://www.channelnewsasia.com/",
-          "domain": "channelnewsasia.com",
-          "reliability": 80,
-          "bias": "center",
-          "homepage": true
-        }
-      ],
-      "trustScore": 78,
-      "firstSeen": "2026-12-18T06:08:43.429Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
-      "isBreaking": false
-    },
-    {
       "id": "94f05bd3fd91",
       "headline": "Suspended Arkansas Chief Justice Karen Baker Appeals Suspension, Seeks Expedited Hearing",
       "summary": "Chief Justice Karen Baker, suspended by her own Supreme Court colleagues over the bar-exam-scoring scandal, filed an appeal arguing the suspension violated due process and Amendment 66. She is asking for an expedited hearing while remaining suspended with pay.",
@@ -2071,6 +1934,52 @@
       "isBreaking": false
     },
     {
+      "id": "6da9b5cb62c1",
+      "headline": "Georgia Unemployment Breach Confirmed Part of 17-State Cyberattack Wave, No Restoration Date",
+      "summary": "Georgia's MyUI unemployment portal, offline since Dec. 15, is now confirmed linked to a broader wave of cyberattacks hitting unemployment systems in at least 17 states, with at least 7 states taking portals offline. Personal data exposure has been confirmed in multiple states, and Georgia still has no restoration timeline as unemployment payments remain paused.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 33.749,
+      "lon": -84.388,
+      "locationName": "Atlanta, Georgia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-GA",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/atlanta/news/georgia-takes-unemployment-claims-portal-offline-after-reports-of-cyberattacks-in-other-states/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/georgias-unemployment-insurance-system-goes-offline-amid-cyberattack-concerns/KLMUBEOJSBB25F753UYMYNOJGQ/",
+          "domain": "wsbtv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://roughdraftatlanta.com/2026/12/18/gdol-unemployment-system-offline/",
+          "domain": "roughdraftatlanta.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://dol.georgia.gov/blog-post/2026-12-15/unemployment-insurance-system-temporarily-offline",
+          "domain": "georgia.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 73,
+      "firstSeen": "2026-12-19T15:25:02.343Z",
+      "lastUpdated": "2026-12-20T15:25:13.672Z",
+      "expiresAt": "2026-12-22T15:25:13.672Z",
+      "isBreaking": false
+    },
+    {
       "id": "db0f0dcdb898",
       "headline": "France Protests Swell to 73,000 Amid Teen Plot Detentions Targeting Mélenchon's Party",
       "summary": "Roughly 73,000 people protested nationwide in France over cost-of-living grievances despite a 70,000-officer police deployment, with 662 arrests reported. Separately, teenagers were detained over an alleged plot targeting Jean-Luc Mélenchon's LFI party.",
@@ -2125,89 +2034,6 @@
       "firstSeen": "2026-12-19T06:06:10.815Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-23T06:05:20.059Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6da9b5cb62c1",
-      "headline": "Georgia Unemployment Breach Confirmed Part of 17-State Cyberattack Wave, No Restoration Date",
-      "summary": "Georgia's MyUI unemployment portal, offline since Dec. 15, is now confirmed linked to a broader wave of cyberattacks hitting unemployment systems in at least 17 states, with at least 7 states taking portals offline. Personal data exposure has been confirmed in multiple states, and Georgia still has no restoration timeline as unemployment payments remain paused.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 33.749,
-      "lon": -84.388,
-      "locationName": "Atlanta, Georgia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-GA",
-      "sources": [
-        {
-          "url": "https://www.cbsnews.com/atlanta/news/georgia-takes-unemployment-claims-portal-offline-after-reports-of-cyberattacks-in-other-states/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.wsbtv.com/news/local/georgias-unemployment-insurance-system-goes-offline-amid-cyberattack-concerns/KLMUBEOJSBB25F753UYMYNOJGQ/",
-          "domain": "wsbtv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://roughdraftatlanta.com/2026/12/18/gdol-unemployment-system-offline/",
-          "domain": "roughdraftatlanta.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://dol.georgia.gov/blog-post/2026-12-15/unemployment-insurance-system-temporarily-offline",
-          "domain": "georgia.gov",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 73,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-20T15:25:13.672Z",
-      "expiresAt": "2026-12-22T15:25:13.672Z",
-      "isBreaking": false
-    },
-    {
-      "id": "0e78657c5a8e",
-      "headline": "US Notifies Congress of $7.8 Billion in Arms Sales, Mostly to Israel",
-      "summary": "The US State Department formally notified Congress on Dec 18 of about $7.8 billion in arms sales, with roughly $7 billion going to Israel, including $2.8 billion in 2,000-pound bombs and bunker-penetrating warheads and a $3.2 billion Boeing guided-munitions deal. Senators Shaheen and Meeks objected, having previously placed holds on the sales.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "locationName": "Washington, D.C., United States",
-      "countryCode": "US",
-      "subdivision": "US-DC",
-      "sources": [
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-18/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.yahoo.com/news/state-department-announces-7b-arms-142631882.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.timesofisrael.com/liveblog-december-19-2026/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 68,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
       "isBreaking": false
     },
     {
@@ -2278,43 +2104,6 @@
       "isBreaking": false
     },
     {
-      "id": "a3ed17a2f4a5",
-      "headline": "Peru Landslide Death Toll Rises to 21 in Huancavelica, 13-15 Still Missing",
-      "summary": "A landslide triggered by heavy rain struck the Quinta Boliviana sector of Ascensión district, Huancavelica, Peru, on Dec 16, killing 19 to 21 people including children. As of Dec 18, 13 to 15 people remain missing and about 190 are displaced or affected, with rescue operations ongoing.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": -12.7861,
-      "lon": -74.9719,
-      "locationName": "Huancavelica, Peru",
-      "countryCode": "PE",
-      "sources": [
-        {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/17/latam-peru-huancavelica-landslide-rescue/4611797519853",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://andina.pe/agencia/noticia-tragedia-huancavelica-deslizamiento-deja-21-muertos-distrito-ascension-1104231.aspx",
-          "domain": "andina.pe",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 67,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
-      "isBreaking": false
-    },
-    {
       "id": "8c5702444153",
       "headline": "Ukraine Strikes Kerch Bridge to Crimea for Second Time in Two Months",
       "summary": "Overnight on Dec 18-19, Ukraine attacked the Kerch Bridge linking Russia to Crimea, damaging a rail arch and suspending rail traffic for hours. No critical structural damage or casualties were reported in what was the second strike on the bridge in two months.",
@@ -2342,6 +2131,99 @@
       "firstSeen": "2026-12-20T06:04:21.733Z",
       "lastUpdated": "2026-12-20T06:04:21.733Z",
       "expiresAt": "2026-12-22T06:04:21.733Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a3057f6687bb",
+      "headline": "Georgia Gov.-Elect Bottoms Reaffirms Push to Pause Data-Center Tax Breaks",
+      "summary": "Gov.-elect Keisha Lance Bottoms reaffirmed plans to use executive action to pause some state data-center tax incentives and renewed her call for a construction moratorium, after advocates delivered thousands of petition signatures. A broader repeal of the sales-tax exemption would require legislative action in January.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 33.749,
+      "lon": -84.388,
+      "locationName": "Atlanta, Georgia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-GA",
+      "sources": [
+        {
+          "url": "https://www.gpb.org/news/2026/12/09/gov-elect-keisha-lance-bottoms-promises-pause-state-incentives-for-data-centers",
+          "domain": "gpb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ajc.com/politics/2026/12/data-center-crackdown-emerges-as-keisha-lance-bottoms-first-big-test/",
+          "domain": "ajc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
+          "domain": "georgiarecorder.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.atlantanewsfirst.com/2026/12/14/gov-elect-keisha-lance-bottoms-names-chief-staff-counsel-policy-director/",
+          "domain": "atlantanewsfirst.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.savannahbusinessjournal.com/community/georgia_business_news/dec-20---governor-elect-keisha-lance-bottoms-announces-key-staff-for-governors-office/article_a934fc6e-581f-4a88-a11c-cf0dc4f10518.html",
+          "domain": "savannahbusinessjournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-12-20T15:25:13.672Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0eada0ca78d6",
+      "headline": "California Supreme Court Blocks Full Scope of Newsom's Mass Death-Row Commutation Plan",
+      "summary": "The California Supreme Court declined to approve Gov. Newsom's bid to commute all roughly 548 death sentences after the required four-justice supermajority fell one vote short in a 3-2 decision. Newsom subsequently announced he would commute 166 death sentences to life without parole before leaving office, while the broader commutation push remains blocked.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
+          "domain": "npr.org",
+          "reliability": 87,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://thehill.com/homenews/state-watch/6280902-gavin-newsom-vote-california-death-sentences-commutations/",
+          "domain": "thehill.com",
+          "reliability": 76,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2026-12-20T15:25:13.672Z",
+      "lastUpdated": "2026-12-20T15:25:13.672Z",
+      "expiresAt": "2026-12-22T15:25:13.672Z",
       "isBreaking": false
     },
     {
@@ -2435,44 +2317,6 @@
       "isBreaking": false
     },
     {
-      "id": "0eada0ca78d6",
-      "headline": "California Supreme Court Blocks Full Scope of Newsom's Mass Death-Row Commutation Plan",
-      "summary": "The California Supreme Court declined to approve Gov. Newsom's bid to commute all roughly 548 death sentences after the required four-justice supermajority fell one vote short in a 3-2 decision. Newsom subsequently announced he would commute 166 death sentences to life without parole before leaving office, while the broader commutation push remains blocked.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 38.5816,
-      "lon": -121.4944,
-      "locationName": "Sacramento, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
-          "domain": "npr.org",
-          "reliability": 87,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://thehill.com/homenews/state-watch/6280902-gavin-newsom-vote-california-death-sentences-commutations/",
-          "domain": "thehill.com",
-          "reliability": 76,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-20T15:25:13.672Z",
-      "lastUpdated": "2026-12-20T15:25:13.672Z",
-      "expiresAt": "2026-12-22T15:25:13.672Z",
-      "isBreaking": false
-    },
-    {
       "id": "b747eefdb474",
       "headline": "Report: Europe Overtakes US as World's Largest Cocaine Market Despite Record Seizures",
       "summary": "The Maritime Analysis and Operations Centre-Narcotics published its first public report in about 20 years on Dec 15, 2026, stating Europe has overtaken the US as the largest cocaine market. Members seized roughly 92 tonnes in 2025, but an estimated 700 tonnes slipped through.",
@@ -2500,36 +2344,6 @@
       "firstSeen": "2026-12-20T06:04:21.733Z",
       "lastUpdated": "2026-12-20T06:04:21.733Z",
       "expiresAt": "2026-12-22T06:04:21.733Z",
-      "isBreaking": false
-    },
-    {
-      "id": "69a71d7bc39e",
-      "headline": "Drone and Explosive Attacks Kill Six Colombian Soldiers, Wound Up to 11 More in Separate Incidents",
-      "summary": "Drone and explosive attacks killed six Colombian soldiers near Ábrego, Norte de Santander, overnight Dec 12-13, while separate drone strikes on a jungle battalion in Bolívar and in Nariño wounded nine to eleven more troops. The attacks are attributed to ELN factions, though no formal claim has been made.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 8.0886,
-      "lon": -73.2156,
-      "locationName": "Ábrego, Colombia",
-      "countryCode": "CO",
-      "sources": [
-        {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/13/latam-colombia-six-soldiers-killed-4-injured-northeastern-drone-attack/6261797209467/",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-13/separate-drone-attacks-in-colombia-kill-6-soldiers-and-wound-9-others",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 63,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
       "isBreaking": false
     },
     {
@@ -2620,6 +2434,70 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-23T06:05:20.059Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1aa4b11a8e0d",
+      "headline": "FEMA Halts All Disaster Aid to Minnesota Amid Fraud Dispute With Trump Administration",
+      "summary": "FEMA has halted all disaster-aid grants to Minnesota, with roughly $51.8 million on hold, after OMB director Russ Vought alleged rampant fraud. Two senior FEMA officials say there are no known fraud tips involving Minnesota agencies, and Gov. Tim Walz calls the move political retribution.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 44.9537,
+      "lon": -93.09,
+      "locationName": "St. Paul, Minnesota, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MN",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/minnesota-fema-disasters-omb-russ-vought-fraud/3efa263a-f8c0-11f1-bec4-04625276562d_story.html",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 58,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "500820d24ee8",
+      "headline": "Massive Storm System Threatens Snow and Travel Chaos Across Midwest and Eastern US Before Christmas",
+      "summary": "A large storm system is expected to bring snow to the upper Great Plains and Midwest, including Minneapolis, Des Moines, and Michigan's Upper Peninsula, starting as rain before transitioning to snow with high winds. The system threatens travel disruption across the eastern US during peak holiday travel on Dec. 23, with the FAA anticipating over 49,000 flights and forecasting delays.",
+      "category": "climate",
+      "severity": 3,
+      "lat": 44.9778,
+      "lon": -93.265,
+      "locationName": "Minneapolis, Minnesota, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MN",
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491",
+          "domain": "nbcnews.com",
+          "reliability": 81,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 58,
+      "firstSeen": "2026-12-20T15:25:13.672Z",
+      "lastUpdated": "2026-12-20T15:25:13.672Z",
+      "expiresAt": "2026-12-22T15:25:13.672Z",
       "isBreaking": false
     },
     {
@@ -2740,38 +2618,6 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-23T06:05:20.059Z",
-      "isBreaking": false
-    },
-    {
-      "id": "500820d24ee8",
-      "headline": "Massive Storm System Threatens Snow and Travel Chaos Across Midwest and Eastern US Before Christmas",
-      "summary": "A large storm system is expected to bring snow to the upper Great Plains and Midwest, including Minneapolis, Des Moines, and Michigan's Upper Peninsula, starting as rain before transitioning to snow with high winds. The system threatens travel disruption across the eastern US during peak holiday travel on Dec. 23, with the FAA anticipating over 49,000 flights and forecasting delays.",
-      "category": "climate",
-      "severity": 3,
-      "lat": 44.9778,
-      "lon": -93.265,
-      "locationName": "Minneapolis, Minnesota, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MN",
-      "sources": [
-        {
-          "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491",
-          "domain": "nbcnews.com",
-          "reliability": 81,
-          "bias": "center-left"
-        }
-      ],
-      "trustScore": 58,
-      "firstSeen": "2026-12-20T15:25:13.672Z",
-      "lastUpdated": "2026-12-20T15:25:13.672Z",
-      "expiresAt": "2026-12-22T15:25:13.672Z",
       "isBreaking": false
     },
     {
@@ -2935,124 +2781,6 @@
       "isBreaking": false
     },
     {
-      "id": "ca25b68232ae",
-      "headline": "Eight States Sue Trump Administration Over $1.1B Deal to Cancel New York Bight Wind Leases",
-      "summary": "Connecticut AG William Tong joined seven other state AGs in a lawsuit filed Dec 14, 2026 challenging the Trump administration's roughly $1.1-1.22 billion payment to RWE to surrender New York Bight offshore wind leases plus related California/Louisiana projects. The suit argues the deal improperly redirects public funds to fossil-fuel projects without congressional authorization.",
-      "category": "climate",
-      "severity": 3,
-      "lat": 41.7658,
-      "lon": -72.6734,
-      "locationName": "Hartford, Connecticut, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CT",
-      "sources": [
-        {
-          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-trump-deal-with-rwe-wind",
-          "domain": "ct.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://ctnewsjunkie.com/2026/12/14/ct-sues-trump-administration-over-new-york-offshore-wind-project-cancellation/",
-          "domain": "ctnewsjunkie.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://ctmirror.org/2026/12/18/ct-politics-news-offshore-wind-capitol-changes-data-privacy/",
-          "domain": "ctmirror.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
-      "isBreaking": false
-    },
-    {
-      "id": "810de5211c7b",
-      "headline": "Michigan AG Releases Final Clergy Abuse Report, Naming 156 Tied to Detroit Archdiocese",
-      "summary": "Michigan AG Dana Nessel released the final report of a nine-year statewide clergy-abuse investigation on Dec 18, 2026, covering the Archdiocese of Detroit. The 1,530-page report documents allegations against 156 individuals, including 147 priests, dating to 1950; 323 tips were received, with charges in 12 cases and 9 convictions.",
-      "category": "society",
-      "severity": 3,
-      "lat": 42.3314,
-      "lon": -83.0458,
-      "locationName": "Detroit, Michigan, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MI",
-      "sources": [
-        {
-          "url": "https://www.michigan.gov/ag/news/press-releases/2026/12/18/ag-nessel-concludes-clergy-abuse-investigation-releases-report-of-alleged-abuse",
-          "domain": "michigan.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://michiganadvance.com/2026/12/18/nessel-releases-report-into-clergy-abuse-in-detroit-archdiocese-concluding-8-year-investigation/",
-          "domain": "michiganadvance.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.clickondetroit.com/news/local/2026/12/18/archdiocese-of-detroit-responds-to-ags-final-report-on-alleged-sexual-abuse/",
-          "domain": "clickondetroit.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
-      "isBreaking": false
-    },
-    {
-      "id": "be9f05f7ed46",
-      "headline": "Gunmen Kill at Least 13 Young People in Colombia's Cauca Region in Year's 119th Massacre",
-      "summary": "Gunmen killed 13 to 15 people aged 18-23 on the night of Dec 13 in Yarumales, Padilla, Cauca, in what rights group Indepaz calls Colombia's 119th massacre of 2026. Massacre deaths this year have reached 462, compared with 256 in all of 2025; authorities have ordered an investigation.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 2.9064,
-      "lon": -76.3225,
-      "locationName": "Padilla, Colombia",
-      "countryCode": "CO",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/b14d9-gunmen-kill-at-least-13-in-attack-in-southwestern-colombia/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/en-vivo-masacre-en-padilla-cauca-y-escalada-de-atentados-con-drones-en-colombia-reacciones-y-ultimas-noticias-3609137",
-          "domain": "eltiempo.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
-      "isBreaking": false
-    },
-    {
       "id": "d336270296b9",
       "headline": "Pennsylvania Gov. Shapiro Opts State Into Trump-Backed Federal Scholarship Tax Credit Program",
       "summary": "Gov. Josh Shapiro announced Pennsylvania will opt into the federal Scholarship Tax Credit program starting 2027, becoming the 32nd state to join, potentially generating up to $700 million in scholarship donations for private-school tuition and public-school expenses via dollar-for-dollar federal tax credits up to $1,700. The move drew criticism from progressives and the state's largest teachers' union as a voucher scheme.",
@@ -3093,64 +2821,43 @@
       "isBreaking": false
     },
     {
-      "id": "0d4e3afbfb63",
-      "headline": "Colombia's House Approves 'Fiscal Rescue Law,' Revives Wealth Tax on Large Fortunes",
-      "summary": "Colombia's House of Representatives approved the Fiscal Rescue Law 102-40 on the night of Dec 19, 2026, reviving a progressive wealth tax of 0.5-1.5% through 2030 on net worth above roughly $1.09 million. The bill now goes to a conciliation commission before final passage.",
+      "id": "02e2c68570d3",
+      "headline": "Mannington Mills to Close North Carolina and Georgia Flooring Plants, Cutting Over 500 Jobs",
+      "summary": "Mannington Mills will close its McAdenville, North Carolina plant, eliminating 296 jobs, along with two Georgia plants in Dalton and Chatsworth, as it exits the residential carpet business. Layoffs take effect Dec. 27, with total losses of about 506 jobs cited to declining demand.",
       "category": "economy",
       "severity": 3,
-      "lat": 4.71,
-      "lon": -74.07,
-      "locationName": "Bogotá, Colombia",
-      "countryCode": "CO",
+      "lat": 35.2457,
+      "lon": -81.1248,
+      "locationName": "McAdenville, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
       "sources": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-s-fiscal-rescue-bill-clears-first-congressional-vote",
-          "domain": "bloomberg.com",
-          "reliability": 88,
+          "url": "https://www.ien.com/operations/video/22954248/flooring-manufacturer-to-close-3-plants-cut-500-jobs-at-christmastime",
+          "domain": "ien.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/manufacturing-plant-near-charlotte-lay-143826503.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://colombiaone.com/2026/12/19/colombias-house-approves-tax-reform-and-revives-a-wealth-tax-on-the-rich/",
-          "domain": "colombiaone.com",
+          "url": "https://www.local3news.com/local-news/200-north-georgians-to-be-laid-off-as-mannington-mills-carpet-business-dissolves/article_dad5f5d7-0c46-4adf-81f6-ce1692e1beaa.html",
+          "domain": "local3news.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 51,
-      "firstSeen": "2026-12-20T06:04:21.733Z",
-      "lastUpdated": "2026-12-20T06:04:21.733Z",
-      "expiresAt": "2026-12-22T06:04:21.733Z",
-      "isBreaking": false
-    },
-    {
-      "id": "12afe0c48dd8",
-      "headline": "Chilean Court Sentences Seven to Prison for Arson Behind 2024 Wildfires That Killed 138",
-      "summary": "A Chilean court sentenced seven firefighters and forestry workers to 21 to 38 years in prison for arson that caused the February 2024 Viña del Mar/Valparaíso wildfires, which killed 138 people and left more than 20,000 homeless. Franco Pinto received the longest sentence of 38 years.",
-      "category": "society",
-      "severity": 3,
-      "lat": -33.0472,
-      "lon": -71.6127,
-      "locationName": "Valparaíso, Chile",
-      "countryCode": "CL",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/chile-firefighters-forestry-workers-long-211830218.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
       "isBreaking": false
     },
     {
@@ -3194,43 +2901,34 @@
       "isBreaking": false
     },
     {
-      "id": "3c0b0ea688a6",
-      "headline": "AT&T to Pay $59 Million Settling 43-State Lawsuit Over Data Breaches",
-      "summary": "AT&T agreed to pay $59 million to settle claims brought by 43 state attorneys general over a 2019-2020 breach that exposed 70 million records, including 39 million Social Security numbers, and a 2024 breach exposing call and text logs. AT&T must also adopt stricter security practices.",
+      "id": "0d4e3afbfb63",
+      "headline": "Colombia's House Approves 'Fiscal Rescue Law,' Revives Wealth Tax on Large Fortunes",
+      "summary": "Colombia's House of Representatives approved the Fiscal Rescue Law 102-40 on the night of Dec 19, 2026, reviving a progressive wealth tax of 0.5-1.5% through 2030 on net worth above roughly $1.09 million. The bill now goes to a conciliation commission before final passage.",
       "category": "economy",
       "severity": 3,
-      "lat": 40.7608,
-      "lon": -111.891,
-      "locationName": "Salt Lake City, Utah, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-UT",
+      "lat": 4.71,
+      "lon": -74.07,
+      "locationName": "Bogotá, Colombia",
+      "countryCode": "CO",
       "sources": [
         {
-          "url": "https://finance.yahoo.com/technology/articles/t-dish-59-million-states-215919685.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-s-fiscal-rescue-bill-clears-first-congressional-vote",
+          "domain": "bloomberg.com",
+          "reliability": 88,
           "bias": "center"
         },
         {
-          "url": "https://www.wkyt.com/2026/12/19/kentucky-part-59-million-settlement-att-data-breach-case/",
-          "domain": "wkyt.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.spokesman.com/stories/2026/dec/17/att-pays-59-million-to-settle-state-lawsuits-over-/",
-          "domain": "spokesman.com",
+          "url": "https://colombiaone.com/2026/12/19/colombias-house-approves-tax-reform-and-revives-a-wealth-tax-on-the-rich/",
+          "domain": "colombiaone.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 51,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
+      "firstSeen": "2026-12-20T06:04:21.733Z",
+      "lastUpdated": "2026-12-20T06:04:21.733Z",
+      "expiresAt": "2026-12-22T06:04:21.733Z",
       "isBreaking": false
     },
     {
@@ -3327,65 +3025,118 @@
       "isBreaking": false
     },
     {
-      "id": "bd23d53a070b",
-      "headline": "Philippines' Marcos Nominates Vicente Sotto as VP After Duterte's Impeachment Removal",
-      "summary": "Philippine President Marcos nominated veteran Senator Vicente Sotto as vice president, following the December 17 impeachment conviction and removal of Sara Duterte. The nomination now requires congressional approval.",
-      "category": "politics",
+      "id": "ac8e6be3c552",
+      "headline": "Carnegie Mellon University Takes Systems Offline After Suspected AI-Powered Cyberattack",
+      "summary": "Carnegie Mellon University took multiple networks and services, including VPN access, offline starting Dec. 19-20 after detecting what it believes was an AI-driven cyberattack that spread rapidly overnight. The breach may have affected more than 7,000 people and appears aimed at credential theft; restoration timeline remains unclear.",
+      "category": "society",
       "severity": 3,
-      "lat": 14.5995,
-      "lon": 120.9842,
-      "locationName": "Manila, Philippines",
-      "countryCode": "PH",
+      "lat": 40.4406,
+      "lon": -79.9959,
+      "locationName": "Pittsburgh, Pennsylvania, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-PA",
       "sources": [
         {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/17/Philippines-vice-president-Sara-Duterte-ousted/9561797509044",
-          "domain": "upi.com",
+          "url": "https://www.cbsnews.com/amp/pittsburgh/news/carnegie-mellon-university-cyberattack-impacting-7000-people",
+          "domain": "cbsnews.com",
           "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.spokesman.com/stories/2026/dec/20/philippines-marcos-nominates-veteran-senator-vicen/",
-          "domain": "spokesman.com",
+          "url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+          "domain": "wpxi.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-21T06:05:20.059Z",
-      "lastUpdated": "2026-12-21T06:05:20.059Z",
-      "expiresAt": "2026-12-23T06:05:20.059Z",
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
       "isBreaking": false
     },
     {
-      "id": "1a0a068955fa",
-      "headline": "Bank of Japan Raises Rate to 1.5%, a 31-Year High, in Third 2026 Hike",
-      "summary": "The Bank of Japan's Policy Board voted 7-2 on Dec 18 to raise its policy rate a quarter point to 1.5%, effective Dec 21, marking a 31-year high and the third rate hike of 2026. Core inflation excluding fresh food hit 2.6% in November, with complementary deposit and loan rates also raised.",
-      "category": "economy",
+      "id": "39346dcbe54f",
+      "headline": "Two Foreign Nationals on FBI Terrorist Watchlist Arrested in Pennsylvania Traffic Stop",
+      "summary": "A Dec. 19 traffic stop on Route 219 in Somerset County led to the arrest of two foreign nationals wanted for questioning by the FBI's Miami field office over placement on the terrorist watchlist. One also faced 10 outstanding warrants tied to roughly $70,000 in retail thefts; both are now held on federal detainers.",
+      "category": "conflict",
       "severity": 3,
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "locationName": "Tokyo, Japan",
-      "countryCode": "JP",
+      "lat": 40.0067,
+      "lon": -79.0817,
+      "locationName": "Summit Township, Pennsylvania, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-PA",
       "sources": [
         {
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
-          "domain": "upi.com",
-          "reliability": 82,
-          "bias": "center"
+          "url": "https://www.wpxi.com/news/local/2-people-fbi-terrorist-watchlist-arrested-western-pennsylvania-police-say/TLLZTEK7BBBT3CHN6TIBOSXTHM/",
+          "domain": "wpxi.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         },
         {
-          "url": "https://tradingeconomics.com/japan/interest-rate/news/511284",
-          "domain": "tradingeconomics.com",
+          "url": "https://www.tribdem.com/news/traffic-stop-leads-to-arrest-of-pair-wanted-by-fbi/article_40e566ec-4b91-4945-ad3f-6dcc5259b48b.html",
+          "domain": "tribdem.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wtaj.com/crime/2-non-citizens-on-fbi-terrorist-list-arrested-in-somerset-county/",
+          "domain": "wtaj.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "36e12a167a8d",
+      "headline": "New Mexico Sues Lea County and Google Over $135 Billion Data Center Deal",
+      "summary": "New Mexico's Department of Justice sued Lea County, its commission, Google LLC and developers on Dec. 18 over a nearly $135 billion industrial-revenue-bond deal, known as \"Project Rancho,\" for a Google-linked data center. The lawsuit alleges the Nov. 19 county vote approving the deal violated transparency and financial laws.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 32.7026,
+      "lon": -103.136,
+      "locationName": "Hobbs, New Mexico, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NM",
+      "sources": [
+        {
+          "url": "https://sourcenm.com/2026/12/18/new-mexico-doj-sues-lea-county-google-over-135b-data-center-deal/",
+          "domain": "sourcenm.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515",
+          "domain": "abqjournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.kcbd.com/2026/12/20/new-mexico-department-justice-sues-lea-county-google-related-developers-over-data-center-deal/",
+          "domain": "kcbd.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
       "isBreaking": false
     },
     {
@@ -3430,126 +3181,34 @@
       "isBreaking": false
     },
     {
-      "id": "c09b1d12b6b8",
-      "headline": "CoreCivic Disputes Claim Nurse Was Left Alone Before Fatal Inmate Stabbing at Tennessee Prison",
-      "summary": "Nurse Elizabeth Robinson, 31, was fatally stabbed by inmate Sheridan Armstrong on Dec 9, 2026 at the CoreCivic-run South Central Correctional Facility; prosecutors are seeking the death penalty against Armstrong. CoreCivic disputes accounts that she was unaccompanied, claiming an officer intervened within seconds, while the prosecutor says the officer was on a different floor. The TBI investigation is ongoing.",
-      "category": "society",
-      "severity": 3,
-      "lat": 35.4001,
-      "lon": -87.985,
-      "locationName": "Clifton, Tennessee, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-TN",
-      "sources": [
-        {
-          "url": "https://www.wsmv.com/2026/12/15/prison-operator-says-officer-intervened-within-seconds-fatal-attack-nurse-tn-prosecutor-says-officer-was-different-floor/",
-          "domain": "wsmv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.local3news.com/local-news/tennessee/update-corecivic-disputes-reports-that-nurse-was-alone-during-fatal-inmate-attack-at-tennessee-prison/article_b45ea63a-37ce-4511-a3fa-57541b6dee7c.html",
-          "domain": "local3news.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.newschannel5.com/news/state/tennessee/wayne-county/corecivic-responds-to-nurses-killing-at-south-central-correctional-facility-in-tennessee",
-          "domain": "newschannel5.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
-      "isBreaking": false
-    },
-    {
-      "id": "963d4b539be0",
-      "headline": "Ohio Board Staff Recommend Approval of 1.7GW Gas Plant for OpenAI Data Center Campus",
-      "summary": "Ohio Power Siting Board staff recommended approval, with 51 conditions, of the 1.7GW PORTS Energy Center gas plant near the former Portsmouth uranium site on Dec 4, 2026, to power a planned 10GW OpenAI data center campus in Pike County. A public hearing was held Dec 10, and a formal evidentiary hearing is set for Jan 6, 2027, with the board's decision still pending.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 39.0631,
-      "lon": -83.0046,
-      "locationName": "Piketon, Ohio, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OH",
-      "sources": [
-        {
-          "url": "https://marcellusdrilling.com/2026/12/ohio-staff-oks-piketon-gas-plant-that-will-burn-400-mmcf-d/",
-          "domain": "marcellusdrilling.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.sciotopost.com/first-formal-hearing-on-first-component-of-pike-county-data-center-development-part-1/",
-          "domain": "sciotopost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.mahoningmatters.com/news/state/ohio/article318474994.html",
-          "domain": "mahoningmatters.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
-      "isBreaking": false
-    },
-    {
-      "id": "0723a7005aee",
-      "headline": "Texas Governor-Elect Says State Won't Expand ICE Help, Demands $7.5B Border Reimbursement",
-      "summary": "Texas Governor-elect Gina Hinojosa says the state will not assist federal immigration enforcement beyond legal requirements and is demanding $7.5 billion in federal reimbursement for state border spending. Her comments follow the San Antonio ICE shooting of an unarmed migrant, a DOJ suit against Houston over police-ICE cooperation limits, and a planned ICE holiday enforcement surge.",
+      "id": "bd23d53a070b",
+      "headline": "Philippines' Marcos Nominates Vicente Sotto as VP After Duterte's Impeachment Removal",
+      "summary": "Philippine President Marcos nominated veteran Senator Vicente Sotto as vice president, following the December 17 impeachment conviction and removal of Sara Duterte. The nomination now requires congressional approval.",
       "category": "politics",
       "severity": 3,
-      "lat": 30.2672,
-      "lon": -97.7431,
-      "locationName": "Austin, Texas, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-TX",
+      "lat": 14.5995,
+      "lon": 120.9842,
+      "locationName": "Manila, Philippines",
+      "countryCode": "PH",
       "sources": [
         {
-          "url": "https://www.click2houston.com/news/local/2026/12/17/gina-hinojosa-says-texas-wont-assist-ice-beyond-what-law-requires-demands-75-billion-in-border-funding/",
-          "domain": "click2houston.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/17/Philippines-vice-president-Sara-Duterte-ousted/9561797509044",
+          "domain": "upi.com",
+          "reliability": 82,
+          "bias": "center"
         },
         {
-          "url": "https://www.texastribune.org/2026/12/08/texas-gina-hinojosa-san-antonio-ice-shooting/",
-          "domain": "texastribune.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.houstonpublicmedia.org/articles/news/texas/2026/12/10/568856/after-san-antonio-shooting-hinojosa-says-plans-are-coming-to-rein-in-ices-role-in-texas/",
-          "domain": "houstonpublicmedia.org",
+          "url": "https://www.spokesman.com/stories/2026/dec/20/philippines-marcos-nominates-veteran-senator-vicen/",
+          "domain": "spokesman.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
+      "firstSeen": "2026-12-21T06:05:20.059Z",
+      "lastUpdated": "2026-12-21T06:05:20.059Z",
+      "expiresAt": "2026-12-23T06:05:20.059Z",
       "isBreaking": false
     },
     {
@@ -3581,68 +3240,6 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-23T06:05:20.059Z",
-      "isBreaking": false
-    },
-    {
-      "id": "a6c3dfa3c14a",
-      "headline": "UN Warns of Horn of Africa Escalation Risk as RSF Forces Mass Near Sudan-Ethiopia Border",
-      "summary": "UN Secretary-General Guterres warned of regional escalation risk as RSF forces reportedly massed near Sudan's border with Ethiopia's Amhara region in Gedaref state. Ethiopia denies backing the RSF, while UNHCR reports more than 11 million people displaced by Sudan's war as of Dec 7.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 14.03,
-      "lon": 35.38,
-      "locationName": "Gedaref, Sudan",
-      "countryCode": "SD",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://middleeastmonitor.com/20261217-sudan-displacement-rises-in-gedaref-border-areas-after-drone-attacks-launched-from-ethiopia",
-          "domain": "middleeastmonitor.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 48,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
-      "isBreaking": false
-    },
-    {
-      "id": "15eb6c8009df",
-      "headline": "Chad's Refugee Population Nears 1.5 Million as Sudanese Keep Fleeing, Aid Rations Cut",
-      "summary": "UNHCR and Chad's government project the refugee population in eastern Chad will reach 1.48 million by December 2026, with more than 90,000 new refugees, mostly women and girls, crossing from Sudan this year. The World Food Programme has cut therapeutic food rations as about 332,000 refugees face crisis-level food insecurity.",
-      "category": "society",
-      "severity": 3,
-      "lat": 13.83,
-      "lon": 20.83,
-      "locationName": "Abeche, Chad",
-      "countryCode": "TD",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.unhcr.ca/news/unhcr-calls-for-urgent-aid-and-investment-as-chad-continues-welcoming-sudanese-refugees/",
-          "domain": "unhcr.ca",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 48,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
       "isBreaking": false
     },
     {
@@ -3832,6 +3429,176 @@
       "isBreaking": false
     },
     {
+      "id": "9b1f508d8e0e",
+      "headline": "Brown University Health Posts $46 Million Operating Loss in FY2026",
+      "summary": "Brown University Health swung from a $41.2 million operating profit in FY2025 to a $46 million operating loss in FY2026, driven by a 40% jump in uncompensated care totaling $334.6 million, concentrated in its Massachusetts hospitals. The system's CFO warned that hospital-failure risk is rising.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 41.824,
+      "lon": -71.4128,
+      "locationName": "Providence, Rhode Island, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-RI",
+      "sources": [
+        {
+          "url": "https://www.beckershospitalreview.com/finance/brown-health-swings-to-46m-operating-loss-in-fy26-5-things-to-know/",
+          "domain": "beckershospitalreview.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://rhodeislandcurrent.com/2026/12/16/brown-university-health-offers-grim-financial-forecast-after-46m-loss-in-fiscal-2026/",
+          "domain": "rhodeislandcurrent.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a7b41a944f45",
+      "headline": "Chicago Delayed Shooting-Response Investigation Hits 100th Victim Since ShotSpotter Shutdown",
+      "summary": "A 61-year-old man shot in Auburn Gresham and found dead on Dec. 20 became the 100th case in CWB Chicago's investigation of delayed police and EMS responses since Mayor Brandon Johnson shut down ShotSpotter in September 2024. Victims in these cases die at roughly three times the city's overall fatality rate, and no replacement system has been deployed despite a November 2026 referendum favoring one.",
+      "category": "society",
+      "severity": 3,
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "locationName": "Chicago, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://cwbchicago.com/2026/12/saturday-homicide-marks-100th-shooting-victim-to-face-delayed-response-since-mayor-shut-down-shotspotter.html",
+          "domain": "cwbchicago.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wbez.org/government-politics/elections/2026/11/04/shotspotter-advisory-referendum-gunshot-detection-technology-brandon-johnson-opposition",
+          "domain": "wbez.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "833656e75283",
+      "headline": "Judge Allows Lawsuit Blaming Texas Abortion Ban for San Antonio Woman's Death to Proceed",
+      "summary": "Bexar County Judge Norma Gonzalez ruled Dec. 19 that a lawsuit filed by the family of Tierra Walker, who died of preeclampsia in 2024 after being unable to access an abortion at 20 weeks, can proceed, rejecting a motion to dismiss. The suit challenges the constitutionality of Texas' abortion ban.",
+      "category": "health",
+      "severity": 3,
+      "lat": 29.4241,
+      "lon": -98.4936,
+      "locationName": "San Antonio, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.texastribune.org/2026/12/19/texas-abortion-ban-lawsuit-tierra-walker-san-antonio-bexar-county/",
+          "domain": "texastribune.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.click2houston.com/news/texas/2026/12/19/lawsuit-blaming-texas-abortion-ban-for-san-antonio-womans-death-can-continue-judge-rules/",
+          "domain": "click2houston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5c24cf097c3b",
+      "headline": "Washington Gov. Ferguson Proposes $83 Billion Budget With $1.7 Billion in Cuts, No New Taxes",
+      "summary": "Gov. Bob Ferguson unveiled an $83 billion two-year operating budget on Dec. 18, cutting $1.7 billion and temporarily halving the Working Families Tax Credit to close a $4 billion shortfall without raising taxes. The plan drew criticism from the Washington Education Association over education cuts.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 47.0379,
+      "lon": -122.9007,
+      "locationName": "Olympia, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.spokesman.com/stories/2026/dec/18/no-new-taxes-17-billion-in-cuts-in-ferguons-budget/",
+          "domain": "spokesman.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://komonews.com/news/local/gov-ferguson-washington-state-budget-pitches-no-new-taxes-budget-17b-in-cuts",
+          "domain": "komonews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c4db30f13898",
+      "headline": "California Posts Largest Population Decline of Any US State, First Drop Since Pandemic",
+      "summary": "New Census Bureau estimates show California lost about 129,000 residents between July 2025 and July 2026, its first population decline since the pandemic. The drop was driven by a reversal to negative international migration, with 47 of 59 counties losing residents even as San Francisco-area tech hubs gained population.",
+      "category": "society",
+      "severity": 3,
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "locationName": "Sacramento, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.sfchronicle.com/california/article/population-decline-data-22240407.php",
+          "domain": "sfchronicle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.edhat.com/california/news/california-population-decline-migration-reversal/",
+          "domain": "edhat.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T15:25:29.026Z",
+      "isBreaking": false
+    },
+    {
       "id": "849498c26767",
       "headline": "December Storm Kills Four, Causes Near $1 Billion in Damage Across Southern California",
       "summary": "A 'once-in-a-decade' storm triggered flash floods and mudslides across Southern California, killing four people and causing nearly $1 billion in damage. Governor Newsom declared a disaster for Los Angeles and Ventura counties.",
@@ -3862,72 +3629,6 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-23T06:05:20.059Z",
-      "isBreaking": false
-    },
-    {
-      "id": "52b4bde8aecb",
-      "headline": "Drought Affects 6 Million Ethiopians Directly, 9.1 Million Face Overlapping Humanitarian Risks",
-      "summary": "The IFRC says 6 million Ethiopians are directly affected by drought and 9.1 million face overlapping humanitarian risks across more than 90 districts, prompting a $20 million emergency appeal. A separate Tigray government assessment found 3.9 million people, over half the region, need emergency food assistance through December.",
-      "category": "climate",
-      "severity": 3,
-      "lat": 13.4967,
-      "lon": 39.4753,
-      "locationName": "Mekelle, Ethiopia",
-      "countryCode": "ET",
-      "sources": [
-        {
-          "url": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/",
-          "domain": "addisstandard.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.climatecentre.org/18551/ifrc-launches-emergency-appeal-as-drought-to-flood-sequence-threatens-ethiopia/",
-          "domain": "climatecentre.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-19T06:06:10.815Z",
-      "lastUpdated": "2026-12-19T06:06:10.815Z",
-      "expiresAt": "2026-12-21T06:06:10.815Z",
-      "isBreaking": false
-    },
-    {
-      "id": "d5112ea6f958",
-      "headline": "Cyberattack on Payroll Vendor Leaves Arizona Owing $665 Million to Unpaid Vendors",
-      "summary": "A Dec 8 cyberattack on CGI, the vendor running Arizona's AZ360 HR/financial system, disrupted payroll for about 39,000 state employees and halted vendor payments. As of Dec 19, roughly $665 million in vendor payments remain outstanding, leaving psychologists, foster parents and workers'-compensation recipients unpaid before Christmas.",
-      "category": "economy",
-      "severity": 3,
-      "lat": 33.4484,
-      "lon": -112.074,
-      "locationName": "Phoenix, Arizona, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AZ",
-      "sources": [
-        {
-          "url": "https://www.azfamily.com/2026/12/19/arizona-vendors-remain-unpaid-after-cyberattack-state-payroll-contractor/",
-          "domain": "azfamily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kjzz.org/politics/2026-12-14/some-arizonans-arent-receiving-workers-compensation-payments-after-cyberattack",
-          "domain": "kjzz.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-19T15:25:02.343Z",
-      "lastUpdated": "2026-12-19T15:25:02.343Z",
-      "expiresAt": "2026-12-21T15:25:02.343Z",
       "isBreaking": false
     },
     {
@@ -4067,6 +3768,54 @@
       "isBreaking": false
     },
     {
+      "id": "e677208d27d9",
+      "headline": "Hochul Vetoes NY Surveillance Pricing Ban and Rural Suicide Prevention Council Bill Among Dozens of Vetoes",
+      "summary": "Gov. Kathy Hochul vetoed a bill banning algorithmic surveillance pricing after talks with sponsors and AG Letitia James collapsed, though a parallel NYC ban took effect regardless. She also vetoed, for a second time, a bipartisan Rural Suicide Prevention Council bill that passed unanimously in both chambers, grouping it with 26 other bills over cost concerns.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 42.6526,
+      "lon": -73.7562,
+      "locationName": "Albany, New York, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NY",
+      "sources": [
+        {
+          "url": "https://www.nbcnewyork.com/new-york/hochul-vetoes-new-york-bill-banning-surveillance-pricing/6586758/",
+          "domain": "nbcnewyork.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "domain": "techcrunch.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fingerlakes1.com/2026/12/16/hochul-vetoes-rural-suicide-prevention-bill-again-as-lawmakers-turn-to-state-budget/",
+          "domain": "fingerlakes1.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://hornellsun.com/2026/12/17/helming-omara-palmesano-condemn-governor-hochuls-veto-of-unanimously-passed-rural-suicide-prevention-bill/",
+          "domain": "hornellsun.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 57,
+      "firstSeen": "2026-12-20T15:25:13.672Z",
+      "lastUpdated": "2026-12-20T15:25:13.672Z",
+      "expiresAt": "2026-12-22T03:25:13.672Z",
+      "isBreaking": false
+    },
+    {
       "id": "c243aaecc498",
       "headline": "Argentina's CGT Calls Four-Hour National Strike for Dec 21 Amid Primaries Fight",
       "summary": "Argentina's CGT labor confederation approved a four-hour nationwide work stoppage for Dec 21, 2026, protesting wage caps and withheld union health-plan funding. It follows Congress's Dec 16 approval of a Milei-backed reform suspending the 2027 primaries.",
@@ -4143,54 +3892,6 @@
       "isBreaking": false
     },
     {
-      "id": "e677208d27d9",
-      "headline": "Hochul Vetoes NY Surveillance Pricing Ban and Rural Suicide Prevention Council Bill Among Dozens of Vetoes",
-      "summary": "Gov. Kathy Hochul vetoed a bill banning algorithmic surveillance pricing after talks with sponsors and AG Letitia James collapsed, though a parallel NYC ban took effect regardless. She also vetoed, for a second time, a bipartisan Rural Suicide Prevention Council bill that passed unanimously in both chambers, grouping it with 26 other bills over cost concerns.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 42.6526,
-      "lon": -73.7562,
-      "locationName": "Albany, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.nbcnewyork.com/new-york/hochul-vetoes-new-york-bill-banning-surveillance-pricing/6586758/",
-          "domain": "nbcnewyork.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-          "domain": "techcrunch.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.fingerlakes1.com/2026/12/16/hochul-vetoes-rural-suicide-prevention-bill-again-as-lawmakers-turn-to-state-budget/",
-          "domain": "fingerlakes1.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://hornellsun.com/2026/12/17/helming-omara-palmesano-condemn-governor-hochuls-veto-of-unanimously-passed-rural-suicide-prevention-bill/",
-          "domain": "hornellsun.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-12-20T15:25:13.672Z",
-      "lastUpdated": "2026-12-20T15:25:13.672Z",
-      "expiresAt": "2026-12-22T03:25:13.672Z",
-      "isBreaking": false
-    },
-    {
       "id": "94297bb82fa7",
       "headline": "Powerful Storm Threatens Major Christmas-Week Travel Disruptions Across US East Coast",
       "summary": "Forecasters warn a powerful storm could disrupt travel across the eastern and central United States during the Christmas holiday period, from December 23 to 25. Airports and road corridors from Washington to Boston could see significant delays.",
@@ -4219,36 +3920,6 @@
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-22T18:05:20.059Z",
-      "isBreaking": false
-    },
-    {
-      "id": "a85cddc7c862",
-      "headline": "Romblon Sea Turtle Die-Off Rises to 232 Since Late November; Cause Still Undetermined",
-      "summary": "Since Nov 27, 2026, 232 dead sea turtles have washed ashore across 10 municipalities of Romblon province in the Philippines. The Department of Environment and Natural Resources and Department of Agriculture are investigating illegal fishing, entanglement, disease and marine toxins, with necropsy results inconclusive as of Dec 19.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 12.5778,
-      "lon": 122.2695,
-      "locationName": "Romblon, Philippines",
-      "countryCode": "PH",
-      "sources": [
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/15/140-dead-turtles-have-washed-ashore-philippines-nobody-knows-why/",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://newsinfo.inquirer.net/2360382/romblon-sea-turtle-deaths-rise-to-232-in-10-towns",
-          "domain": "inquirer.net",
-          "reliability": 72,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-20T06:04:21.733Z",
-      "lastUpdated": "2026-12-20T06:04:21.733Z",
-      "expiresAt": "2026-12-21T18:04:21.733Z",
       "isBreaking": false
     },
     {
@@ -4332,6 +4003,36 @@
       "isBreaking": false
     },
     {
+      "id": "a85cddc7c862",
+      "headline": "Romblon Sea Turtle Die-Off Rises to 232 Since Late November; Cause Still Undetermined",
+      "summary": "Since Nov 27, 2026, 232 dead sea turtles have washed ashore across 10 municipalities of Romblon province in the Philippines. The Department of Environment and Natural Resources and Department of Agriculture are investigating illegal fishing, entanglement, disease and marine toxins, with necropsy results inconclusive as of Dec 19.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 12.5778,
+      "lon": 122.2695,
+      "locationName": "Romblon, Philippines",
+      "countryCode": "PH",
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/15/140-dead-turtles-have-washed-ashore-philippines-nobody-knows-why/",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://newsinfo.inquirer.net/2360382/romblon-sea-turtle-deaths-rise-to-232-in-10-towns",
+          "domain": "inquirer.net",
+          "reliability": 72,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-20T06:04:21.733Z",
+      "lastUpdated": "2026-12-20T06:04:21.733Z",
+      "expiresAt": "2026-12-21T18:04:21.733Z",
+      "isBreaking": false
+    },
+    {
       "id": "dae23036a983",
       "headline": "Indiana Supreme Court Releases Opinion Explaining Reversal in 3-Vote GOP Primary Recount Case",
       "summary": "The Indiana Supreme Court, voting 4-1, released its full written opinion explaining its order finding the state Recount Commission abused its discretion by disallowing six ballots lacking a clerk's stamp in Sen. Spencer Deery's primary against a Trump-endorsed challenger. The ruling found no evidence of fraud and upheld Deery as the 3-vote winner in Senate District 23.",
@@ -4369,37 +4070,6 @@
       "firstSeen": "2026-12-20T15:25:13.672Z",
       "lastUpdated": "2026-12-20T15:25:13.672Z",
       "expiresAt": "2026-12-22T03:25:13.672Z",
-      "isBreaking": false
-    },
-    {
-      "id": "b05b330fc5d9",
-      "headline": "Argentina Recalls Ambassador to Chile Over Falklands-Bound Cargo Ship Dispute",
-      "summary": "Argentina's foreign ministry ordered its ambassador home from Santiago after a Chilean-flagged cargo ship, the Danstar, planned a voyage to the Falkland Islands without what Buenos Aires says was required prior authorization. Chile rejected the claim, citing its sovereignty over the Strait of Magellan.",
-      "category": "politics",
-      "severity": 2,
-      "lat": -34.6037,
-      "lon": -58.3816,
-      "locationName": "Buenos Aires, Argentina",
-      "countryCode": "AR",
-      "sources": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat",
-          "domain": "bloomberg.com",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://en.mercopress.com/2026/12/13/argentina-replaces-ambassador-to-chile-amid-row-over-falklands-cargo-ship",
-          "domain": "mercopress.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-21T06:05:20.059Z",
-      "lastUpdated": "2026-12-21T06:05:20.059Z",
-      "expiresAt": "2026-12-22T18:05:20.059Z",
       "isBreaking": false
     },
     {
@@ -4523,31 +4193,31 @@
       "isBreaking": false
     },
     {
-      "id": "2e1bfb989672",
-      "headline": "EU Salmonella Outbreak Tied to Sicilian Cherry Tomatoes Grows to 270 Cases in 14 Countries",
-      "summary": "A multi-country salmonellosis outbreak across the EU and EEA, traced to cherry tomatoes grown in Sicily, Italy, has reached 270 cases across 14 countries. ECDC's latest update was issued November 25, 2026, and the outbreak recurs seasonally.",
-      "category": "health",
+      "id": "b05b330fc5d9",
+      "headline": "Argentina Recalls Ambassador to Chile Over Falklands-Bound Cargo Ship Dispute",
+      "summary": "Argentina's foreign ministry ordered its ambassador home from Santiago after a Chilean-flagged cargo ship, the Danstar, planned a voyage to the Falkland Islands without what Buenos Aires says was required prior authorization. Chile rejected the claim, citing its sovereignty over the Strait of Magellan.",
+      "category": "politics",
       "severity": 2,
-      "lat": 37.5999,
-      "lon": 14.0154,
-      "locationName": "Sicily, Italy",
-      "countryCode": "IT",
+      "lat": -34.6037,
+      "lon": -58.3816,
+      "locationName": "Buenos Aires, Argentina",
+      "countryCode": "AR",
       "sources": [
         {
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25",
-          "domain": "europa.eu",
-          "reliability": 85,
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat",
+          "domain": "bloomberg.com",
+          "reliability": 88,
           "bias": "center"
         },
         {
-          "url": "https://www.foodsafetynews.com/2026/10/eu-wide-seasonal-salmonella-outbreak-strikes-again/",
-          "domain": "foodsafetynews.com",
+          "url": "https://en.mercopress.com/2026/12/13/argentina-replaces-ambassador-to-chile-amid-row-over-falklands-cargo-ship",
+          "domain": "mercopress.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 50,
+      "trustScore": 51,
       "firstSeen": "2026-12-21T06:05:20.059Z",
       "lastUpdated": "2026-12-21T06:05:20.059Z",
       "expiresAt": "2026-12-22T18:05:20.059Z",
@@ -4587,34 +4257,149 @@
       "isBreaking": false
     },
     {
-      "id": "e55ef7d0d8ca",
-      "headline": "Thousands March in Tbilisi Against New Stray-Animal Euthanasia Law",
-      "summary": "Thousands of protesters marched in Tbilisi against a newly passed law permitting euthanasia of stray animals, folding the issue into Georgia's broader ongoing pro-EU protest movement. The law was passed on December 10.",
-      "category": "politics",
+      "id": "2e1bfb989672",
+      "headline": "EU Salmonella Outbreak Tied to Sicilian Cherry Tomatoes Grows to 270 Cases in 14 Countries",
+      "summary": "A multi-country salmonellosis outbreak across the EU and EEA, traced to cherry tomatoes grown in Sicily, Italy, has reached 270 cases across 14 countries. ECDC's latest update was issued November 25, 2026, and the outbreak recurs seasonally.",
+      "category": "health",
       "severity": 2,
-      "lat": 41.7151,
-      "lon": 44.8271,
-      "locationName": "Tbilisi, Georgia",
-      "countryCode": "GE",
+      "lat": 37.5999,
+      "lon": 14.0154,
+      "locationName": "Sicily, Italy",
+      "countryCode": "IT",
       "sources": [
         {
-          "url": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119",
-          "domain": "abcnews.com",
-          "reliability": 82,
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25",
+          "domain": "europa.eu",
+          "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://civil.ge/archives/764774",
-          "domain": "civil.ge",
+          "url": "https://www.foodsafetynews.com/2026/10/eu-wide-seasonal-salmonella-outbreak-strikes-again/",
+          "domain": "foodsafetynews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 50,
+      "firstSeen": "2026-12-21T06:05:20.059Z",
+      "lastUpdated": "2026-12-21T06:05:20.059Z",
+      "expiresAt": "2026-12-22T18:05:20.059Z",
+      "isBreaking": false
+    },
+    {
+      "id": "cc8c1ec634cf",
+      "headline": "Georgia Supreme Court Declines to Hear Hancock County Landowners' Railroad Eminent Domain Appeal",
+      "summary": "The Georgia Supreme Court on Dec. 18 declined to review a challenge from Hancock County landowners fighting Sandersville Railroad's eminent-domain rail spur, leaving intact lower-court rulings that upheld the Public Service Commission's approval. Landowners, backed by the Institute for Justice, argued the project chiefly benefits a private kaolin-mining customer.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 33.2782,
+      "lon": -82.9763,
+      "locationName": "Sparta, Georgia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-GA",
+      "sources": [
+        {
+          "url": "https://www.wrdw.com/video/2026/12/18/georgia-supreme-court-declines-hear-sparta-landowners-railroad-dispute/",
+          "domain": "wrdw.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.atlantanewsfirst.com/2026/12/17/sparta-landowners-ask-georgia-supreme-court-halt-railroad-work-amid-eminent-domain-fight/",
+          "domain": "atlantanewsfirst.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/georgia-supreme-court-declines-review-of-hanson-spur-railroad-case-302971948.html",
+          "domain": "prnewswire.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-21T06:05:20.059Z",
-      "lastUpdated": "2026-12-21T06:05:20.059Z",
-      "expiresAt": "2026-12-22T18:05:20.059Z",
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T03:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "1474b9a6116c",
+      "headline": "Hawaii County Council Unanimously Passes Bill Effectively Banning Hyperscale Data Centers on Big Island",
+      "summary": "The Hawaii County Council unanimously passed Bill 170 on final reading Dec. 17 in Hilo, defining \"hyperscale data centers\" by electrical capacity and excluding them from all zoning districts on the Big Island, with carve-outs for healthcare, academic and telecom uses. The bill now goes to Mayor Kimo Alameda.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 19.7074,
+      "lon": -155.0885,
+      "locationName": "Hilo, Hawaii, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-HI",
+      "sources": [
+        {
+          "url": "https://www.hawaiitribune-herald.com/2026/12/17/hawaii-news/councty-council-passes-ban-on-data-centers/",
+          "domain": "hawaiitribune-herald.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/20/hawaii-county-council-unanimously-approves-bill-block-large-data-centers/",
+          "domain": "hawaiinewsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/18/hawaii-news/hawaii-county-council-approves-ban-on-large-data-centers/",
+          "domain": "staradvertiser.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T03:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "2c21d755ed5e",
+      "headline": "New Report on Santa Barbara Half Marathon Illness Finds Positive Drug Screens, Conflicting With Official Heat Finding",
+      "summary": "About 30 of roughly 7,500 runners at the Nov. 8, 2026 Santa Barbara Half Marathon were hospitalized, and officials concluded in late November that heat-related illness was the likely cause. A new report published around Dec. 20 revealed at least six sickened runners tested positive for amphetamines, cannabinoids or benzodiazepines, conflicting with the official heat explanation.",
+      "category": "health",
+      "severity": 2,
+      "lat": 34.4208,
+      "lon": -119.6982,
+      "locationName": "Santa Barbara, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://abcnews.com/Health/heat-related-illness-30-santa-barbara-half-marathon/story?id=138529932",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.newspress.com/2026/11/28/officials-say-heat-temperature-change-likely-caused-santa-barbara-half-marathon-runners-to-fall-ill/",
+          "domain": "newspress.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T03:25:29.026Z",
       "isBreaking": false
     },
     {
@@ -4647,47 +4432,6 @@
         {
           "url": "https://www.vermontpublic.org/local-news/2026-12-17/scott-administration-abandons-technology-project-after-4-years-and-18m",
           "domain": "vermontpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-20T15:25:13.672Z",
-      "lastUpdated": "2026-12-20T15:25:13.672Z",
-      "expiresAt": "2026-12-22T03:25:13.672Z",
-      "isBreaking": false
-    },
-    {
-      "id": "a3057f6687bb",
-      "headline": "Georgia Gov.-Elect Keisha Lance Bottoms Names Chief of Staff, Senior Administration Team",
-      "summary": "Gov.-elect Keisha Lance Bottoms announced her first senior appointments: Philip Gilman as Chief of Staff, Robyn Crittenden as Executive Counsel, and former state Sen. Jen Jordan as Senior Legislative and Policy Director. Bottoms is set to be inaugurated Jan. 12.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 33.749,
-      "lon": -84.388,
-      "locationName": "Atlanta, Georgia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-GA",
-      "sources": [
-        {
-          "url": "https://www.atlantanewsfirst.com/2026/12/14/gov-elect-keisha-lance-bottoms-names-chief-staff-counsel-policy-director/",
-          "domain": "atlantanewsfirst.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ajc.com/politics/2026/12/keisha-lance-bottoms-turns-to-familiar-faces-to-help-run-georgia-government/",
-          "domain": "ajc.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.savannahbusinessjournal.com/community/georgia_business_news/dec-20---governor-elect-keisha-lance-bottoms-announces-key-staff-for-governors-office/article_a934fc6e-581f-4a88-a11c-cf0dc4f10518.html",
-          "domain": "savannahbusinessjournal.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
@@ -4782,6 +4526,37 @@
       "isBreaking": false
     },
     {
+      "id": "e55ef7d0d8ca",
+      "headline": "Thousands March in Tbilisi Against New Stray-Animal Euthanasia Law",
+      "summary": "Thousands of protesters marched in Tbilisi against a newly passed law permitting euthanasia of stray animals, folding the issue into Georgia's broader ongoing pro-EU protest movement. The law was passed on December 10.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 41.7151,
+      "lon": 44.8271,
+      "locationName": "Tbilisi, Georgia",
+      "countryCode": "GE",
+      "sources": [
+        {
+          "url": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://civil.ge/archives/764774",
+          "domain": "civil.ge",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-21T06:05:20.059Z",
+      "lastUpdated": "2026-12-21T06:05:20.059Z",
+      "expiresAt": "2026-12-22T18:05:20.059Z",
+      "isBreaking": false
+    },
+    {
       "id": "d0bb0b7d6b3a",
       "headline": "UK PM Burnham Demands Leak Inquiry After Briefings Attacked King Over Lords Abolition Plan",
       "summary": "UK Prime Minister Burnham called for an inquiry into unauthorized briefings that criticized King Charles over a proposed House of Lords abolition plan. He said the leaks against the monarch must stop immediately.",
@@ -4841,6 +4616,74 @@
       "firstSeen": "2026-12-20T06:04:21.733Z",
       "lastUpdated": "2026-12-20T06:04:21.733Z",
       "expiresAt": "2026-12-21T18:04:21.733Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e59ab3db686e",
+      "headline": "Massachusetts Gov. Healey Faces Dec. 31 Deadline on Federal School Voucher Opt-In",
+      "summary": "Gov. Maura Healey must decide by Dec. 31 whether Massachusetts opts into the federal Trump-backed Scholarship Tax Credit Program. Teachers unions are urging rejection while Catholic education advocates push for opt-in; Healey said Dec. 15 she is \"getting closer\" to a decision.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "locationName": "Boston, Massachusetts, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MA",
+      "sources": [
+        {
+          "url": "https://www.masslive.com/politics/2026/10/this-trump-backed-school-choice-push-has-put-mass-gov-healey-in-a-campaign-season-squeeze.html",
+          "domain": "masslive.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wwlp.com/news/massachusetts/massbudget-state-should-skip-federal-school-voucher-program/",
+          "domain": "wwlp.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T03:25:29.026Z",
+      "isBreaking": false
+    },
+    {
+      "id": "59d40761e113",
+      "headline": "South Carolina's Santee River Remains at Minor Flood Stage After Multi-Day Rain",
+      "summary": "The Santee River near Jamestown exceeded flood stage on Dec. 16 and remained in minor flood, around 12.6-12.7 feet, as of Dec. 21, prompting an NWS flood warning covering Georgetown, Berkeley and Williamsburg counties. Several dirt roads are impassable, but no evacuations have been ordered.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 33.2527,
+      "lon": -79.6442,
+      "locationName": "Jamestown, South Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-SC",
+      "sources": [
+        {
+          "url": "https://www.counton2.com/news/nws-issues-flood-warning-for-santee-river-near-jamestown-beginning-wednesday/",
+          "domain": "counton2.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://govonestop.com/nws/south-carolina-severe-flood-warning-effective-12212026-0506",
+          "domain": "govonestop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-21T15:25:29.026Z",
+      "lastUpdated": "2026-12-21T15:25:29.026Z",
+      "expiresAt": "2026-12-23T03:25:29.026Z",
       "isBreaking": false
     },
     {
@@ -5210,13 +5053,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 127,
-    "carried": 86,
-    "updated": 9,
-    "expired": 30,
+    "multiSource": 123,
+    "carried": 108,
+    "updated": 1,
+    "expired": 21,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 7.96,
-    "budgetUsd": 12
+    "costUsd": 4.3,
+    "budgetUsd": 8
   }
 }
