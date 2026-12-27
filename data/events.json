@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:05:39.825Z",
+  "generatedAt": "2026-12-27T15:25:15.882Z",
   "mode": "daily",
   "events": [
     {
@@ -1263,41 +1263,43 @@
       "isBreaking": false
     },
     {
-      "id": "0dac884998af",
-      "headline": "Militant Attack on Pakistan's Reko Diq Mine Sparks India-Afghanistan Accusations",
-      "summary": "A December 4-5 attack by Balochistan Liberation Front militants on the Reko Diq mine camp killed about 10 people, prompting Barrick Mining to declare force majeure and evacuate staff on December 18. Pakistan's military publicly accused India's intelligence agency of orchestrating the attack via Afghan handlers, which India denies, and conducted retaliatory airstrikes in Afghanistan's Nimroz province.",
-      "category": "conflict",
+      "id": "c5afb632973a",
+      "headline": "Woman and Three Children Killed in Mass Stabbing at St. Petersburg Apartment",
+      "summary": "On Dec 26, 2026, a man called 911 saying he had killed his family; police found a 34-year-old woman and three children, ages 7, 9 and 10, fatally stabbed at an apartment complex in St. Petersburg, Florida. Two other children were stabbed but survived; suspect Jonathan Gilmore Haight, 38, inflicted self-stab wounds and was hospitalized. He had a prior domestic violence charge and the couple had filed for divorce in October.",
+      "category": "society",
       "severity": 4,
-      "lat": 28.93,
-      "lon": 62.92,
-      "locationName": "Reko Diq, Balochistan, Pakistan",
-      "countryCode": "PK",
+      "lat": 27.77,
+      "lon": -82.64,
+      "locationName": "St. Petersburg, Florida, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-FL",
       "sources": [
         {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month",
-          "domain": "usnews.com",
-          "reliability": 75,
+          "url": "https://www.yahoo.com/news/us/articles/3-young-children-woman-killed-163830827.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
           "bias": "center"
         },
         {
-          "url": "https://www.dawn.com/news/2052793",
-          "domain": "dawn.com",
+          "url": "https://wtop.com/national/2026/12/four-killed-including-three-children-in-stabbing-in-florida-apartment/",
+          "domain": "wtop.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.brecorder.com/news/40454736/diplomats-informed-india-afghanistan-involved-in-reko-diq-attack",
-          "domain": "brecorder.com",
+          "url": "https://www.wusf.org/local-state/2026-12-26/three-children-are-among-4-killed-in-a-stabbing-at-an-apartment-in-florida",
+          "domain": "wusf.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 53,
-      "firstSeen": "2026-12-23T06:08:47.504Z",
-      "lastUpdated": "2026-12-23T06:08:47.504Z",
-      "expiresAt": "2026-12-27T06:08:47.504Z",
+      "trustScore": 51,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-31T15:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -1502,200 +1504,6 @@
       "isBreaking": false
     },
     {
-      "id": "d9460b8b9c94",
-      "headline": "Right-Wing Rioters Block Tel Aviv's Ayalon Highway for Seven Hours; 100 Arrested",
-      "summary": "Religious and right-wing demonstrators protesting PM Gadi Eisenkot's government blocked the Ayalon Highway overnight December 26-27, torching a police van and clashing with police. About 100 people were arrested and 31 officers injured before the highway reopened around 4am.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "locationName": "Tel Aviv, Israel",
-      "countryCode": "IL",
-      "sources": [
-        {
-          "url": "https://www.timesofisrael.com/liveblog-december-26-2026/",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
-          "domain": "haaretz.com",
-          "reliability": 80,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
-          "domain": "pbs.org",
-          "reliability": 87,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 80,
-      "firstSeen": "2026-12-26T06:03:18.003Z",
-      "lastUpdated": "2026-12-27T06:05:39.825Z",
-      "expiresAt": "2026-12-29T06:05:39.825Z",
-      "isBreaking": false
-    },
-    {
-      "id": "6289a5def510",
-      "headline": "Libya's Tripoli-Based Council Rejects Saddam Haftar's Appointment as LNA Commander",
-      "summary": "Libya's Tripoli-based High Council of State and a rival chamber formally rejected, on Dec 22, the Benghazi-based House of Representatives' appointment of Saddam Haftar as LNA commander, with swearing-in due Dec 28. They called it a unilateral move entrenching division and appealed to the UN to oppose it.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 32.89,
-      "lon": 13.19,
-      "locationName": "Tripoli, Libya",
-      "countryCode": "LY",
-      "sources": [
-        {
-          "url": "https://www.africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army/",
-          "domain": "africanews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/libyas-tripoli-parliament-rejects-rival-151818234.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.arabnews.com/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief-3017457",
-          "domain": "arabnews.com",
-          "reliability": 64,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://von.gov.ng/us-hails-saddam-haftars-appointment-as-eastern-army-commander/",
-          "domain": "von.gov.ng",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://english.alarabiya.net/News/middle-east/2026/12/22/us-welcomes-saddam-haftar-s-appointment-as-east-libya-army-chief",
-          "domain": "alarabiya.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-22/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.al-monitor.com/originals/2026/12/libyas-tripoli-parliament-rejects-rival-chambers-appointment-army-chief",
-          "domain": "al-monitor.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 80,
-      "firstSeen": "2026-12-23T06:08:47.504Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "aad7706b1a2c",
-      "headline": "Hasina's Camp Signals Dhaka Return by Dec 27-28; Bangladesh Says Entry Barred Without Extradition",
-      "summary": "As of Dec 23-24, 2026, Sheikh Hasina's aides say she plans to fly Kolkata-Dhaka on Dec 27 or fall back to crossing the Petrapole-Benapole land border by Dec 28. Bangladesh's interim government says she has no valid travel document and can only return via formal extradition; security forces are on alert, though no deaths or clashes have been confirmed yet.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 23.81,
-      "lon": 90.41,
-      "locationName": "Dhaka, Bangladesh",
-      "countryCode": "BD",
-      "sources": [
-        {
-          "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.theweek.in/news/world/2026/12/24/sheikh-hasina-return-to-bangladesh-weekend.html",
-          "domain": "theweek.in",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://english.zeenews.com/world/article-sheikh-hasina-bangladesh-return-december-27-kolkata-dhaka-flight-petrapole-border-3165783",
-          "domain": "zeenews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/bangladeshs-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/",
-          "domain": "tribuneindia.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://m.thewire.in/article/diplomacy/india-calls-for-restraint-bangladesh-clashes-hasina-new-return-dates",
-          "domain": "thewire.in",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.thedailystar.net/news/bangladesh/news/darshana-border-bgb-steps-security-after-drone-spotted-4367531",
-          "domain": "thedailystar.net",
-          "reliability": 70,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.dhakatribune.com/bangladesh/428253/bgb-fires-three-shots-at-drone-spotted-in",
-          "domain": "dhakatribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://asia.nikkei.com/politics/5-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters",
-          "domain": "nikkei.com",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 80,
-      "firstSeen": "2026-12-20T06:04:21.733Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
       "id": "2fbc347923ce",
       "headline": "DOJ Files Second Lawsuit Against Connecticut, Targeting License-Plate-Reader Restrictions on ICE",
       "summary": "The Justice Department sued Connecticut a second time over SB 397, challenging provisions restricting where federal immigration officers can make civil arrests and barring agencies from sharing license-plate-reader data with ICE. The filing follows a partial federal win this month on face-covering rules; DOJ also challenges a provision letting citizens sue ICE agents.",
@@ -1746,6 +1554,48 @@
       "firstSeen": "2026-12-24T15:23:54.815Z",
       "lastUpdated": "2026-12-26T15:24:04.329Z",
       "expiresAt": "2026-12-28T15:24:04.329Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d9460b8b9c94",
+      "headline": "Right-Wing Rioters Block Tel Aviv's Ayalon Highway for Seven Hours; 100 Arrested",
+      "summary": "Religious and right-wing demonstrators protesting PM Gadi Eisenkot's government blocked the Ayalon Highway overnight December 26-27, torching a police van and clashing with police. About 100 people were arrested and 31 officers injured before the highway reopened around 4am.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "locationName": "Tel Aviv, Israel",
+      "countryCode": "IL",
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog-december-26-2026/",
+          "domain": "timesofisrael.com",
+          "reliability": 78,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
+          "domain": "haaretz.com",
+          "reliability": 80,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 80,
+      "firstSeen": "2026-12-26T06:03:18.003Z",
+      "lastUpdated": "2026-12-27T06:05:39.825Z",
+      "expiresAt": "2026-12-29T06:05:39.825Z",
       "isBreaking": false
     },
     {
@@ -1810,76 +1660,6 @@
       "firstSeen": "2026-12-24T06:08:37.889Z",
       "lastUpdated": "2026-12-27T06:05:39.825Z",
       "expiresAt": "2026-12-29T06:05:39.825Z",
-      "isBreaking": false
-    },
-    {
-      "id": "bf4d251e9b2b",
-      "headline": "Houthis Claim New Strikes on Riyadh Refinery and Power Station; Saudi Coalition Intercepts Missile, Drones",
-      "summary": "On Dec 24, 2026, Houthi spokesman Yahya Saree claimed strikes on a Riyadh refinery, Riyadh power station No. 10, and the Yanbu refinery — targets distinct from the earlier Dec 21 Jazan strike. The Saudi-led coalition said it intercepted a ballistic missile headed for the Eastern Province and four drones aimed at Riyadh; no confirmed damage.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 24.71,
-      "lon": 46.68,
-      "locationName": "Riyadh, Saudi Arabia",
-      "countryCode": "SA",
-      "sources": [
-        {
-          "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/",
-          "domain": "thedefensepost.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
-          "domain": "middleeasteye.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aninews.in/news/world/middle-east/houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries20261224111253/",
-          "domain": "aninews.in",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-19/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/houthi-drone-strike-jeddah-lpg",
-          "domain": "bairdmaritime.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-says-houthis-target-its-energy-facilities-1.86590934",
-          "domain": "gulfnews.com",
-          "reliability": 66,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 79,
-      "firstSeen": "2026-12-21T06:05:20.059Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
       "isBreaking": false
     },
     {
@@ -1967,6 +1747,73 @@
       "firstSeen": "2026-12-26T15:24:04.329Z",
       "lastUpdated": "2026-12-26T15:24:04.329Z",
       "expiresAt": "2026-12-28T15:24:04.329Z",
+      "isBreaking": false
+    },
+    {
+      "id": "be8f61b9547f",
+      "headline": "Second Windstorm Knocks Out Power to 60,000+ in Western Washington as King Tide Floods Seattle's South Park",
+      "summary": "A fresh windstorm overnight Dec 25-26, 2026 cut power to more than 60,000 Puget Sound Energy customers in the Sammamish, Issaquah, Carnation and Fall City areas, while crews were still restoring power from the prior weekend's roughly 300,000-outage storm. A King Tide of about 12.6 feet hit the Duwamish River on Dec 26, flooding Seattle's South Park neighborhood.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 47.61,
+      "lon": -122.33,
+      "locationName": "Seattle, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.kuow.org/weather/2026-12-26/new-power-outages-sweep-through-seattle-area-following-windstorm",
+          "domain": "kuow.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fox13seattle.com/news/wa-power-outages-surge",
+          "domain": "fox13seattle.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://justthenews.com/nation/states/center-square/over-50k-lose-power-again-washington-both-coasts-brace-storms",
+          "domain": "justthenews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://governor.wa.gov/news/2026/governor-ferguson-issues-emergency-proclamation-help-restore-power-ahead-next-round-storms",
+          "domain": "wa.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/wa-power-outages-gov-ferguson-180518180.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.seattletimes.com/seattle-news/weather/about-5000-still-without-power-on-christmas-as-new-windstorm-nears/",
+          "domain": "seattletimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
+          "domain": "komonews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 76,
+      "firstSeen": "2026-12-26T15:24:04.329Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -2104,120 +1951,49 @@
       "isBreaking": false
     },
     {
-      "id": "9e920dec7820",
-      "headline": "WHO Links China's Urumqi MERS-CoV Cluster to Camel Virus Lineage From Kazakhstan",
-      "summary": "Following China's Dec 18 notification of three lab-confirmed MERS-CoV cases, one fatal, in Urumqi with no travel or camel-contact history, a WHO TAG-VE statement on Dec 24, 2026 says genomic sequencing places the virus in MERS-CoV clade B lineage 5, 99.87% similar to camel-sourced sequences from Kazakhstan dated Dec 2025. WHO cautions this does not establish an epidemiological link, and the infection source remains unexplained.",
-      "category": "health",
-      "severity": 3,
-      "lat": 35.9,
-      "lon": 104.2,
-      "locationName": "Urumqi, Xinjiang, China",
-      "countryCode": "CN",
-      "sources": [
-        {
-          "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
-          "domain": "who.int",
-          "reliability": 92,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts",
-          "domain": "koreatimes.co.kr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.sciencemediacentre.org/expert-reaction-to-three-mers-cases-and-one-death-in-urumqi-china/",
-          "domain": "sciencemediacentre.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21",
-          "domain": "europa.eu",
-          "reliability": 85,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 75,
-      "firstSeen": "2026-12-24T06:08:37.889Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f8db40b490b1",
-      "headline": "Nipah Virus Outbreak in Telangana, India Kills Five, Nearly 700 Under Quarantine",
-      "summary": "India confirmed its first Nipah virus outbreak in Telangana on Dec 7, 2026; as of mid-to-late December there are seven lab-confirmed cases in Jagtial and Karimnagar districts, five fatal. Officials suspect contaminated raw date-palm toddy and banned its sale, with about 700 contacts in isolation or quarantine.",
-      "category": "health",
-      "severity": 3,
-      "lat": 18.8,
-      "lon": 78.9,
-      "locationName": "Jagtial/Karimnagar districts, Telangana, India",
-      "countryCode": "IN",
-      "sources": [
-        {
-          "url": "https://www.who.int/southeastasia/outbreaks-and-emergencies/nipah-virus/2026-DON593",
-          "domain": "who.int",
-          "reliability": 92,
-          "bias": "center"
-        },
-        {
-          "url": "https://reliefweb.int/report/india/disease-outbreak-news-nipah-virus-infection-india-19-december-2026",
-          "domain": "reliefweb.int",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-          "domain": "cnbc.com",
-          "reliability": 80,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 75,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "430ace694f3e",
-      "headline": "Guyana's Catherine Pollard Sworn In as UN's First Female Secretary-General",
-      "summary": "The UN General Assembly ratified Catherine Pollard as interim Secretary-General on Dec 23, 2026, after the Security Council failed to agree on a full-term successor to Guterres. Pollard, a Guyanese career UN official, becomes the first woman to lead the UN, serving as caretaker from Jan 1 to Feb 28, 2027.",
+      "id": "fb3e091937d9",
+      "headline": "Texas AG Secures $127.5 Million in Combined Settlements With Roblox and GM Over Child Safety, Driver Data",
+      "summary": "Texas Attorney General Ken Paxton announced a $75 million settlement with Roblox, resolving a Texas-specific lawsuit and requiring age verification and chat restrictions to protect children. Separately, Texas secured a $52.5 million settlement with GM and OnStar over driver data sold without consent affecting more than 1.5 million Texans, bringing the combined total to about $127.5 million.",
       "category": "politics",
       "severity": 3,
-      "lat": 40.7489,
-      "lon": -73.968,
-      "locationName": "New York, United States",
+      "lat": 30.27,
+      "lon": -97.74,
+      "locationName": "Austin, Texas, USA",
       "countryCode": "US",
-      "subdivision": "US-NY",
+      "scope": "us",
+      "subdivision": "US-TX",
       "sources": [
         {
-          "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-          "domain": "france24.com",
-          "reliability": 84,
+          "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+          "domain": "texasattorneygeneral.gov",
+          "reliability": 85,
           "bias": "center"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/united-nations-security-council-names-interim-secretary-general",
-          "domain": "bloomberg.com",
-          "reliability": 88,
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "domain": "techcrunch.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/amp/",
+          "domain": "thehill.com",
+          "reliability": 76,
           "bias": "center"
         },
         {
-          "url": "https://www.jpost.com/international/article-919189",
-          "domain": "jpost.com",
-          "reliability": 72,
-          "bias": "center-right"
+          "url": "https://openclassactions.com/news/texas-general-motors-onstar-52-5-million-driving-data-settlement.php",
+          "domain": "openclassactions.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
       "trustScore": 73,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -2315,52 +2091,6 @@
       "firstSeen": "2026-12-26T06:03:18.003Z",
       "lastUpdated": "2026-12-27T06:05:39.825Z",
       "expiresAt": "2026-12-29T06:05:39.825Z",
-      "isBreaking": false
-    },
-    {
-      "id": "be8f61b9547f",
-      "headline": "Washington Governor Declares Statewide Emergency as New Storm Threatens Power Restoration",
-      "summary": "Gov. Bob Ferguson issued a statewide emergency proclamation on Dec. 23, 2026, to speed power restoration and enable mutual-aid crews after a Dec. 20 winter storm knocked out power to more than 448,000 customers across Washington. Puget Sound Energy warned of a fresh round of multi-day outages from an approaching new storm, Dec. 24-26, even as crews continued restoring service from the earlier event.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 47.6062,
-      "lon": -122.3321,
-      "locationName": "Seattle, Washington, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WA",
-      "sources": [
-        {
-          "url": "https://governor.wa.gov/news/2026/governor-ferguson-issues-emergency-proclamation-help-restore-power-ahead-next-round-storms",
-          "domain": "wa.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/wa-power-outages-gov-ferguson-180518180.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.seattletimes.com/seattle-news/weather/about-5000-still-without-power-on-christmas-as-new-windstorm-nears/",
-          "domain": "seattletimes.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
-          "domain": "komonews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 71,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T15:24:04.329Z",
       "isBreaking": false
     },
     {
@@ -2476,169 +2206,6 @@
       "isBreaking": false
     },
     {
-      "id": "b2d0da79f63d",
-      "headline": "Projectile Strikes Tanker-Linked Tug Off Oman's Shinas; Two Indian Seafarers Missing",
-      "summary": "On Dec 24, 2026, a projectile struck a tug attached to the Nicaragua-flagged tanker MT Al Tarf anchored off Shinas in the Gulf of Oman. Of 13 Indian crew, three were injured and evacuated, and two remain missing as Omani Coast Guard searches continue.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 24.74,
-      "lon": 56.47,
-      "locationName": "Off Shinas, Gulf of Oman, Oman",
-      "countryCode": "OM",
-      "sources": [
-        {
-          "url": "https://www.timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709",
-          "domain": "arabnews.com",
-          "reliability": 64,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
-          "domain": "thenationalnews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 64,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f5da8881bafc",
-      "headline": "Israeli Air Force Strikes Hezbollah Missile-Production Site Near Janta in Lebanon's Beqaa Valley",
-      "summary": "The IDF struck an underground Hezbollah weapons-production site near Janta in the Beqaa Valley, saying it acted after detecting attempts to restore missile-manufacturing capability. The site had reportedly been struck roughly eight times before.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 33.98,
-      "lon": 36.15,
-      "locationName": "Janta, Beqaa Valley, Lebanon",
-      "countryCode": "LB",
-      "sources": [
-        {
-          "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-15/ty-article/idf-strikes-underground-hezbollah-weapons-sites-in-lebanons-bekaa/000001a2-7686-d2a0-a7f3-7fa6e7d10000",
-          "domain": "haaretz.com",
-          "reliability": 80,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.timesofisrael.com/liveblog_entry/israeli-strike-reported-in-lebanons-beqaa-valley-2",
-          "domain": "timesofisrael.com",
-          "reliability": 78,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        }
-      ],
-      "trustScore": 63,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "632ab9d982d1",
-      "headline": "Serbia Votes for New President in Three-Way Race Among Karić, Dačić and Saičić",
-      "summary": "Serbia held a presidential election on December 27, called after Aleksandar Vučić's September resignation. Three candidates ran: businessman Bogoljub Karić, Socialist leader Ivica Dačić, and Student Movement nominee Radomir Saičić.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 44.7866,
-      "lon": 20.4489,
-      "locationName": "Belgrade, Serbia",
-      "countryCode": "RS",
-      "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
-          "domain": "wikipedia.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://europeanwesternbalkans.com/2026/12/25/the-invisible-presidential-campaign-concludes-ahead-of-the-election-on-27-december/",
-          "domain": "europeanwesternbalkans.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://izbori26.rs/predsednicki/en/",
-          "domain": "izbori26.rs",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/11/26/serbia-presidential-election-students-vucic",
-          "domain": "washingtonpost.com",
-          "reliability": 85,
-          "bias": "center-left"
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-27T06:05:39.825Z",
-      "lastUpdated": "2026-12-27T06:05:39.825Z",
-      "expiresAt": "2026-12-29T06:05:39.825Z",
-      "isBreaking": false
-    },
-    {
-      "id": "db043d68e781",
-      "headline": "Christmas Day Wildfire Near Christchurch Destroys at Least 16 Homes, Burns 2,900+ Hectares",
-      "summary": "A wildfire that broke out Christmas Eve in West Melton, west of Christchurch, destroyed at least 16 homes and burned more than 2,900 hectares. About 600 residents were evacuated, and local states of emergency were declared in Christchurch and Selwyn.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": -43.53,
-      "lon": 172.33,
-      "locationName": "West Melton, Canterbury, New Zealand",
-      "countryCode": "NZ",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        },
-        {
-          "url": "https://www.1news.co.nz/2026/12/26/crews-halt-spread-of-west-melton-blaze-but-residents-still-evacuated/",
-          "domain": "1news.co.nz",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.odt.co.nz/canterbury/crews-spend-christmas-battling-blazes-in-canterbury-fsgx1umx",
-          "domain": "odt.co.nz",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.thepress.co.nz/nz-news/361140805/16-homes-destroyed-christmas-day-wildfire",
-          "domain": "thepress.co.nz",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 61,
-      "firstSeen": "2026-12-27T06:05:39.825Z",
-      "lastUpdated": "2026-12-27T06:05:39.825Z",
-      "expiresAt": "2026-12-29T06:05:39.825Z",
-      "isBreaking": false
-    },
-    {
       "id": "12a769c0e435",
       "headline": "Georgia Governor Declares Statewide Emergency After Christmas Flooding Causes Partial Dam Failures",
       "summary": "Gov. Brian Kemp signed an executive order Dec. 24 declaring a statewide emergency through Dec. 31 and authorizing up to 250 National Guard troops after storms dropped 6-12 inches of rain on South Georgia. Partial dam failures at Hilliards Pond and near Douglas prompted evacuation advisories, with widespread road washouts across Coffee, Tift, Berrien and Cook counties.",
@@ -2733,6 +2300,96 @@
       "isBreaking": false
     },
     {
+      "id": "632ab9d982d1",
+      "headline": "Serbia Votes for New President in Three-Way Race Among Karić, Dačić and Saičić",
+      "summary": "Serbia held a presidential election on December 27, called after Aleksandar Vučić's September resignation. Three candidates ran: businessman Bogoljub Karić, Socialist leader Ivica Dačić, and Student Movement nominee Radomir Saičić.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 44.7866,
+      "lon": 20.4489,
+      "locationName": "Belgrade, Serbia",
+      "countryCode": "RS",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+          "domain": "wikipedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://europeanwesternbalkans.com/2026/12/25/the-invisible-presidential-campaign-concludes-ahead-of-the-election-on-27-december/",
+          "domain": "europeanwesternbalkans.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://izbori26.rs/predsednicki/en/",
+          "domain": "izbori26.rs",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/26/serbia-presidential-election-students-vucic",
+          "domain": "washingtonpost.com",
+          "reliability": 85,
+          "bias": "center-left"
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-12-27T06:05:39.825Z",
+      "lastUpdated": "2026-12-27T06:05:39.825Z",
+      "expiresAt": "2026-12-29T06:05:39.825Z",
+      "isBreaking": false
+    },
+    {
+      "id": "db043d68e781",
+      "headline": "Christmas Day Wildfire Near Christchurch Destroys at Least 16 Homes, Burns 2,900+ Hectares",
+      "summary": "A wildfire that broke out Christmas Eve in West Melton, west of Christchurch, destroyed at least 16 homes and burned more than 2,900 hectares. About 600 residents were evacuated, and local states of emergency were declared in Christchurch and Selwyn.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": -43.53,
+      "lon": 172.33,
+      "locationName": "West Melton, Canterbury, New Zealand",
+      "countryCode": "NZ",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.1news.co.nz/2026/12/26/crews-halt-spread-of-west-melton-blaze-but-residents-still-evacuated/",
+          "domain": "1news.co.nz",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.odt.co.nz/canterbury/crews-spend-christmas-battling-blazes-in-canterbury-fsgx1umx",
+          "domain": "odt.co.nz",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.thepress.co.nz/nz-news/361140805/16-homes-destroyed-christmas-day-wildfire",
+          "domain": "thepress.co.nz",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 61,
+      "firstSeen": "2026-12-27T06:05:39.825Z",
+      "lastUpdated": "2026-12-27T06:05:39.825Z",
+      "expiresAt": "2026-12-29T06:05:39.825Z",
+      "isBreaking": false
+    },
+    {
       "id": "a0b13e497e1d",
       "headline": "El Niño-Linked Floods and Landslides Kill at Least 17 in Ecuador's Esmeraldas Province",
       "summary": "Heavy El Niño-driven rains triggered floods and landslides in Esmeraldas and Atacames cantons, killing at least 17 people. A national emergency remains in effect amid wider flooding that has killed 88 and affected more than 354,000 people nationwide since August.",
@@ -2804,52 +2461,6 @@
       "firstSeen": "2026-12-26T06:03:18.003Z",
       "lastUpdated": "2026-12-26T06:03:18.003Z",
       "expiresAt": "2026-12-28T06:03:18.003Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9325b3eedc3b",
-      "headline": "Russian Drone Crashes in Southeastern Poland Near Hrubieszów After Airspace Breach",
-      "summary": "A Russian-origin drone entered Polish airspace on December 26 at 19:24 local time and crashed about 13km south of Hrubieszów, causing no injuries or damage. Officials attribute the incursion to Ukrainian electronic-warfare jamming during a mass Russian strike on Ukraine.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 50.806,
-      "lon": 23.89,
-      "locationName": "near Hrubieszów, Poland",
-      "countryCode": "PL",
-      "sources": [
-        {
-          "url": "https://www.koreatimes.co.kr/world/20261227/poland-says-russian-drone-crashed-on-its-territory",
-          "domain": "koreatimes.co.kr",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-          "domain": "kyivindependent.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/did-russian-drone-crash-in-poland-hrubieszow-december-26-what-we-know",
-          "domain": "nacionale.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://news.liga.net/en/politics/news/poland-intercepted-a-russian-reconnaissance-plane-and-then-a-drone-crashed-near-hrubieszow",
-          "domain": "liga.net",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 57,
-      "firstSeen": "2026-12-27T06:05:39.825Z",
-      "lastUpdated": "2026-12-27T06:05:39.825Z",
-      "expiresAt": "2026-12-29T06:05:39.825Z",
       "isBreaking": false
     },
     {
@@ -2949,108 +2560,49 @@
       "isBreaking": false
     },
     {
-      "id": "cba4f21b5190",
-      "headline": "Serbia's Student-List Movement Nominates Dejan Šoškić for PM, Rules Out Kosovo Recognition",
-      "summary": "Serbia's opposition Student List movement formally nominated former central bank governor Dejan Šoškić as PM candidate on Dec 24, 2026, after winning a parliamentary majority. The incoming government will continue to rule out recognizing Kosovo's independence; a confirmation vote could occur by mid-January 2027.",
-      "category": "politics",
+      "id": "9325b3eedc3b",
+      "headline": "Russian Drone Crashes in Southeastern Poland Near Hrubieszów After Airspace Breach",
+      "summary": "A Russian-origin drone entered Polish airspace on December 26 at 19:24 local time and crashed about 13km south of Hrubieszów, causing no injuries or damage. Officials attribute the incursion to Ukrainian electronic-warfare jamming during a mass Russian strike on Ukraine.",
+      "category": "conflict",
       "severity": 3,
-      "lat": 44.7866,
-      "lon": 20.4489,
-      "locationName": "Belgrade, Serbia",
-      "countryCode": "RS",
+      "lat": 50.806,
+      "lon": 23.89,
+      "locationName": "near Hrubieszów, Poland",
+      "countryCode": "PL",
       "sources": [
         {
-          "url": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
-          "domain": "abcnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
-        }
-      ],
-      "trustScore": 56,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "e01d5d15f33d",
-      "headline": "Spain's New Parliament Convenes as PP and Far-Right Vox Negotiate Coalition Government",
-      "summary": "Spain's newly elected parliament met for the first time on Dec 23, 2026, while PP leader Alberto Núñez Feijóo negotiates with Vox leader Santiago Abascal for the votes needed to become PM. The parties remain divided on immigration and EU policy; the king is expected to begin consultations in late December.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 40.4168,
-      "lon": -3.7038,
-      "locationName": "Madrid, Spain",
-      "countryCode": "ES",
-      "sources": [
-        {
-          "url": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition",
-          "domain": "euronews.com",
-          "reliability": 80,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cp24.com/news/world/2026/12/23/spains-new-parliament-meets-as-conservatives-and-far-right-negotiate-coalition-deal/",
-          "domain": "cp24.com",
+          "url": "https://www.koreatimes.co.kr/world/20261227/poland-says-russian-drone-crashed-on-its-territory",
+          "domain": "koreatimes.co.kr",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.washingtontimes.com/news/2026/dec/23/spains-new-parliament-meets-conservative-far-right-parties-negotiate/",
-          "domain": "washingtontimes.com",
-          "reliability": 58,
-          "bias": "right"
-        }
-      ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f7ce6365651d",
-      "headline": "UN Fact-Finding Mission Says Iran Using War as Pretext to Intensify Crackdown",
-      "summary": "Nearly a year after Iran's crackdown on nationwide protests that began Dec 28, 2025, the UN Independent International Fact-Finding Mission on Iran said on Dec 23-24, 2026 that repression has intensified under cover of war. It cited mass arrests, executions, internet shutdowns and a 2025 espionage law, finding violations that could amount to crimes against humanity.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 35.69,
-      "lon": 51.39,
-      "locationName": "Tehran, Iran",
-      "countryCode": "IR",
-      "sources": [
-        {
-          "url": "https://news.un.org/en/story/2026/12/1169062",
-          "domain": "un.org",
-          "reliability": 88,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact",
-          "domain": "ohchr.org",
+          "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+          "domain": "kyivindependent.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-using-war-as-pretext-to-intensify-crackdown-un-fact-finding-mission-says/",
-          "domain": "thenationalnews.com",
+          "url": "https://www.nacionale.com/en/articles/did-russian-drone-crash-in-poland-hrubieszow-december-26-what-we-know",
+          "domain": "nacionale.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.liga.net/en/politics/news/poland-intercepted-a-russian-reconnaissance-plane-and-then-a-drone-crashed-near-hrubieszow",
+          "domain": "liga.net",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
+      "trustScore": 57,
+      "firstSeen": "2026-12-27T06:05:39.825Z",
+      "lastUpdated": "2026-12-27T06:05:39.825Z",
+      "expiresAt": "2026-12-29T06:05:39.825Z",
       "isBreaking": false
     },
     {
@@ -3361,198 +2913,159 @@
       "isBreaking": false
     },
     {
-      "id": "5cca2de17f1e",
-      "headline": "Guatemala Expands State of Siege to Escuintla and San Marcos Amid Drug Violence",
-      "summary": "Guatemala's Congress ratified Decree 33-2026, extending President Arévalo's state-of-siege declaration over drug-trafficking violence in Izabal and Zacapa and expanding it to Escuintla and two San Marcos municipalities through roughly January 21, 2027.",
+      "id": "02709c9a4b41",
+      "headline": "DOJ Sues to Shut Down Rhode Island's State-Sanctioned Safe Drug-Injection Site",
+      "summary": "The Justice Department filed a civil suit on Dec 21, 2026 against Project Weber/RENEW, the nation's first state-sanctioned supervised drug consumption site, alleging it violates the federal Controlled Substances Act's 'crack house statute' and seeking an injunction. Rhode Island's overdose deaths fell from 436 in 2022 to 219 in 2025 under the program.",
       "category": "politics",
       "severity": 3,
-      "lat": 15.5,
-      "lon": -88.8,
-      "locationName": "Izabal, Guatemala",
-      "countryCode": "GT",
+      "lat": 41.82,
+      "lon": -71.41,
+      "locationName": "Providence, Rhode Island, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-RI",
       "sources": [
         {
-          "url": "https://www.infobae.com/guatemala/2026/12/15/gobierno-de-guatemala-prorroga-el-estado-de-sitio-en-zacapa-e-izabal-y-amplia-la-medida-a-escuintla-ixchiguan-y-tajumulco/",
-          "domain": "infobae.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
+          "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/",
+          "domain": "statnews.com",
+          "reliability": 86,
+          "bias": "center"
         },
         {
-          "url": "https://lahora.gt/nacionales/hgodinez/2026/12/17/estado-de-sitio-las-cifras-que-deja-un-mes-de-operativos-en-zacapa-e-izabal-now/",
-          "domain": "lahora.gt",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://crnnoticias.com/estado-de-sitio-escuintla-san-marcos-zacapa-izabal-diciembre-2026/",
-          "domain": "crnnoticias.com",
+          "url": "https://theintelligent.us/society/2026/justice-department-sues-rhode-island-operator-supervised-drug-consumption-site",
+          "domain": "theintelligent.us",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-27T06:05:39.825Z",
-      "lastUpdated": "2026-12-27T06:05:39.825Z",
-      "expiresAt": "2026-12-29T06:05:39.825Z",
+      "trustScore": 50,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
       "isBreaking": false
     },
     {
-      "id": "563d8a561c48",
-      "headline": "Haitian Police, Task Force and Salvadoran Troops Launch Armored Offensive Against Village-de-Dieu Gang in Martissant",
-      "summary": "On Dec 23, 2026, Haitian National Police, the anti-gang Task Force, and Salvadoran troops launched a new offensive using 16 armored vehicles and drones against the '5 Segonn' gang controlling Village-de-Dieu in Martissant, Port-au-Prince. Martissant sits on the key road link to southern Haiti and has been under gang control for about five years; this follows a November 2026 operation in the same corridor that killed 54 suspected gang members.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 18.52,
-      "lon": -72.35,
-      "locationName": "Martissant, Port-au-Prince, Haiti",
-      "countryCode": "HT",
-      "sources": [
-        {
-          "url": "https://lenouvelliste.com/en/article/274677/pnh-and-task-force-conduct-operation-against-gangs-in-martissant",
-          "domain": "lenouvelliste.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.riotimesonline.com/haiti-martissant-offensive-village-de-dieu-gang/",
-          "domain": "riotimesonline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html",
-          "domain": "haitilibre.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "69e125b8a198",
-      "headline": "Polish President Nawrocki Vetoes Bill Tightening Russia-Sanctions Enforcement",
-      "summary": "President Karol Nawrocki vetoed legislation on Dec 22, 2026 that would have created a national sanctions list and toughened penalties for evading EU sanctions on Russia and Belarus, citing free-speech risk. PM Tusk and Interior Minister Kierwiński criticized the veto as weakening security.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 52.2297,
-      "lon": 21.0122,
-      "locationName": "Warsaw, Poland",
-      "countryCode": "PL",
-      "sources": [
-        {
-          "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/",
-          "domain": "notesfrompoland.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://intellinews.com/polands-nawrocki-vetoes-law-to-tighten-russia-sanctions-enforcement",
-          "domain": "intellinews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://euromaidanpress.com/2026/12/23/polands-president-just-vetoed-a-law-against-russias-sanctions-cheats-and-a-minister-says-he-picked-the-wrong-side/",
-          "domain": "euromaidanpress.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "178c778638d6",
-      "headline": "Armed Men Kill at Least 30 Civilians in Madéni Village, Eastern Burkina Faso",
-      "summary": "On Dec 21, 2026, men on motorcycles wearing Burkinabe army uniforms attacked Madéni village near Fada N'Gourma, killing at least 30 civilians. The identity of the perpetrators is disputed, with accounts pointing to either army-linked auxiliaries or jihadists disguised in uniforms.",
-      "category": "conflict",
-      "severity": 3,
-      "lat": 12.06,
-      "lon": 0.36,
-      "locationName": "Madéni, Eastern Region, Burkina Faso",
-      "countryCode": "BF",
-      "sources": [
-        {
-          "url": "https://www.dhakatribune.com/world/africa/428495/armed-men-kill-at-least-30-civilians-in-eastern",
-          "domain": "dhakatribune.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
-          "domain": "africanews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://afreeque.com/en/news/at-least-30-civilians-killed-by-armed-men-in-madeni-eastern-burkina-faso",
-          "domain": "afreeque.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
-      "isBreaking": false
-    },
-    {
-      "id": "72387b72271f",
-      "headline": "Nepal Floods Knocked Out Nearly 960 MW of Hydropower Capacity, About 260 MW Restored",
-      "summary": "Nepal's Energy Ministry told parliament on Dec 24, 2026 that recent floods damaged 13 hydroelectric plants, knocking out about 960 MW of capacity, with roughly 260 MW restored so far. Total energy-sector losses are estimated near $133 million.",
+      "id": "2bab47d02cc2",
+      "headline": "Second Nor'easter Threatens Renewed Flooding Across Saturated Northeast",
+      "summary": "A second nor'easter rapidly intensified off North Carolina on Dec 27 and is forecast to move up the coast through Dec 29, with flood watches covering more than 63 million people from the Mid-Atlantic through southern New England. Forecasters warn of up to 4 inches of rain in coastal New England, up to 16 inches of snow in the Adirondacks, and winds to 65 mph in eastern Massachusetts, hitting ground already saturated from the prior Christmas-week storm.",
       "category": "disaster",
       "severity": 3,
-      "lat": 27.7,
-      "lon": 85.32,
-      "locationName": "Nepal",
-      "countryCode": "NP",
+      "lat": 42.36,
+      "lon": -71.06,
+      "locationName": "Boston, Massachusetts, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MA",
       "sources": [
         {
-          "url": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-december-24-2026/",
-          "domain": "nepalnews.com",
+          "url": "https://kesq.com/cnn-weather-environment/2026/12/27/noreaster-to-renew-rain-snow-and-wind-threats-in-wake-of-christmas-week-storm/",
+          "domain": "kesq.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.asianews.it/en/south-asia/nepal/nepal-resumes-energy-exports-following-floods",
-          "domain": "asianews.it",
+          "url": "https://fox5dc.com/news/dc-area-noreaster-flood-high-wind-watches-dec-27-28",
+          "domain": "fox5dc.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://english.kathmandupati.com/2026/12/nepal-floods-cause-133-million-energy-sector-losses/",
-          "domain": "kathmandupati.com",
+          "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/",
+          "domain": "watchers.news",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
       "trustScore": 49,
-      "firstSeen": "2026-12-25T06:07:43.427Z",
-      "lastUpdated": "2026-12-25T06:07:43.427Z",
-      "expiresAt": "2026-12-27T06:07:43.427Z",
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e62b458efd74",
+      "headline": "Kansas Declares Disaster Emergency After AI-Driven Cyberattack on Unemployment System",
+      "summary": "Gov. Laura Kelly declared a state of disaster emergency on Dec 21, 2026 after an AI-driven cyberattack hit the Kansas Department of Labor's unemployment system. Anyone who filed a claim between July 2018 and Dec 9, 2026 may have had personal data accessed, and the state has extended the benefit filing window.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 39.05,
+      "lon": -95.68,
+      "locationName": "Topeka, Kansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-KS",
+      "sources": [
+        {
+          "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/",
+          "domain": "ksnt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://lawrencekstimes.com/2026/12/21/kns-kelly-state-emergency-kdol-cyberattack/",
+          "domain": "lawrencekstimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://qz.com/kansas-disaster-declaration-ai-cyberattack-unemployment-122326",
+          "domain": "qz.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "98dd367084dc",
+      "headline": "Omaha, Douglas County Confirm Ransomware Attack and Data Theft, Ransom Demanded",
+      "summary": "Officials confirmed Dec 22 that a Dec 13 cyberattack on Omaha and Douglas County networks, serving 638,000 residents, involved ransomware with stolen data and a ransom demand. The INC Ransom group claimed responsibility, said it exploited a Microsoft vulnerability, and set a payment deadline of Dec 29 as the FBI investigates.",
+      "category": "economy",
+      "severity": 3,
+      "lat": 41.26,
+      "lon": -95.94,
+      "locationName": "Omaha, Nebraska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NE",
+      "sources": [
+        {
+          "url": "https://nebraskaexaminer.com/2026/12/22/omaha-and-douglas-county-confirm-data-stolen-and-ransom-demanded-in-criminal-cyberattack/",
+          "domain": "nebraskaexaminer.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.3newsnow.com/central-omaha/ransomware-group-claims-responsibility-for-omaha-cyberattack-demands-payment-deadline",
+          "domain": "3newsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://nebraskapublicmedia.org/en/news/news-articles/ransomware-group-takes-credit-for-cyberattack-on-omaha-city-county-systems/",
+          "domain": "nebraskapublicmedia.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T15:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -3802,6 +3315,45 @@
       "isBreaking": false
     },
     {
+      "id": "5cca2de17f1e",
+      "headline": "Guatemala Expands State of Siege to Escuintla and San Marcos Amid Drug Violence",
+      "summary": "Guatemala's Congress ratified Decree 33-2026, extending President Arévalo's state-of-siege declaration over drug-trafficking violence in Izabal and Zacapa and expanding it to Escuintla and two San Marcos municipalities through roughly January 21, 2027.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 15.5,
+      "lon": -88.8,
+      "locationName": "Izabal, Guatemala",
+      "countryCode": "GT",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/guatemala/2026/12/15/gobierno-de-guatemala-prorroga-el-estado-de-sitio-en-zacapa-e-izabal-y-amplia-la-medida-a-escuintla-ixchiguan-y-tajumulco/",
+          "domain": "infobae.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://lahora.gt/nacionales/hgodinez/2026/12/17/estado-de-sitio-las-cifras-que-deja-un-mes-de-operativos-en-zacapa-e-izabal-now/",
+          "domain": "lahora.gt",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://crnnoticias.com/estado-de-sitio-escuintla-san-marcos-zacapa-izabal-diciembre-2026/",
+          "domain": "crnnoticias.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-27T06:05:39.825Z",
+      "lastUpdated": "2026-12-27T06:05:39.825Z",
+      "expiresAt": "2026-12-29T06:05:39.825Z",
+      "isBreaking": false
+    },
+    {
       "id": "8c5702444153",
       "headline": "Russia Reopens Crimean Bridge to Car Traffic via Temporary Rail Route, Then Closes It Again",
       "summary": "On December 25, Russia resumed car, motorcycle and minibus traffic on the Crimean Bridge via a temporary detour using a dismantled railway track, since the road span remains collapsed. It closed again hours later with no explanation, a later cycle than the bridge's previous reopening and closure.",
@@ -3882,6 +3434,59 @@
       "firstSeen": "2026-12-20T06:04:21.733Z",
       "lastUpdated": "2026-12-27T06:05:39.825Z",
       "expiresAt": "2026-12-28T18:05:39.825Z",
+      "isBreaking": false
+    },
+    {
+      "id": "9b364f099920",
+      "headline": "New Flood Watch Issued for Norwich, CT as Second Storm Nears Already-Saturated Ground",
+      "summary": "After the mandatory evacuation order along the Yantic River was lifted Dec 26 when the river receded to 6.29 feet, the National Weather Service issued a fresh flood watch for Dec 27-29 as a new coastal storm approaches the already-saturated Norwich area. Officials continue to monitor a nearby dam as a precaution.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 41.52,
+      "lon": -72.08,
+      "locationName": "Norwich, Connecticut, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CT",
+      "sources": [
+        {
+          "url": "https://www.wfsb.com/2026/12/27/technical-discussion-quiet-tomorrow-then-first-alert-weather-day-wind-rain-return/",
+          "domain": "wfsb.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://forecast.weather.gov/showsigwx.php?warnzone=CTZ012&warncounty=CTC011&firewxzone=CTZ012&local_place1=Conning+Towers-Nautilus+Park+CT&product1=Flash+Flood+Watch",
+          "domain": "weather.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.nbcconnecticut.com/news/local/norwich-hotel-evacuated-due-to-flooding/3808737/",
+          "domain": "nbcconnecticut.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://heyday.news/articles/yantic-river-flood-norwich-connecticut-fitchville-dam-65bcac0c",
+          "domain": "heyday.news",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news.yahoo.com/norwich-neighborhoods-streets-experiencing-significant-140215821.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 78,
+      "firstSeen": "2026-12-26T15:24:04.329Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -4080,6 +3685,45 @@
       "isBreaking": false
     },
     {
+      "id": "a4b1a7d78d4a",
+      "headline": "Idaho Joins 48-State $30 Million Settlement With Lupin Pharmaceuticals Over Generic Drug Price-Fixing",
+      "summary": "Idaho Attorney General Raul Labrador announced on Dec 26, 2026 that Idaho has joined a 48-state, $30 million multistate settlement with Lupin Pharmaceuticals over an alleged 2009-2019 conspiracy to fix prices on generic drugs. Idaho is one of two states securing business restitution; the consumer claims deadline is March 8, 2027.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 43.62,
+      "lon": -116.2,
+      "locationName": "Boise, Idaho, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-ID",
+      "sources": [
+        {
+          "url": "https://idahocapitalsun.com/2026/12/26/idaho-reaches-30m-settlement-with-generic-prescription-drug-company/",
+          "domain": "idahocapitalsun.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-announces-30-million-proposed-national-settlement-with-lupin-pharmaceuticals-over-conspiracy-to-inflate-prices/",
+          "domain": "attorneygeneral.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-proposed-settlement-with-lupin-pharmaceuticals",
+          "domain": "ct.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 69,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
       "id": "478b498b5803",
       "headline": "Egypt Warns Ethiopia It Will Act to Protect 'Existential' Nile Water Interests Amid GERD Dispute",
       "summary": "Egypt's Water Minister said unmanaged operation of the Grand Ethiopian Renaissance Dam threatens Egypt's water security and that Cairo retains the right under international law to take necessary measures, after 13 years of failed talks. This follows Ethiopia's $22.5 billion compensation demand from Egypt.",
@@ -4221,6 +3865,77 @@
       "isBreaking": false
     },
     {
+      "id": "4fe3b33ec9c8",
+      "headline": "Over 700 Detroit-Area Auto Supplier Workers Hit With Plant Closures and Layoffs Before Year-End",
+      "summary": "Dakkota Integrated Systems is closing its east-side Detroit plant by Dec 31, cutting 397 jobs after losing Stellantis contracts. Detroit Chassis (175 jobs) and AUTOKINITON's Euclid Manufacturing (136 jobs) are also closing, bringing total losses among Detroit-area auto suppliers to more than 700 jobs.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 42.33,
+      "lon": -83.05,
+      "locationName": "Detroit, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.clickondetroit.com/news/local/2026/12/22/dakkota-plant-on-detroits-east-side-to-close-affecting-397-jobs/",
+          "domain": "clickondetroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/local/detroit/2026/12/10/dakkota-plant-closure-kettering-site",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/more-700-detroit-auto-workers-123057550.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c4d8eedab8df",
+      "headline": "California Governor Adds San Diego and Imperial Counties to Atmospheric River Storm Emergency Declaration",
+      "summary": "On Dec 24, 2026, Gov. Gavin Newsom added San Diego and Imperial counties to the state of emergency covering an atmospheric river storm that began Dec 1, following earlier declarations for Los Angeles, Ventura, Orange, Riverside, San Bernardino and Shasta counties. The move unlocks Cal OES and Caltrans federal relief funding; San Diego County reported more than $16.6 million in damage and 11 water rescues.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 32.72,
+      "lon": -117.16,
+      "locationName": "San Diego, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-issues-emergency-proclamation-for-storm-impacted-counties-in-southern-california/",
+          "domain": "ca.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/governor-newsom-expands-state-emergency-203713376.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 60,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
       "id": "ba22d3c49037",
       "headline": "OSCE Agrees Rotating Chairmanship Sequence, Ending Four-Year Leadership Deadlock",
       "summary": "OSCE's governing council agreed on December 26 to a chairmanship sequence of Norway in 2027, Azerbaijan in 2028, Austria in 2029 and Armenia in 2030, resolving a stalemate that threatened its Ukraine ceasefire-monitoring role. The deal is under a five-day silence procedure until December 31.",
@@ -4294,47 +4009,160 @@
       "isBreaking": false
     },
     {
-      "id": "9b364f099920",
-      "headline": "Mandatory Evacuations Ordered in Norwich, CT Area as Yantic River Nears 1938 Record, Dam Monitored",
-      "summary": "Officials in Norwich, Bozrah and Franklin ordered mandatory evacuations on Dec. 24 as the Yantic River approached 14.5 feet, just 0.2 feet below the 1938 record crest, amid fears the previously leaking Fitchville Pond Dam could breach. Nearly 100 people were evacuated to a shelter at Kelly Middle School; evacuations were later lifted as the dam remained stable.",
+      "id": "df5abb0c1e9b",
+      "headline": "Passaic River Forecast to Hit Major Flood Stage, Forcing Route 46 Closure in Wayne, NJ",
+      "summary": "The Passaic River is forecast to reach major flood stage, prompting the closure of Route 46 East in Wayne, New Jersey. Flood warnings are in effect across Essex, Morris and Passaic counties as the region deals with runoff from recent storms.",
       "category": "disaster",
       "severity": 2,
-      "lat": 41.5243,
-      "lon": -72.0759,
-      "locationName": "Norwich, Connecticut, USA",
+      "lat": 40.93,
+      "lon": -74.26,
+      "locationName": "Wayne, New Jersey, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-CT",
+      "subdivision": "US-NJ",
       "sources": [
         {
-          "url": "https://www.wfsb.com/2026/12/25/mandatory-evacuation-effect-areas-along-yantic-river-norwich-due-flooding/",
-          "domain": "wfsb.com",
+          "url": "https://ryanhallyall.com/news/passaic-river-forecast-to-hit-major-flood-stage-at-pine-brook-early-sunday",
+          "domain": "ryanhallyall.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.nbcconnecticut.com/news/local/norwich-hotel-evacuated-due-to-flooding/3808737/",
-          "domain": "nbcconnecticut.com",
+          "url": "https://www.defconlevel.com/alert/2026-12-26-nws-noaa-weather-flood-warning-passaic-river-at-little-falls-essex-passaic-3",
+          "domain": "defconlevel.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://heyday.news/articles/yantic-river-flood-norwich-connecticut-fitchville-dam-65bcac0c",
-          "domain": "heyday.news",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://news.yahoo.com/norwich-neighborhoods-streets-experiencing-significant-140215821.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
+          "url": "https://forecast.weather.gov/showsigwx.php?warnzone=NJZ106&warncounty=NJC013&firewxzone=NJZ106&local_place1=Newark+NJ&product1=Flash+Flood+Warning",
+          "domain": "weather.gov",
+          "reliability": 85,
           "bias": "center"
         }
       ],
-      "trustScore": 58,
+      "trustScore": 55,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "141887e856cc",
+      "headline": "Measles Virus Detected in South Carolina Wastewater Near Greer",
+      "summary": "South Carolina's health department confirmed measles virus in a wastewater sample taken Dec 15 from Greer's Maple Creek Wastewater Treatment Plant, which serves more than 16,900 accounts in the Upstate region. The detection indicates an infected person was present in the service area, though no new case has yet been linked.",
+      "category": "health",
+      "severity": 2,
+      "lat": 34.94,
+      "lon": -82.23,
+      "locationName": "Greer, South Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-SC",
+      "sources": [
+        {
+          "url": "https://dph.sc.gov/news/dph-confirms-measles-presence-greer-wastewater-sample",
+          "domain": "sc.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.foxcarolina.com/2026/12/23/dph-presence-measles-confirmed-wastewater-sample-greer/",
+          "domain": "foxcarolina.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fitsnews.com/2026/12/24/release-scdph-confirms-measles-presence-in-greer-wastewater-sample/",
+          "domain": "fitsnews.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "954cdac2c56a",
+      "headline": "Texas Renews Drought Disaster Declaration Covering 55 Counties Amid Exceptional East Texas Drought",
+      "summary": "Gov. Greg Abbott renewed and amended a drought disaster proclamation covering 55 Texas counties, plus 17 wildfire disaster counties. Upshur County in East Texas is in 'exceptional' drought with only about 63% of normal 2026 rainfall, prompting fireworks bans ahead of New Year's.",
+      "category": "disaster",
+      "severity": 2,
+      "lat": 32.8,
+      "lon": -94.95,
+      "locationName": "Gilmer, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://gov.texas.gov/es/news/post/governor-abbott-amends-renews-drought-disaster-proclamation-in-december-2026",
+          "domain": "texas.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.gilmermirror.com/2026/12/27/upshur-county-mired-in-exceptional-drought-as-state-disaster-declaration-renewed/",
+          "domain": "gilmermirror.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://spotontexas.com/tx-politics/5600232/governor-abbott-amends-renews.html",
+          "domain": "spotontexas.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "69538c31e776",
+      "headline": "Wisconsin Reports First Pediatric RSV-Associated Death of 2026-27 Respiratory Virus Season",
+      "summary": "The Wisconsin Department of Health Services announced Dec. 23 the season's first pediatric death associated with RSV, withholding the child's age and other identifying details. DHS noted respiratory illness activity is rising statewide.",
+      "category": "health",
+      "severity": 2,
+      "lat": 43.0731,
+      "lon": -89.4012,
+      "locationName": "Madison, Wisconsin, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WI",
+      "sources": [
+        {
+          "url": "https://www.dhs.wisconsin.gov/news/releases/122326.htm",
+          "domain": "wisconsin.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wisn.com/article/wisconsin-rsv-pediatric-death-2026/74784163",
+          "domain": "wisn.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wmtv15news.com/2026/12/23/wisconsin-reports-first-pediatric-rsv-death-season/",
+          "domain": "wmtv15news.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
       "firstSeen": "2026-12-26T15:24:04.329Z",
       "lastUpdated": "2026-12-26T15:24:04.329Z",
       "expiresAt": "2026-12-28T03:24:04.329Z",
@@ -4379,40 +4207,160 @@
       "isBreaking": false
     },
     {
-      "id": "69538c31e776",
-      "headline": "Wisconsin Reports First Pediatric RSV-Associated Death of 2026-27 Respiratory Virus Season",
-      "summary": "The Wisconsin Department of Health Services announced Dec. 23 the season's first pediatric death associated with RSV, withholding the child's age and other identifying details. DHS noted respiratory illness activity is rising statewide.",
-      "category": "health",
+      "id": "c562041f3cf5",
+      "headline": "Jonesboro, GA Council Votes to Remove Mayor; Removal Suspended Pending Appeal",
+      "summary": "After an roughly 11-hour investigative hearing, the Jonesboro, Georgia city council voted unanimously to remove Mayor Donya Sartor on 11 misconduct counts. Sartor's legal team appealed to Clayton County Superior Court, which automatically suspended the removal pending the appeal, leaving disagreement over who currently holds authority.",
+      "category": "politics",
       "severity": 2,
-      "lat": 43.0731,
-      "lon": -89.4012,
-      "locationName": "Madison, Wisconsin, USA",
+      "lat": 33.52,
+      "lon": -84.35,
+      "locationName": "Jonesboro, Georgia, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-WI",
+      "subdivision": "US-GA",
       "sources": [
         {
-          "url": "https://www.dhs.wisconsin.gov/news/releases/122326.htm",
-          "domain": "wisconsin.gov",
-          "reliability": 85,
+          "url": "https://www.cbsnews.com/atlanta/news/jonesboro-council-votes-to-remove-mayor-donya-sartor-lawyers-disagree-on-whos-in-charge/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.wisn.com/article/wisconsin-rsv-pediatric-death-2026/74784163",
-          "domain": "wisn.com",
+          "url": "https://www.wsbtv.com/news/local/jonesboro-mayor-faces-possible-removal-office-amid-11-misconduct-allegations/QBSKWVGMW5F2ZOA33GV3RB7FLI/",
+          "domain": "wsbtv.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://www.wmtv15news.com/2026/12/23/wisconsin-reports-first-pediatric-rsv-death-season/",
-          "domain": "wmtv15news.com",
+          "url": "https://www.news-daily.com/news/jonesboro-council-votes-unanimously-to-unseat-mayor/article_b0a9ea71-4aa1-4a0a-b748-33e1eef96b7e.html",
+          "domain": "news-daily.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 55,
+      "trustScore": 54,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "86934a9ac3e2",
+      "headline": "Pritzker Commutes Life Sentence of Woman in Joliet 'Nightmare on Hickory Street' Double Murder",
+      "summary": "Gov. JB Pritzker's clemency order, dated Dec 17, 2026, commuted Bethany McKee's life sentence to time served in a 2013 Joliet, Illinois double murder case. McKee was released on Christmas Eve after 14 years in prison, a decision Will County State's Attorney James Glasgow has objected to.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 41.53,
+      "lon": -88.08,
+      "locationName": "Joliet, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/chicago/news/pritzker-commutes-sentence-bethany-mckee-2013-joliet-double-murder/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.shawlocal.com/the-herald-news/2026/12/24/woman-convicted-in-joliet-nightmare-on-hickory-street-case-released-from-prison-after-pritzker-clemency/",
+          "domain": "shawlocal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.nbcchicago.com/news/local/gov-pritzker-grants-clemency-to-woman-convicted-in-brutal-joliet-double-murder/4032869/",
+          "domain": "nbcchicago.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "5e7db53cb3bb",
+      "headline": "Boeing Files WARN Notice for 835 Layoffs in Washington State",
+      "summary": "Boeing filed WARN notices in mid-December 2026 disclosing 835 layoffs in Washington state, with 4 effective Jan 22, 2027 and 831 effective Feb 12, 2027, concentrated among engineers, mechanics, inspectors and production staff at its Everett and Renton facilities. The cuts are part of a previously announced roughly 5%, 2,500-job reduction to Boeing's commercial airplane workforce.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 47.98,
+      "lon": -122.2,
+      "locationName": "Everett, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://lynnwoodtimes.com/2026/12/14/boeing-lay-off/",
+          "domain": "lynnwoodtimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.rentonreporter.com/2026/12/14/boeing-announces-layoffs-of-835-employees-including-south-county/",
+          "domain": "rentonreporter.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
+      "id": "4e32104fe695",
+      "headline": "North Carolina Hemp Businesses Cut Jobs as Federal THC Ban Takes Effect, Thousands of Layoffs Feared",
+      "summary": "Raleigh-based Hemp Farmacy laid off about a third of its staff and closed three stores after a federal ban limiting hemp-derived THC to 0.4 mg per container took effect Dec. 11, 2026; Raleigh THC-seltzer maker Groovewagon has also cut jobs. Economists estimate the ban could cost North Carolina up to 11,000 jobs statewide.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 35.7796,
+      "lon": -78.6382,
+      "locationName": "Raleigh, North Carolina, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NC",
+      "sources": [
+        {
+          "url": "https://www.wral.com/news/local/nc-hemp-compay-lays-off-employees-after-federal-thc-ban-december-2026/",
+          "domain": "wral.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.axios.com/local/raleigh/2026/12/14/north-carolina-federal-hemp-ban-dispensaries-breweries",
+          "domain": "axios.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://ncnewsline.com/2026/12/17/as-north-carolina-considers-legalizing-marijuana-hemp-businesses-look-for-clarity-after-federal-ban/",
+          "domain": "ncnewsline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
       "firstSeen": "2026-12-26T15:24:04.329Z",
       "lastUpdated": "2026-12-26T15:24:04.329Z",
       "expiresAt": "2026-12-28T03:24:04.329Z",
@@ -4495,43 +4443,36 @@
       "isBreaking": false
     },
     {
-      "id": "4e32104fe695",
-      "headline": "North Carolina Hemp Businesses Cut Jobs as Federal THC Ban Takes Effect, Thousands of Layoffs Feared",
-      "summary": "Raleigh-based Hemp Farmacy laid off about a third of its staff and closed three stores after a federal ban limiting hemp-derived THC to 0.4 mg per container took effect Dec. 11, 2026; Raleigh THC-seltzer maker Groovewagon has also cut jobs. Economists estimate the ban could cost North Carolina up to 11,000 jobs statewide.",
-      "category": "economy",
+      "id": "e17235d5fc3c",
+      "headline": "USGS Forecasts Kilauea's 59th Lava-Fountaining Episode to Begin Between Dec. 27 and Jan. 2",
+      "summary": "USGS Hawaiian Volcano Observatory reports Kilauea's summit eruption has paused since Episode 58 ended Dec 14, 2026, with the volcano now re-inflating. Episode 59 is forecast to begin between Dec 27, 2026 and Jan 2, 2027, which would set a record for the most fountaining episodes at Kilauea since 1823; the Volcano Alert Level remains ADVISORY.",
+      "category": "science",
       "severity": 2,
-      "lat": 35.7796,
-      "lon": -78.6382,
-      "locationName": "Raleigh, North Carolina, USA",
+      "lat": 19.41,
+      "lon": -155.29,
+      "locationName": "Hawaii Volcanoes National Park, Hawaii, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-NC",
+      "subdivision": "US-HI",
       "sources": [
         {
-          "url": "https://www.wral.com/news/local/nc-hemp-compay-lays-off-employees-after-federal-thc-ban-december-2026/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.axios.com/local/raleigh/2026/12/14/north-carolina-federal-hemp-ban-dispensaries-breweries",
-          "domain": "axios.com",
-          "reliability": 80,
+          "url": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+          "domain": "usgs.gov",
+          "reliability": 95,
           "bias": "center"
         },
         {
-          "url": "https://ncnewsline.com/2026/12/17/as-north-carolina-considers-legalizing-marijuana-hemp-businesses-look-for-clarity-after-federal-ban/",
-          "domain": "ncnewsline.com",
+          "url": "https://www.bigislandvideonews.com/2026/12/21/kilauea-volcano-update-for-monday-december-21/",
+          "domain": "bigislandvideonews.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
+      "trustScore": 52,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
       "isBreaking": false
     },
     {
@@ -4573,6 +4514,46 @@
       "isBreaking": false
     },
     {
+      "id": "99dbff05030d",
+      "headline": "Oklahoma AG Rules Troopers Cannot Assist Turnpike Survey Crews Entering Private Land",
+      "summary": "Oklahoma Attorney General Gentner Drummond issued an opinion around Dec 22, 2026 stating that Highway Patrol troopers cannot assist Oklahoma Turnpike Authority survey crews accessing private property for the $8.2 billion 'ACCESS Oklahoma' turnpike expansion. The opinion followed landowner complaints in a state representative's district.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 35.47,
+      "lon": -97.51,
+      "locationName": "Oklahoma City, Oklahoma, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OK",
+      "sources": [
+        {
+          "url": "https://oklahomavoice.com/2026/12/22/state-troopers-cannot-help-oklahoma-turnpike-employees-with-land-surveys-ag-decides/",
+          "domain": "oklahomavoice.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/state-troopers-cannot-help-oklahoma-230728736.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://okenergytoday.com/2026/12/ag-rules-state-troopers-cannot-help-survey-crews-in-controversial-turnpike-project/",
+          "domain": "okenergytoday.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-27T15:25:15.882Z",
+      "lastUpdated": "2026-12-27T15:25:15.882Z",
+      "expiresAt": "2026-12-29T03:25:15.882Z",
+      "isBreaking": false
+    },
+    {
       "id": "3c2ac04378c0",
       "headline": "Japan's Strongest Cold Air Mass of the Season Brings Heavy Snow to Sea of Japan Coast",
       "summary": "The Japan Meteorological Agency warned of the season's strongest cold air mass, forecasting up to 80cm of snow in Hokuriku, 70cm in Tohoku, 60cm in Kanto-Koshin including Tokyo, 50cm in Hokkaido and 40cm in Kinki between Dec 26-27. Officials warned of blizzards, high waves and widespread travel disruption heading into the New Year holiday.",
@@ -4608,209 +4589,6 @@
       "firstSeen": "2026-12-26T06:03:18.003Z",
       "lastUpdated": "2026-12-26T06:03:18.003Z",
       "expiresAt": "2026-12-27T18:03:18.003Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8b10622b9100",
-      "headline": "Backup Generator Failure Leaves RDU Terminal 1 Dark for Hours During Christmas Travel Rush",
-      "summary": "A downed power line, caused by a fallen pine tree per Duke Energy, knocked out commercial power to Raleigh-Durham International Airport's Terminal 1 on Dec. 23, and the airport's backup generator failed to start, leaving parts of the terminal without lighting for over three hours. Flights, baggage handling and TSA screening were not disrupted; RDU has since installed a temporary generator.",
-      "category": "society",
-      "severity": 2,
-      "lat": 35.8776,
-      "lon": -78.7875,
-      "locationName": "Morrisville, North Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NC",
-      "sources": [
-        {
-          "url": "https://www.wral.com/news/local/rdu-christmas-week-power-outage-what-happened-december-2026/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/power-outage-rdu-caused-generator-172916393.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.cbs17.com/news/local-news/wake-county-news/rdu-stays-busy-on-christmas-eve-as-rainstorms-continue/",
-          "domain": "cbs17.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
-      "isBreaking": false
-    },
-    {
-      "id": "04ff2d67dd15",
-      "headline": "Six Shot in Christmas-Morning Apartment Shooting in North Little Rock",
-      "summary": "Just after 1 a.m. on Dec. 25, 2026, six people were shot following an argument at The Homes at Pine Crossing apartment complex in North Little Rock. One victim is in critical condition and five are stable; police have identified persons of interest but made no arrests as of the latest reports.",
-      "category": "society",
-      "severity": 2,
-      "lat": 34.7695,
-      "lon": -92.2671,
-      "locationName": "North Little Rock, Arkansas, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AR",
-      "sources": [
-        {
-          "url": "https://www.fox16.com/crime/neighbors-say-argument-led-to-nlr-apartment-complex-shooting/",
-          "domain": "fox16.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.thv11.com/article/news/crime/early-morning-shooting-leaves-six-injured-in-north-little-rock/91-89b8ef0a-a6a6-4384-bf10-c8a565a0eaab",
-          "domain": "thv11.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/neighbors-argument-led-nlr-apartment-002951840.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
-      "isBreaking": false
-    },
-    {
-      "id": "8b2c0ec4602b",
-      "headline": "14 Latent Tuberculosis Infections Identified Following Mass Testing at West Virginia Coal Mine",
-      "summary": "The Taylor County Health Department identified 14 latent, non-contagious tuberculosis infections during mass testing of Leer Mine employees, prompted by an active TB case linked to the mine in October 2026. Officials said no additional active cases were found and the general public is not believed to be at risk; treatment recommendations for the latent cases are in progress.",
-      "category": "health",
-      "severity": 2,
-      "lat": 39.3426,
-      "lon": -80.0012,
-      "locationName": "Grafton, West Virginia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WV",
-      "sources": [
-        {
-          "url": "https://wvmetronews.com/2026/12/24/health-department-identifies-latent-tb-at-leer-mine/",
-          "domain": "wvmetronews.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wdtv.com/2026/12/23/update-14-latent-tuberculosis-infections-identified-during-taylor-county-mining-study/",
-          "domain": "wdtv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wboy.com/news/health/latent-tuberculosis-found-among-14-people-following-taylor-county-mining-study/",
-          "domain": "wboy.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
-      "isBreaking": false
-    },
-    {
-      "id": "02ffb0b571f9",
-      "headline": "Trump Administration Expands Federal Disaster Aid for Southwest Colorado Flooding",
-      "summary": "On Dec. 24, 2026, the Trump administration amended a major disaster declaration to add FEMA individual assistance for Archuleta, Conejos, La Plata and Rio Grande counties in southwest Colorado, covering flooding from Oct. 22 to Nov. 5. The amendment reverses an earlier partial denial and extends public-assistance funding to additional counties.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 37.2753,
-      "lon": -107.8801,
-      "locationName": "Durango, Colorado, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CO",
-      "sources": [
-        {
-          "url": "https://www.spokesman.com/stories/2026/dec/25/trump-administration-reverses-course-approves-full/",
-          "domain": "spokesman.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://coloradonewsline.com/2026/12/25/trump-administration-expands-disaster-aid-flooding/",
-          "domain": "coloradonewsline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.pagosasun.com/stories/governor-announces-expanded-federal-disaster-assistance-for-southwestern-colorado,164045",
-          "domain": "pagosasun.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
-      "isBreaking": false
-    },
-    {
-      "id": "db73e229b171",
-      "headline": "Second Cyberattack in Two Weeks Forces Wyoming to Take State Websites Offline",
-      "summary": "Early on Dec. 20, 2026, Wyoming detected unauthorized, AI-assisted exploitation activity targeting state web servers and took the Governor's website and several Secretary of State online services offline as a precaution. This is the second distinct cyber incident affecting Wyoming state systems in under two weeks, following a Dec. 8 attack on third-party payroll vendor CGI; officials say there is no indication personal data was taken.",
-      "category": "society",
-      "severity": 2,
-      "lat": 41.14,
-      "lon": -104.8202,
-      "locationName": "Cheyenne, Wyoming, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-WY",
-      "sources": [
-        {
-          "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf",
-          "domain": "govdelivery.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/",
-          "domain": "cowboystatedaily.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.kotatv.com/2026/12/21/cyberattack-forces-several-wyoming-government-websites-offline/",
-          "domain": "kotatv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-26T15:24:04.329Z",
-      "lastUpdated": "2026-12-26T15:24:04.329Z",
-      "expiresAt": "2026-12-28T03:24:04.329Z",
       "isBreaking": false
     },
     {
@@ -4881,13 +4659,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 105,
-    "carried": 68,
-    "updated": 19,
-    "expired": 27,
+    "multiSource": 101,
+    "carried": 82,
+    "updated": 2,
+    "expired": 21,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 5.83,
-    "budgetUsd": 12
+    "costUsd": 4.56,
+    "budgetUsd": 8
   }
 }
