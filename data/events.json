@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:09:09.833Z",
+  "generatedAt": "2027-01-01T15:27:19.379Z",
   "mode": "daily",
   "events": [
     {
@@ -984,33 +984,43 @@
       "isBreaking": false
     },
     {
-      "id": "6af30318bb01",
-      "headline": "Armed Attacks Kill and Injure Dozens Across Colombia's Cauca Region",
-      "summary": "Gunmen killed 13 people at a party in Padilla, Cauca on Dec 14, 2026, and a drone attack days later dropped explosives on a festival and police station in Inzá, injuring 50-60 people. The attacks are attributed to FARC-EMC dissidents and the ELN amid rising rural violence.",
-      "category": "conflict",
+      "id": "56c0e4744314",
+      "headline": "Arkansas Supreme Court Crisis Deepens as Second Justice Recuses, Another Resigns",
+      "summary": "Following the suspension of Chief Justice Karen Baker over a bar-exam-score manipulation scandal, Justice Courtney Hudson recused herself from the case and Justice Rhonda Wood announced her resignation effective Feb. 1. The scandal implicates 82 attorneys facing possible suspension.",
+      "category": "politics",
       "severity": 4,
-      "lat": 2.9,
-      "lon": -76.1,
-      "locationName": "Cauca, Colombia",
-      "countryCode": "CO",
+      "lat": 34.7465,
+      "lon": -92.2896,
+      "locationName": "Little Rock, Arkansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AR",
       "sources": [
         {
-          "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
-          "domain": "aljazeera.com",
-          "reliability": 78,
-          "bias": "center-left"
+          "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
+          "domain": "pbs.org",
+          "reliability": 87,
+          "bias": "center"
         },
         {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-15/drone-attack-injures-more-than-50-people-in-southwest-colombia",
-          "domain": "usnews.com",
-          "reliability": 75,
-          "bias": "center"
+          "url": "https://www.kark.com/news/arkansas-courts/arkansas-supreme-court-justice-courtney-hudson-recuses-herself-from-bar-exam-scandal-case/",
+          "domain": "kark.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://arktimes.com/arkansas-blog/2026/12/16/justice-rhonda-wood-is-resigning-from-the-supreme-court",
+          "domain": "arktimes.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
         }
       ],
-      "trustScore": 54,
-      "firstSeen": "2026-12-29T06:08:20.574Z",
-      "lastUpdated": "2026-12-29T06:08:20.574Z",
-      "expiresAt": "2027-01-02T06:08:20.574Z",
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-05T15:27:19.379Z",
       "isBreaking": false
     },
     {
@@ -1051,6 +1061,36 @@
       "firstSeen": "2026-12-31T15:26:10.540Z",
       "lastUpdated": "2026-12-31T15:26:10.540Z",
       "expiresAt": "2027-01-04T15:26:10.540Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6af30318bb01",
+      "headline": "Armed Attacks Kill and Injure Dozens Across Colombia's Cauca Region",
+      "summary": "Gunmen killed 13 people at a party in Padilla, Cauca on Dec 14, 2026, and a drone attack days later dropped explosives on a festival and police station in Inzá, injuring 50-60 people. The attacks are attributed to FARC-EMC dissidents and the ELN amid rising rural violence.",
+      "category": "conflict",
+      "severity": 4,
+      "lat": 2.9,
+      "lon": -76.1,
+      "locationName": "Cauca, Colombia",
+      "countryCode": "CO",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
+          "domain": "aljazeera.com",
+          "reliability": 78,
+          "bias": "center-left"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-15/drone-attack-injures-more-than-50-people-in-southwest-colombia",
+          "domain": "usnews.com",
+          "reliability": 75,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2026-12-29T06:08:20.574Z",
+      "lastUpdated": "2026-12-29T06:08:20.574Z",
+      "expiresAt": "2027-01-02T06:08:20.574Z",
       "isBreaking": false
     },
     {
@@ -1766,6 +1806,52 @@
       "isBreaking": false
     },
     {
+      "id": "bf1ccc0f3614",
+      "headline": "Data Breach at Baylor Scott & White Health Exposes Nearly 8 Million Texans' Personal Data",
+      "summary": "Baylor Scott & White Health disclosed that unauthorized access between November 7-11, 2026 exposed names, addresses, dates of birth and Social Security numbers for about 7.97 million Texans, part of 8.78 million affected nationwide. The health system said electronic health records and patient care were not affected, and it filed notice with the Texas attorney general on December 30.",
+      "category": "society",
+      "severity": 3,
+      "lat": 32.78,
+      "lon": -96.8,
+      "locationName": "Dallas, Texas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-TX",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.kera.org/2026/12/31/baylor-scott-white-health-data-breach-affects-almost-8-million-texans/",
+          "domain": "kera.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.click2houston.com/news/texas/2026/12/31/nearly-8-million-texans-affected-by-baylor-scott-white-health-data-breach/",
+          "domain": "click2houston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/baylor-scott-white-announces-data-215044106.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 70,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T15:26:10.540Z",
+      "isBreaking": false
+    },
+    {
       "id": "0f33b9b6636d",
       "headline": "Drone and Rocket Attack Suspends Myanmar Junta Peace Conference",
       "summary": "A junta-organized peace conference in Loikaw, Karenni State, was struck by suicide drones and improvised rockets on December 29-30, forcing suspension of the second day. No injuries were reported and no group claimed responsibility; the Karenni Nationalities Defense Force had urged a boycott, and major armed groups stayed away from this and other regional conferences ahead of a planned February 5-9 Union Peace Conference.",
@@ -1844,47 +1930,55 @@
       "isBreaking": false
     },
     {
-      "id": "bf1ccc0f3614",
-      "headline": "Data Breach at Baylor Scott & White Health Exposes Nearly 8 Million Texans' Personal Data",
-      "summary": "Baylor Scott & White Health disclosed that unauthorized access between November 7-11, 2026 exposed names, addresses, dates of birth and Social Security numbers for about 7.97 million Texans, part of 8.78 million affected nationwide. The health system said electronic health records and patient care were not affected, and it filed notice with the Texas attorney general on December 30.",
-      "category": "society",
+      "id": "6fa3ec42ad65",
+      "headline": "Georgia-South Carolina Flooding Spreads as Alapaha, Congaree and Great Pee Dee Rivers Exceed Flood Stage",
+      "summary": "The regional flooding that set a record crest on Georgia's Satilla River has spread to new waterways, with the Alapaha River at Statenville cresting near 105.3 feet—above major flood stage—and new flood warnings issued for South Carolina's Congaree and Great Pee Dee rivers. The event remains short of the Alapaha's 2009 record of 107.62 feet.",
+      "category": "disaster",
       "severity": 3,
-      "lat": 32.78,
-      "lon": -96.8,
-      "locationName": "Dallas, Texas, USA",
+      "lat": 30.7,
+      "lon": -83.03,
+      "locationName": "Statenville, Georgia, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-TX",
+      "subdivision": "US-GA",
       "sources": [
         {
-          "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/",
+          "url": "https://www.walb.com/2026/12/29/flood-warning-issued-along-alapaha-river-echols-county-residents-urged-move-higher-ground/",
+          "domain": "walb.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news4jax.com/weather/2026/12/30/cold-mornings-major-river-flooding-and-a-dry-new-years-eve-forecast-for-northeast-florida-southeast-georgia/",
+          "domain": "news4jax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.defconlevel.com/alert/2026-12-31-nws-noaa-weather-flood-warning-congaree-river-at-congaree-np-near-gadsden-calhoun-richland",
+          "domain": "defconlevel.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.cbsnews.com/atlanta/news/at-least-1-dead-in-south-georgia-floods-gov-kemp-warns-conditions-could-worsen-through-wednesday/",
           "domain": "cbsnews.com",
           "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.kera.org/2026/12/31/baylor-scott-white-health-data-breach-affects-almost-8-million-texans/",
-          "domain": "kera.org",
+          "url": "https://www.gpb.org/news/2026/12/28/gov-kemp-visits-south-georgia-regions-affected-by-recent-flooding",
+          "domain": "gpb.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
-        },
-        {
-          "url": "https://www.click2houston.com/news/texas/2026/12/31/nearly-8-million-texans-affected-by-baylor-scott-white-health-data-breach/",
-          "domain": "click2houston.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/baylor-scott-white-announces-data-215044106.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
         }
       ],
-      "trustScore": 70,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "trustScore": 68,
+      "firstSeen": "2026-12-29T15:25:53.466Z",
       "lastUpdated": "2026-12-31T15:26:10.540Z",
       "expiresAt": "2027-01-02T15:26:10.540Z",
       "isBreaking": false
@@ -2149,60 +2243,6 @@
       "isBreaking": false
     },
     {
-      "id": "6fa3ec42ad65",
-      "headline": "Georgia-South Carolina Flooding Spreads as Alapaha, Congaree and Great Pee Dee Rivers Exceed Flood Stage",
-      "summary": "The regional flooding that set a record crest on Georgia's Satilla River has spread to new waterways, with the Alapaha River at Statenville cresting near 105.3 feet—above major flood stage—and new flood warnings issued for South Carolina's Congaree and Great Pee Dee rivers. The event remains short of the Alapaha's 2009 record of 107.62 feet.",
-      "category": "disaster",
-      "severity": 3,
-      "lat": 30.7,
-      "lon": -83.03,
-      "locationName": "Statenville, Georgia, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-GA",
-      "sources": [
-        {
-          "url": "https://www.walb.com/2026/12/29/flood-warning-issued-along-alapaha-river-echols-county-residents-urged-move-higher-ground/",
-          "domain": "walb.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.news4jax.com/weather/2026/12/30/cold-mornings-major-river-flooding-and-a-dry-new-years-eve-forecast-for-northeast-florida-southeast-georgia/",
-          "domain": "news4jax.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.defconlevel.com/alert/2026-12-31-nws-noaa-weather-flood-warning-congaree-river-at-congaree-np-near-gadsden-calhoun-richland",
-          "domain": "defconlevel.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.cbsnews.com/atlanta/news/at-least-1-dead-in-south-georgia-floods-gov-kemp-warns-conditions-could-worsen-through-wednesday/",
-          "domain": "cbsnews.com",
-          "reliability": 82,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.gpb.org/news/2026/12/28/gov-kemp-visits-south-georgia-regions-affected-by-recent-flooding",
-          "domain": "gpb.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 68,
-      "firstSeen": "2026-12-29T15:25:53.466Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T15:26:10.540Z",
-      "isBreaking": false
-    },
-    {
       "id": "4fbd21d65bcd",
       "headline": "Xi Calls for Taiwan 'Reunification' in Softer New Year Address",
       "summary": "In his New Year's Eve address, Xi Jinping called on 'more compatriots in Taiwan' to join peaceful cross-strait 'reunification,' using a notably softer tone than in prior years by dropping 'unstoppable' language and any reference to force, amid heightened tension from Trump's recent remarks on Taiwan's status.",
@@ -2230,6 +2270,45 @@
       "firstSeen": "2027-01-01T06:09:09.833Z",
       "lastUpdated": "2027-01-01T06:09:09.833Z",
       "expiresAt": "2027-01-03T06:09:09.833Z",
+      "isBreaking": false
+    },
+    {
+      "id": "ebc7fc11e9be",
+      "headline": "Arkansas Wildfire Acreage Burned in 2026 Hits Highest Level in Two Decades",
+      "summary": "Arkansas's Forestry Division responded to 2,203 wildfires that burned 41,845 acres in 2026, the most since 2006. The fires threatened more than 1,600 structures with an estimated $183 million in home value.",
+      "category": "climate",
+      "severity": 3,
+      "lat": 34.7465,
+      "lon": -92.2896,
+      "locationName": "Little Rock, Arkansas, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AR",
+      "sources": [
+        {
+          "url": "https://portal.arkansas.gov/news/arkansas-department-of-agriculture-responds-to-more-than-2000-wildfires-in-2026/",
+          "domain": "arkansas.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://arkansasadvocate.com/2026/12/31/arkansas-acres-burned-in-wildfires-highest-in-2-decades-state-agency-says/",
+          "domain": "arkansasadvocate.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/arkansas-wildfires-burn-more-41-174421774.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 65,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
       "isBreaking": false
     },
     {
@@ -2684,6 +2763,86 @@
       "isBreaking": false
     },
     {
+      "id": "9d513f9b348f",
+      "headline": "Sewage Spill From Richmond-Area Pumping Station Contaminates James River, Prompts Shellfish Closure",
+      "summary": "A force-main break at the Gillies Creek Pumping Station, discovered Dec. 23, released roughly 38 million gallons of raw sewage into Gillies Creek and the James River by Dec. 31. Virginia health officials issued an emergency shellfish-harvesting closure through Jan. 28, 2027.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 37.5407,
+      "lon": -77.3421,
+      "locationName": "Henrico, Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VA",
+      "sources": [
+        {
+          "url": "https://www.vdh.virginia.gov/news/public-relations-contacts/2026-regional-news-releases/virginia-department-of-health-closes-portion-of-james-river-to-shellfish-harvesting/",
+          "domain": "virginia.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wric.com/news/local-news/henrico-county/gillies-creek-sewage-spill-update-dec31/",
+          "domain": "wric.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wtvr.com/news/local-news/virginia-health-officials-issue-james-river-advisory-after-22-million-gallons-of-sewage-spill",
+          "domain": "wtvr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c8b070a3918b",
+      "headline": "New Indiana Medicaid Work Requirements Take Effect With Over 58,000 Enrollees Non-Compliant",
+      "summary": "Starting Jan. 1, Healthy Indiana Plan members ages 19-64 must complete 80 hours a month of work, training or community service unless exempted. State data show more than 58,000 enrollees had not yet met the requirement as of October.",
+      "category": "health",
+      "severity": 3,
+      "lat": 39.7684,
+      "lon": -86.1581,
+      "locationName": "Indianapolis, Indiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IN",
+      "sources": [
+        {
+          "url": "https://www.in.gov/fssa/hip/hip-work-requirements/hwr-partner-toolkit",
+          "domain": "in.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://wibc.com/904592/indiana-laws-going-into-effect-january-1-2027/",
+          "domain": "wibc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://indianahealthonline.org/big-changes-are-coming-to-the-healthy-indiana-plan-heres-what-you-need-to-know/",
+          "domain": "indianahealthonline.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
       "id": "c47523c05327",
       "headline": "Somalia Masses 3,000 Federal Troops to Retake Baidoa",
       "summary": "Somalia's federal government massed around 3,000 troops near Baidoa after fighters loyal to a rival former regional president seized control of the city. The buildup comes ahead of planned talks aimed at resolving the standoff. The crisis adds to instability in southwestern Somalia separate from ongoing al-Shabaab operations.",
@@ -2719,6 +2878,86 @@
       "firstSeen": "2026-12-31T06:07:33.313Z",
       "lastUpdated": "2026-12-31T06:07:33.313Z",
       "expiresAt": "2027-01-02T06:07:33.313Z",
+      "isBreaking": false
+    },
+    {
+      "id": "933789fa62fe",
+      "headline": "Thousands in Massachusetts' Essex County Still Without Power Days After Nor'easter",
+      "summary": "A nor'easter with gusts up to 78 mph and nearly 5 inches of rain knocked out power to roughly 160,000 Massachusetts customers at its peak. Towns in Essex County such as Topsfield, Boxford and Newbury saw near-total blackouts, and thousands remained without power days later.",
+      "category": "disaster",
+      "severity": 3,
+      "lat": 42.6334,
+      "lon": -70.9378,
+      "locationName": "Topsfield, Massachusetts, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MA",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/boston/news/massachusetts-power-outages-noreaster/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wcvb.com/article/neponset-river-flooding-concerns-storm/74809118",
+          "domain": "wcvb.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.boston.com/news/local-news/2026/12/30/heres-where-thousands-are-still-without-power-after-the-noreaster/",
+          "domain": "boston.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "e5c40411bc2a",
+      "headline": "Sister of Woman Fatally Shot by Burns, Oregon Police Officer Demands Accountability",
+      "summary": "Katie Timmerman, 26, was fatally shot Dec. 15 by officer Dustin Beers during a roadside stop, and state investigators have confirmed she was unarmed. Her sister is demanding accountability, and the family's attorney says they will sue if bodycam footage is not released; Beers remains on administrative leave.",
+      "category": "conflict",
+      "severity": 3,
+      "lat": 43.5865,
+      "lon": -119.0541,
+      "locationName": "Burns, Oregon, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-OR",
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/hurt-sister-woman-killed-cop-speaks/story?id=139260533",
+          "domain": "abcnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.opb.org/article/2026/12/31/katie-timmerman-shooting-burns-officer/",
+          "domain": "opb.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://katu.com/news/local/sister-of-burns-shooting-victim-speaks-out-something-doesnt-make-sense-katie-timmerman-police-department-shooting-bodycam-oregon-state-police",
+          "domain": "katu.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
       "isBreaking": false
     },
     {
@@ -2938,6 +3177,170 @@
       "isBreaking": false
     },
     {
+      "id": "184969f06d89",
+      "headline": "Jocelyn Benson Sworn In as Michigan's 50th Governor, Cementing Democratic Trifecta",
+      "summary": "Jocelyn Benson was sworn in as Michigan's governor at noon on Jan. 1 outside the State Capitol, alongside Lt. Gov.-elect Winnie Brinks, Secretary of State-elect Garlin Gilchrist II and Attorney General-elect Eli Savit. Democrats now control the governorship and both legislative chambers.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 42.7325,
+      "lon": -84.5555,
+      "locationName": "Lansing, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.fox2detroit.com/news/watch-governor-elect-jocelyn-bensons-inauguration-state-capitol",
+          "domain": "fox2detroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.clickondetroit.com/news/local/2027/01/01/live-stream-watch-swearing-in-ceremony-for-michigan-gov-elect-benson/",
+          "domain": "clickondetroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wxyz.com/news/watch-live-at-11-jocelyn-benson-to-be-sworn-in-as-michigans-next-governor",
+          "domain": "wxyz.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "ec61c5a652bf",
+      "headline": "Wyoming Judge Strikes Down 4% Property Tax Assessment Cap as Unconstitutional",
+      "summary": "Judge Nathaniel Hibben ruled that Wyoming's 2024 law capping annual property-tax-assessment increases at 4% violates the state's uniform-valuation clause. The case stemmed from Gov. Mark Gordon's suit against the State Board of Equalization and is expected to be appealed to the Wyoming Supreme Court.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 41.14,
+      "lon": -104.8202,
+      "locationName": "Cheyenne, Wyoming, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WY",
+      "sources": [
+        {
+          "url": "https://cowboystatedaily.com/2026/12/30/judge-throws-out-wyomings-4-property-tax-cap-says-it-favors-pricier-homes/",
+          "domain": "cowboystatedaily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://wyofile.com/court-nullifies-4-limit-on-wyoming-property-tax-increases-upending-levies-statewide/",
+          "domain": "wyofile.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.greenriverstar.com/story/2026/06/25/news/judge-backs-gordon-on-property-tax-cap-question-for-now/14022.html",
+          "domain": "greenriverstar.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "4b9bab2be408",
+      "headline": "Indiana Records Fourth Measles Death of 2026 After Henry County Infant Dies",
+      "summary": "An infant in Henry County died of congenital measles contracted during pregnancy, marking Indiana's fourth measles death of 2026 and third congenital case. The statewide outbreak has reached 632 cases, with 591 among unvaccinated or unknown-status individuals and 146 hospitalizations.",
+      "category": "health",
+      "severity": 3,
+      "lat": 39.93,
+      "lon": -85.37,
+      "locationName": "New Castle, Indiana, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IN",
+      "sources": [
+        {
+          "url": "https://www.cidrap.umn.edu/measles/indiana-reports-another-congenital-measles-death-its-third-such-death-year",
+          "domain": "umn.edu",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wthr.com/article/news/local/indiana-measles-death-toll-rises-4-after-infant-dies-henry-county-illness-fatal/531-09b6f4a0-b84b-4640-84d9-a95f81bfaab4",
+          "domain": "wthr.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wlky.com/article/indiana-infant-fourth-death-measles-2026/74819653",
+          "domain": "wlky.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T15:26:10.540Z",
+      "isBreaking": false
+    },
+    {
+      "id": "4feb9dce3c73",
+      "headline": "DOJ Sues Newsom and Bonta Over California's 'No Kings Act' and Other ICE-Restriction Laws",
+      "summary": "The Justice Department filed suit on December 30 in federal court in Los Angeles against Governor Newsom and Attorney General Bonta, challenging six California statutes—including SB 747, the 'No Kings Act' allowing private suits against immigration agents—on Supremacy Clause grounds. The DOJ seeks injunctions before several of the laws take effect around January 2, 2027.",
+      "category": "politics",
+      "severity": 3,
+      "lat": 34.05,
+      "lon": -118.24,
+      "locationName": "Los Angeles, California, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-CA",
+      "sources": [
+        {
+          "url": "https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/",
+          "domain": "deadline.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/doj-sues-newsom-bonta-los-angeles-over-no-kings-act-sb-873-ab-1807-restricting-ice-1842200",
+          "domain": "ibtimes.co.uk",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.newsmax.com/politics/ice-doj-california/2026/12/30/id/1281216",
+          "domain": "newsmax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T15:26:10.540Z",
+      "isBreaking": false
+    },
+    {
       "id": "b188cca583de",
       "headline": "Trump Removes South Africa and Rwanda From AGOA Trade Program",
       "summary": "Trump signed a proclamation ending South Africa's and Rwanda's AGOA beneficiary status effective January 1, 2027, citing corruption and foreign-policy concerns for South Africa and alleged M23 backing for Rwanda. South Africa's AGOA exports had already fallen to $1.7 billion in 2025 from $4 billion in 2024; other sub-Saharan countries' AGOA status was extended through 2028.",
@@ -3092,88 +3495,6 @@
       "firstSeen": "2026-12-31T06:07:33.313Z",
       "lastUpdated": "2026-12-31T06:07:33.313Z",
       "expiresAt": "2027-01-02T06:07:33.313Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4b9bab2be408",
-      "headline": "Indiana Records Fourth Measles Death of 2026 After Henry County Infant Dies",
-      "summary": "An infant in Henry County died of congenital measles contracted during pregnancy, marking Indiana's fourth measles death of 2026 and third congenital case. The statewide outbreak has reached 632 cases, with 591 among unvaccinated or unknown-status individuals and 146 hospitalizations.",
-      "category": "health",
-      "severity": 3,
-      "lat": 39.93,
-      "lon": -85.37,
-      "locationName": "New Castle, Indiana, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-IN",
-      "sources": [
-        {
-          "url": "https://www.cidrap.umn.edu/measles/indiana-reports-another-congenital-measles-death-its-third-such-death-year",
-          "domain": "umn.edu",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wthr.com/article/news/local/indiana-measles-death-toll-rises-4-after-infant-dies-henry-county-illness-fatal/531-09b6f4a0-b84b-4640-84d9-a95f81bfaab4",
-          "domain": "wthr.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wlky.com/article/indiana-infant-fourth-death-measles-2026/74819653",
-          "domain": "wlky.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T15:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4feb9dce3c73",
-      "headline": "DOJ Sues Newsom and Bonta Over California's 'No Kings Act' and Other ICE-Restriction Laws",
-      "summary": "The Justice Department filed suit on December 30 in federal court in Los Angeles against Governor Newsom and Attorney General Bonta, challenging six California statutes—including SB 747, the 'No Kings Act' allowing private suits against immigration agents—on Supremacy Clause grounds. The DOJ seeks injunctions before several of the laws take effect around January 2, 2027.",
-      "category": "politics",
-      "severity": 3,
-      "lat": 34.05,
-      "lon": -118.24,
-      "locationName": "Los Angeles, California, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-CA",
-      "sources": [
-        {
-          "url": "https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/",
-          "domain": "deadline.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.ibtimes.co.uk/doj-sues-newsom-bonta-los-angeles-over-no-kings-act-sb-873-ab-1807-restricting-ice-1842200",
-          "domain": "ibtimes.co.uk",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.newsmax.com/politics/ice-doj-california/2026/12/30/id/1281216",
-          "domain": "newsmax.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T15:26:10.540Z",
       "isBreaking": false
     },
     {
@@ -3422,6 +3743,74 @@
       "firstSeen": "2027-01-01T06:09:09.833Z",
       "lastUpdated": "2027-01-01T06:09:09.833Z",
       "expiresAt": "2027-01-03T06:09:09.833Z",
+      "isBreaking": false
+    },
+    {
+      "id": "b04b2d9f17c7",
+      "headline": "Grand Jury Testimony Details Starvation, Abuse of Two Las Vegas Girls Despite Prior CPS Referrals",
+      "summary": "Unsealed grand jury testimony shows a 9-year-old and 7-year-old suffered severe malnutrition at the hands of their parents, Antonio Villagrana Sr. and Taylor Slabaugh-Villagrana, despite multiple 2026 child-protective-services referrals that were not fully investigated. The parents face felony child-abuse and kidnapping charges.",
+      "category": "society",
+      "severity": 3,
+      "lat": 36.1699,
+      "lon": -115.1398,
+      "locationName": "Las Vegas, Nevada, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NV",
+      "sources": [
+        {
+          "url": "https://www.reviewjournal.com/crime/las-vegas-parents-indicted-in-severe-child-abuse-starvation-case-3933706/",
+          "domain": "reviewjournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.8newsnow.com/investigators/critical-failures-left-2-girls-unprotected-from-las-vegas-parents-leaving-one-near-death/",
+          "domain": "8newsnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T15:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "f1bc88bd0deb",
+      "headline": "Jury Awards $16.6 Million Against Caesars Over Rape at Flamingo Las Vegas",
+      "summary": "A Clark County jury found Caesars Enterprise Services negligent and awarded $16.6 million to a woman raped in March 2024 at the Flamingo Las Vegas by a man Caesars had banned for life three times but never entered into its facial-recognition system. Caesars said it plans to appeal the verdict.",
+      "category": "society",
+      "severity": 3,
+      "lat": 36.17,
+      "lon": -115.14,
+      "locationName": "Las Vegas, Nevada, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NV",
+      "sources": [
+        {
+          "url": "https://www.reviewjournal.com/news/civil-courts/jury-awards-16-6m-to-woman-sexually-assaulted-at-flamingo-in-las-vegas-3933181/",
+          "domain": "reviewjournal.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://news3lv.com/news/local/jury-awards-166-million-to-woman-sexually-assaulted-at-flamingo-las-vegas",
+          "domain": "news3lv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 41,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T15:26:10.540Z",
       "isBreaking": false
     },
     {
@@ -3777,40 +4166,6 @@
       "isBreaking": false
     },
     {
-      "id": "f1bc88bd0deb",
-      "headline": "Jury Awards $16.6 Million Against Caesars Over Rape at Flamingo Las Vegas",
-      "summary": "A Clark County jury found Caesars Enterprise Services negligent and awarded $16.6 million to a woman raped in March 2024 at the Flamingo Las Vegas by a man Caesars had banned for life three times but never entered into its facial-recognition system. Caesars said it plans to appeal the verdict.",
-      "category": "society",
-      "severity": 3,
-      "lat": 36.17,
-      "lon": -115.14,
-      "locationName": "Las Vegas, Nevada, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NV",
-      "sources": [
-        {
-          "url": "https://www.reviewjournal.com/news/civil-courts/jury-awards-16-6m-to-woman-sexually-assaulted-at-flamingo-in-las-vegas-3933181/",
-          "domain": "reviewjournal.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://news3lv.com/news/local/jury-awards-166-million-to-woman-sexually-assaulted-at-flamingo-las-vegas",
-          "domain": "news3lv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T15:26:10.540Z",
-      "isBreaking": false
-    },
-    {
       "id": "6d6b62d5a9aa",
       "headline": "Finland Buys €80M Anti-Drone Radar After Russian Missile Incursion",
       "summary": "Finland agreed to purchase an €80 million anti-drone radar system from Dutch firm Robin Radar after a Russian cruise missile strayed into its airspace. The purchase follows Putin's admission that a Russian missile breached Finnish airspace. Helsinki is bolstering air defenses amid heightened tensions with Moscow.",
@@ -4125,6 +4480,45 @@
       "isBreaking": false
     },
     {
+      "id": "802e49547861",
+      "headline": "Teen Charged With Attempted Murder After Firing Shot Inside American Dream Mall",
+      "summary": "A 16-year-old was arrested in Newark and charged with juvenile counts equivalent to first-degree attempted murder, conspiracy, aggravated assault and weapons offenses for firing a shot inside the American Dream mall in East Rutherford on Dec. 26 during an apparent gang dispute. No one was injured, but the mall was evacuated.",
+      "category": "conflict",
+      "severity": 2,
+      "lat": 40.8289,
+      "lon": -74.0746,
+      "locationName": "East Rutherford, New Jersey, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NJ",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/newyork/news/american-dream-mall-shooting-teen-arrested/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.fox5ny.com/news/american-dream-mall-shooting-16-year-old-charged-firing-shot-inside-nj-mall",
+          "domain": "fox5ny.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/american-dream-mall-shooting-16-032127387.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 64,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
       "id": "8a5513af42af",
       "headline": "Winter Storm Dumps Up to 3 Feet of Snow Across Rockies, Threatens Yellowstone-Area Travel",
       "summary": "A Pacific-moisture storm beginning December 30 dropped up to three feet of snow at high elevations and 6 to 20 inches in valleys across western Wyoming and southwestern Montana. Winter storm warnings were issued across Idaho, Wyoming and Montana, with travel through Yellowstone and mountain passes expected to become very difficult.",
@@ -4262,6 +4656,246 @@
         }
       ],
       "trustScore": 57,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T03:26:10.540Z",
+      "isBreaking": false
+    },
+    {
+      "id": "64a5270ee36e",
+      "headline": "New Jersey Joins 18-State Coalition Suing EPA Over Heavy-Duty Truck Pollution Rule",
+      "summary": "New Jersey Attorney General Jennifer Davenport joined 17 other states, Washington, D.C. and five cities in a D.C. Circuit lawsuit challenging an EPA rule that loosens emissions regulations for heavy-duty trucks. The coalition argues the rollback violates the Clean Air Act and threatens public health.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 40.2171,
+      "lon": -74.7429,
+      "locationName": "Trenton, New Jersey, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NJ",
+      "sources": [
+        {
+          "url": "https://www.njoag.gov/attorney-general-davenport-joins-lawsuit-challenging-trump-administrations-illegal-attempt-to-weaken-regulation-of-heavy-duty-vehicle-pollution/",
+          "domain": "njoag.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-action-to-stop-trump-administration-from-gutting-vehicle-pollution-regulation/",
+          "domain": "state.or.us",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.forth.news/stories/CiabvQ3vt7rnejaAqmUS7",
+          "domain": "forth.news",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "0957f3303ed9",
+      "headline": "Georgia Gas Prices Set to Rise About 33 Cents a Gallon as Fuel Tax Suspension Expires",
+      "summary": "Gov. Brian Kemp's motor fuel tax suspension, in place since September 2026, expired Dec. 31 without an extension, meaning Georgia drivers face roughly a 33-cent-per-gallon increase starting Jan. 1, 2027 as the state tax resumes.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 33.749,
+      "lon": -84.388,
+      "locationName": "Atlanta, Georgia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-GA",
+      "sources": [
+        {
+          "url": "https://dor.georgia.gov/2026-suspension-georgia-motor-fuel-taxes-faqs",
+          "domain": "georgia.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/atlanta/gasoline-prices-will-rise-333-cents-per-gallon-when-tax-relief-ends/T3ILMYPNYFEIPL5M5GX7BKOGKE/",
+          "domain": "wsbtv.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.news4jax.com/news/local/2026/12/30/georgia-gas-tax-suspension-set-to-expire-at-the-end-of-dec-30-what-drivers-should-know/",
+          "domain": "news4jax.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "8625aea7cac5",
+      "headline": "Flood Watch Issued as Potent New Year's Storm Brings Heavy Rain, Mountain Snow to Arizona",
+      "summary": "A Pacific storm prompted flood watches on Jan. 1 for Yavapai, Gila and northern Maricopa counties, bringing 1-2 inches of rain, more than 6 inches of mountain snow above 6,000 feet, and wind gusts of 25-50 mph. Blowing dust was reported along Interstates 17 and 40.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 33.4484,
+      "lon": -112.074,
+      "locationName": "Phoenix, Arizona, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AZ",
+      "sources": [
+        {
+          "url": "https://www.fox10phoenix.com/weather/arizona-weather-forecast-010127",
+          "domain": "fox10phoenix.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.azfamily.com/2027/01/01/warm-sunny-start-2027-phoenix-gives-way-rain-gusty-winds/",
+          "domain": "azfamily.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://forecast.weather.gov/showsigwx.php?warnzone=AZZ541&warncounty=AZC013&firewxzone=AZZ132&local_place1=8+Miles+W+Anthem+AZ&product1=Wind+Advisory&lat=33.86&lon=-112.28",
+          "domain": "weather.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "a4e91de01791",
+      "headline": "Congress Clears Water Infrastructure Bill Directing Army Corps to Expedite Juneau Glacial-Flood Fix",
+      "summary": "The Water Resources Development Act of 2026, now signed into law, includes $11.6 million for Alaska water projects and directs the Army Corps of Engineers to expedite a technical report on a permanent fix for glacial-outburst flooding in Juneau's Mendenhall Valley. The law does not itself fund construction of a solution.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 58.3019,
+      "lon": -134.4197,
+      "locationName": "Juneau, Alaska, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-AK",
+      "sources": [
+        {
+          "url": "https://www.ktoo.org/2026/12/31/water-infrastructure-bill-with-11-6-million-for-alaska-communities-signed-into-law/",
+          "domain": "ktoo.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.juneauindependent.com/post/congress-passes-bill-fast-tracking-glacial-outburst-flood-solution",
+          "domain": "juneauindependent.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.sullivan.senate.gov/wp-content/uploads/media/doc/09272024_ak_del_glof.pdf",
+          "domain": "senate.gov",
+          "reliability": 85,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "269b2eafc8bd",
+      "headline": "Red Flag Fire-Weather Warnings Prompt New Year's Fireworks Restrictions on Hawaii Island and Maui",
+      "summary": "The National Weather Service issued Red Flag Warnings Dec. 31-Jan. 1 due to gusty winds and low humidity, prompting Hawaii to activate 95 National Guard members statewide. Maui and Hawaii County mayors restricted consumer fireworks and outdoor burning, while a roughly 1,200-acre brush fire in North Kona was about 70% contained.",
+      "category": "climate",
+      "severity": 2,
+      "lat": 19.7074,
+      "lon": -155.0885,
+      "locationName": "Hilo, Hawaii, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-HI",
+      "sources": [
+        {
+          "url": "https://dod.hawaii.gov/hiema/news-release-hiema-urges-public-caution-with-new-years-fireworks-amid-red-flag-warnings-on-hawai%ca%bbi-island-and-maui/",
+          "domain": "hawaii.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://mauinow.com/2026/12/31/hiema-urges-public-caution-with-new-years-fireworks-amid-red-flag-warnings-on-hawai%CA%BBi-island-and-maui/",
+          "domain": "mauinow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://bigislandnow.com/2026/12/31/last-minute-reminder-to-be-cautious-with-new-years-eve-fireworks-amid-critical-fire-weather-conditions/",
+          "domain": "bigislandnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "6fec788a0da6",
+      "headline": "New Jersey Files FERC Complaint Against PJM and Utilities Over Ratepayer Incentive Payments",
+      "summary": "New Jersey's attorney general filed a complaint with federal regulators against grid operator PJM and four utilities—PSE&G, JCP&L, Atlantic City Electric, and Mid-Atlantic Offshore Development—seeking to end incentive payments that cost ratepayers up to $60 million a year. The filing is part of a bipartisan multistate coalition effort.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 40.22,
+      "lon": -74.76,
+      "locationName": "Trenton, New Jersey, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-NJ",
+      "sources": [
+        {
+          "url": "https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/",
+          "domain": "njoag.gov",
+          "reliability": 85,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.roi-nj.com/2026/12/18/industry/energy-utilities/new-jersey-joins-bipartisan-multistate-coalition-to-sue-pjm/",
+          "domain": "roi-nj.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://newjerseyglobe.com/state-government/new-jersey-joins-bipartisan-multistate-lawsuit-seeking-reforms-to-pjm/",
+          "domain": "newjerseyglobe.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 55,
       "firstSeen": "2026-12-31T15:26:10.540Z",
       "lastUpdated": "2026-12-31T15:26:10.540Z",
       "expiresAt": "2027-01-02T03:26:10.540Z",
@@ -4458,43 +5092,123 @@
       "isBreaking": false
     },
     {
-      "id": "6fec788a0da6",
-      "headline": "New Jersey Files FERC Complaint Against PJM and Utilities Over Ratepayer Incentive Payments",
-      "summary": "New Jersey's attorney general filed a complaint with federal regulators against grid operator PJM and four utilities—PSE&G, JCP&L, Atlantic City Electric, and Mid-Atlantic Offshore Development—seeking to end incentive payments that cost ratepayers up to $60 million a year. The filing is part of a bipartisan multistate coalition effort.",
-      "category": "economy",
+      "id": "bb44bb82aa6a",
+      "headline": "Rhode Island Joins Four-State Lawsuit Seeking to Pause 'High-Risk' AI Model Releases",
+      "summary": "Attorneys general from Rhode Island, New Hampshire, Kentucky and New Mexico sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI developers, seeking a court order to halt training and release of 'high-risk' AI models until they are independently verified as safe.",
+      "category": "politics",
       "severity": 2,
-      "lat": 40.22,
-      "lon": -74.76,
-      "locationName": "Trenton, New Jersey, USA",
+      "lat": 41.824,
+      "lon": -71.4128,
+      "locationName": "Providence, Rhode Island, USA",
       "countryCode": "US",
       "scope": "us",
-      "subdivision": "US-NJ",
+      "subdivision": "US-RI",
       "sources": [
         {
-          "url": "https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/",
-          "domain": "njoag.gov",
-          "reliability": 85,
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
           "bias": "center"
         },
         {
-          "url": "https://www.roi-nj.com/2026/12/18/industry/energy-utilities/new-jersey-joins-bipartisan-multistate-coalition-to-sue-pjm/",
-          "domain": "roi-nj.com",
+          "url": "https://www.msn.com/en-gb/news/other/four-us-states-take-american-and-chinese-ai-giants-to-court-to-pause-high-risk-models/vi-AA2jQewl",
+          "domain": "msn.com",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         },
         {
-          "url": "https://newjerseyglobe.com/state-government/new-jersey-joins-bipartisan-multistate-lawsuit-seeking-reforms-to-pjm/",
-          "domain": "newjerseyglobe.com",
+          "url": "https://focalnews.org/providence-ri/politics/rhode-island-joins-multi-state-lawsuit-seeking-to-pause-high-risk-ai-development",
+          "domain": "focalnews.org",
           "reliability": 50,
           "bias": "unknown",
           "unrated": true
         }
       ],
-      "trustScore": 55,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
+      "trustScore": 54,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "88c23928ca7c",
+      "headline": "Judge Denies Jury Sequestration Ahead of Lindsay Clancy Retrial",
+      "summary": "A Massachusetts judge denied a motion to sequester jurors in the retrial of Lindsay Clancy, accused in the deaths of her three children. The retrial is scheduled for late March, while a double-jeopardy appeal remains pending before the state's highest court.",
+      "category": "society",
+      "severity": 2,
+      "lat": 41.9584,
+      "lon": -70.6673,
+      "locationName": "Plymouth, Massachusetts, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MA",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/boston/news/lindsay-clancy-trial-hearing-livestreaming/",
+          "domain": "cbsnews.com",
+          "reliability": 82,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.newsnationnow.com/crime/lindsay-clancy-prosecutors-cameras-court/",
+          "domain": "newsnationnow.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://turnto10.com/news/local/lindsay-clancy-case-back-in-court-as-judge-considers-motions",
+          "domain": "turnto10.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "ec526053070b",
+      "headline": "Washington Judge Holds Kalshi in Contempt, Orders $120,000-a-Day Fine Over Illegal Betting",
+      "summary": "A King County judge held prediction-market platform Kalshi in contempt for continuing illegal 'event contract' gambling in Washington despite a prior injunction, imposing a $125,000 civil penalty plus a $120,000-a-day fine retroactive to Nov. 5. Kalshi faces a Jan. 19 compliance deadline and plans to appeal.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "locationName": "Seattle, Washington, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-WA",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+          "domain": "cnbc.com",
+          "reliability": 80,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.newsbreak.com/moneywise-339807688/5101756207732-kalshi-faces-120k-a-day-fine-over-washington-state-gambling-order-it-says-the-bets-came-via-brokers-it-doesn-t-control",
+          "domain": "newsbreak.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://newzino.com/story/seattle-judge-holds-kalshi-in-contempt-over-betting-ban-imposes-120-000-a-8392ec",
+          "domain": "newzino.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 54,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
       "isBreaking": false
     },
     {
@@ -4604,6 +5318,126 @@
       "isBreaking": false
     },
     {
+      "id": "d34e5eda1e06",
+      "headline": "Illinois House Speaker Chris Welch to Step Down Amid Caucus Revolt Over Harassment Handling",
+      "summary": "Illinois House Speaker Chris Welch announced he will not seek another term as speaker after 26 House Democrats demanded new leadership over his handling of harassment allegations against a colleague. A new speaker vote is scheduled for Jan. 13.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 39.7817,
+      "lon": -89.6501,
+      "locationName": "Springfield, Illinois, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-IL",
+      "sources": [
+        {
+          "url": "https://capitolnewsillinois.com/news/welch-will-not-seek-new-term-as-speaker-after-26-house-democrats-call-for-change/",
+          "domain": "capitolnewsillinois.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/illinois-house-speaker-chris-welch-134300416.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://nprillinois.org/government-politics/2026-12-31/state-week-the-year-in-review",
+          "domain": "nprillinois.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "42e095d91a3f",
+      "headline": "Missouri Governor, Lawmakers Push to Eliminate Grocery Sales Tax Ahead of 2027 Session",
+      "summary": "Gov. Mike Kehoe included full elimination of Missouri's 1.225% grocery sales tax in his 2027 legislative agenda, projected to save consumers about $240 million annually. Nine lawmakers have prefiled bills ahead of the session starting Jan. 6.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 38.5767,
+      "lon": -92.1735,
+      "locationName": "Jefferson City, Missouri, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MO",
+      "sources": [
+        {
+          "url": "https://www.komu.com/news/state/kehoe-proposes-eliminating-missouris-state-sales-tax-on-groceries/article_46d5d358-4f19-4e80-8c4e-18a6a1a230ae.html",
+          "domain": "komu.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/kehoe-outlines-2027-legislative-agenda-045900110.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        },
+        {
+          "url": "https://www.kq2.com/news/regional/missouri/2026/12/08/missouri-lawmakers-prefile-bills-to-eliminate-grocery-sales-tax/",
+          "domain": "kq2.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "d91e5bf5c028",
+      "headline": "Cyberattack Disrupts Wayne County Court Systems in Detroit",
+      "summary": "A cyberattack on December 30 disrupted the website, phone and email systems of Michigan's Third Judicial Circuit Court, which serves Wayne County. Officials expect full systems to reopen by January 4; the source of the attack is unknown.",
+      "category": "society",
+      "severity": 2,
+      "lat": 42.33,
+      "lon": -83.05,
+      "locationName": "Detroit, Michigan, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MI",
+      "sources": [
+        {
+          "url": "https://www.fox2detroit.com/news/third-judicial-circuit-court-michigan-targeted-cyberattack",
+          "domain": "fox2detroit.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.michiganpublic.org/politics-government/2026-12-30/cyberattack-shuts-down-wayne-county-courts-website-communication-systems",
+          "domain": "michiganpublic.org",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/cyberattack-disrupts-website-phones-email-223226597.html",
+          "domain": "yahoo.com",
+          "reliability": 60,
+          "bias": "center"
+        }
+      ],
+      "trustScore": 51,
+      "firstSeen": "2026-12-31T15:26:10.540Z",
+      "lastUpdated": "2026-12-31T15:26:10.540Z",
+      "expiresAt": "2027-01-02T03:26:10.540Z",
+      "isBreaking": false
+    },
+    {
       "id": "4bf0380bc29a",
       "headline": "Haiti Bars Martelly, Privert and Martine Moïse From 2027 Presidential Race",
       "summary": "Haiti's Provisional Electoral Council approved 19 of 33 presidential hopefuls for the July 18, 2027 election, excluding former presidents Martelly and Privert and Martine Moïse over residency requirements. Martelly also faces a corruption-proceedings recommendation; a final candidate list is due January 18.",
@@ -4673,46 +5507,6 @@
       "isBreaking": false
     },
     {
-      "id": "d91e5bf5c028",
-      "headline": "Cyberattack Disrupts Wayne County Court Systems in Detroit",
-      "summary": "A cyberattack on December 30 disrupted the website, phone and email systems of Michigan's Third Judicial Circuit Court, which serves Wayne County. Officials expect full systems to reopen by January 4; the source of the attack is unknown.",
-      "category": "society",
-      "severity": 2,
-      "lat": 42.33,
-      "lon": -83.05,
-      "locationName": "Detroit, Michigan, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MI",
-      "sources": [
-        {
-          "url": "https://www.fox2detroit.com/news/third-judicial-circuit-court-michigan-targeted-cyberattack",
-          "domain": "fox2detroit.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.michiganpublic.org/politics-government/2026-12-30/cyberattack-shuts-down-wayne-county-courts-website-communication-systems",
-          "domain": "michiganpublic.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/cyberattack-disrupts-website-phones-email-223226597.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 51,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
       "id": "b60132a32a80",
       "headline": "Romania Marks 20 Years in EU, Sets 2027 Foreign Labor Quota",
       "summary": "January 1, 2027 marks 20 years since Romania and Bulgaria joined the EU. Romania's government approved an 80,000-worker quota for non-EU foreign labor in 2027, down from 90,000 in 2026, which employer groups say falls about 35,000 short of demand.",
@@ -4741,6 +5535,129 @@
       "firstSeen": "2027-01-01T06:09:09.833Z",
       "lastUpdated": "2027-01-01T06:09:09.833Z",
       "expiresAt": "2027-01-02T18:09:09.833Z",
+      "isBreaking": false
+    },
+    {
+      "id": "c83d8968a10f",
+      "headline": "Two Inmates Die Within Days at Central Mississippi Correctional Facility",
+      "summary": "Emmanuel Guerrero, 27, died Dec. 25 and Antonio Jones, 51, died at a hospital Dec. 26, both inmates at the Central Mississippi Correctional Facility in Pearl. The Department of Corrections confirmed both deaths; causes remain pending autopsy results.",
+      "category": "society",
+      "severity": 2,
+      "lat": 32.2743,
+      "lon": -90.1318,
+      "locationName": "Pearl, Mississippi, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MS",
+      "sources": [
+        {
+          "url": "https://www.wlbt.com/2026/12/31/mdoc-reports-deaths-two-inmates/",
+          "domain": "wlbt.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wlox.com/2026/12/31/mdoc-reports-deaths-two-inmates/",
+          "domain": "wlox.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.supertalk.fm/2-mississippi-inmate-deaths-under-investigation/",
+          "domain": "supertalk.fm",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "41c37adc05be",
+      "headline": "Maryland Reaches Tentative 3-Year Contract With 25,000 State Workers, Including AI Protections",
+      "summary": "AFSCME and Gov. Wes Moore announced a tentative three-year contract covering 25,000 Maryland state employees, including wage increases, furlough and layoff protections, and new safeguards against AI displacing workers. The deal still requires ratification by union members.",
+      "category": "economy",
+      "severity": 2,
+      "lat": 38.9784,
+      "lon": -76.4922,
+      "locationName": "Annapolis, Maryland, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-MD",
+      "sources": [
+        {
+          "url": "https://wtop.com/maryland/2027/01/state-union-reach-multiyear-deal-to-increase-wages-protect-workers-from-ai/",
+          "domain": "wtop.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.thebanner.com/politics-power/state-government/afscme-maryland-wes-moore-agreement-MMZPIZ2M5ZDURP2ZS6JPLEUW5U/",
+          "domain": "thebanner.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.fox5dc.com/news/afscme-reaches-tentative-3-year-deal-covering-25000-maryland-state-employees",
+          "domain": "fox5dc.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
+      "isBreaking": false
+    },
+    {
+      "id": "ab11945e5061",
+      "headline": "Virginia State Senator Proposes Three-Year Statewide Data Center Moratorium",
+      "summary": "State Sen. Russet Perry introduced a bill ahead of Virginia's 2027 legislative session that would bar approval of new data centers statewide for three years starting in July 2027. Gov.-elect Spanberger is separately proposing a narrower regulatory framework.",
+      "category": "politics",
+      "severity": 2,
+      "lat": 37.5407,
+      "lon": -77.436,
+      "locationName": "Richmond, Virginia, USA",
+      "countryCode": "US",
+      "scope": "us",
+      "subdivision": "US-VA",
+      "sources": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/virginia-senator-proposes-three-year-state-wide-data-center-moratorium/",
+          "domain": "datacenterdynamics.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wavy.com/news/virginia/virginia-state-senator-introduces-data-center-moratorium-bill/",
+          "domain": "wavy.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        },
+        {
+          "url": "https://www.wric.com/news/politics/capitol-connection/data-center-moratorium-bill/",
+          "domain": "wric.com",
+          "reliability": 50,
+          "bias": "unknown",
+          "unrated": true
+        }
+      ],
+      "trustScore": 49,
+      "firstSeen": "2027-01-01T15:27:19.379Z",
+      "lastUpdated": "2027-01-01T15:27:19.379Z",
+      "expiresAt": "2027-01-03T03:27:19.379Z",
       "isBreaking": false
     },
     {
@@ -4858,211 +5775,6 @@
       "firstSeen": "2026-12-31T06:07:33.313Z",
       "lastUpdated": "2026-12-31T06:07:33.313Z",
       "expiresAt": "2027-01-01T18:07:33.313Z",
-      "isBreaking": false
-    },
-    {
-      "id": "f37066e152d7",
-      "headline": "Massachusetts Legislature Passes $4.17 Billion Climate Resilience Bond, Largest in State History",
-      "summary": "Massachusetts lawmakers passed the Mass Ready Act, a $4.17 billion bond bill funding flood control, the Clean Water Trust, $125 million for PFAS remediation, and new flood-risk disclosure rules. The House passed it 143-2 and the Senate 38-2; it now heads to Governor Healey for signature.",
-      "category": "climate",
-      "severity": 2,
-      "lat": 42.36,
-      "lon": -71.06,
-      "locationName": "Boston, Massachusetts, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MA",
-      "sources": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/28/science/mass-ready-act-climate-resilience/",
-          "domain": "bostonglobe.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wwlp.com/news/massachusetts/mass-ready-act-passes-with-4-2b-for-climate-resilience/",
-          "domain": "wwlp.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://businesswest.com/blog/massachusetts-legislature-enacts-4-17-billion-mass-ready-act/",
-          "domain": "businesswest.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "97395c029f7e",
-      "headline": "New York's Top Court Rules Police May Stop Drivers for Covering Any Part of a License Plate",
-      "summary": "The New York Court of Appeals ruled 4-3 in People v. Hooks that covering any portion of a license plate—not just the numbers—justifies a traffic stop under state law. The case involved a driver whose plate's state nickname was obscured.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 42.65,
-      "lon": -73.75,
-      "locationName": "Albany, New York, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NY",
-      "sources": [
-        {
-          "url": "https://www.newyorkappellatedigest.com/2026/12/17/the-vehicle-and-traffic-law-prohibits-the-covering-of-any-portion-of-a-license-plate-not-just-the-numbers-here-covering-the-state-nickname-garden-state-violated-the-statute-and-justified-the-v/",
-          "domain": "newyorkappellatedigest.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.amny.com/law/court-of-appeals-police-leeway-stop-drivers-covering-license-plate/",
-          "domain": "amny.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.courtlistener.com/opinion/11449319/people-v-hooks/",
-          "domain": "courtlistener.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "4a76041dec77",
-      "headline": "NC Auditor Finds 'Coup-Like Tactics' in Charlotte-Mecklenburg Schools Governance, Clears Ex-Superintendent",
-      "summary": "State Auditor Dave Boliek's investigation found collusion between a contractor, an attorney and a school board member amounting to 'coup-like tactics,' including a shadow $30,000-a-month consulting contract. The audit cleared former Superintendent Crystal Hill of wrongdoing.",
-      "category": "politics",
-      "severity": 2,
-      "lat": 35.23,
-      "lon": -80.84,
-      "locationName": "Charlotte, North Carolina, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-NC",
-      "sources": [
-        {
-          "url": "https://www.wfae.org/education/2026-12-29/auditor-probe-reveals-coup-like-tactics-lack-of-oversight-in-cms",
-          "domain": "wfae.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wral.com/news/nccapitol/charlotte-mecklenburg-schools-audit-dave-boliek-coup-consultant-investigation-december-2026/",
-          "domain": "wral.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wbtv.com/2026/12/29/tactics-used-coup-found-state-auditors-investigation-charlotte-mecklenburg-schools/",
-          "domain": "wbtv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "3aacbc67bb1e",
-      "headline": "Tennessee Reports Third Pediatric Flu Death as CDC Rates State Flu Activity 'Very High'",
-      "summary": "Tennessee recorded its third pediatric flu death of the season the week of December 13, as the CDC ranked the state's flu activity at Level 11 of 13. Health officials reported eight new institutional outbreaks, bringing the season total to 27 since October.",
-      "category": "health",
-      "severity": 2,
-      "lat": 36.16,
-      "lon": -86.78,
-      "locationName": "Nashville, Tennessee, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-TN",
-      "sources": [
-        {
-          "url": "https://newschannel9.com/news/local/tennessee-reports-third-child-flu-related-death-as-cdc-rates-activity-very-high",
-          "domain": "newschannel9.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wsmv.com/2026/12/28/flu-kills-third-tennessee-child-virus-continues-spread-across-state/",
-          "domain": "wsmv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.wvlt.tv/2026/12/28/third-child-dies-flu-tennessee-cases-surge/",
-          "domain": "wvlt.tv",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "cb7a889e943e",
-      "headline": "Third Fatal House Fire in Two Weeks Strikes Fairbanks Area",
-      "summary": "Human remains were found in a structure fire off Farmers Loop Road near Fairbanks on December 27, marking the third fatal fire in the greater Fairbanks area in two weeks following earlier fatal fires in North Pole and east Fairbanks. No foul play is suspected, and officials have issued winter heating safety warnings.",
-      "category": "disaster",
-      "severity": 2,
-      "lat": 64.84,
-      "lon": -147.72,
-      "locationName": "Fairbanks, Alaska, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-AK",
-      "sources": [
-        {
-          "url": "https://fm.kuac.org/emergency-services/2026-12-29/investigators-find-victim-in-home-destroyed-by-fire",
-          "domain": "kuac.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.knba.org/newscasts/2026-12-30/knba-newscast-wednesday-december-30-2026",
-          "domain": "knba.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.webcenterfairbanks.com/video/2026/12/29/human-remains-found-fairbanks-structure-fire/",
-          "domain": "webcenterfairbanks.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 49,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
       "isBreaking": false
     },
     {
@@ -5446,74 +6158,6 @@
       "isBreaking": false
     },
     {
-      "id": "c3c48e06f1c8",
-      "headline": "Two Killed in Targeted Baltimore Shooting; Three of Four Suspects Caught Fleeing Into Druid Lake",
-      "summary": "A shooting in Baltimore's South Clifton Park on December 30 killed an 18-year-old and a 23-year-old and wounded two others, ages 25 and 30. Police consider the attack targeted; three of four suspects were captured after fleeing into Druid Hill Park, with one jumping into Druid Lake, while a fourth remains at large.",
-      "category": "society",
-      "severity": 2,
-      "lat": 39.29,
-      "lon": -76.61,
-      "locationName": "Baltimore, Maryland, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MD",
-      "sources": [
-        {
-          "url": "https://www.wbaltv.com/article/baltimore-north-avenue-shooting-investigation/74820363",
-          "domain": "wbaltv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://foxbaltimore.com/station/share/police-respond-to-shooting-with-multiple-victims-in-baltimores-south-clifton-park",
-          "domain": "foxbaltimore.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
-      "id": "74fdb897d5b5",
-      "headline": "Missouri Minimum Wage Stays at $15 for 2027 After Lawmakers Repealed Automatic Increases",
-      "summary": "Missouri's minimum wage will remain at $15 an hour in 2027, the first year in a decade without a raise, after Governor Kehoe signed a law repealing automatic cost-of-living increases and paid sick leave created by a 2024 ballot measure. Labor groups estimate roughly 500,000 workers will forgo a combined $300 million in raises.",
-      "category": "economy",
-      "severity": 2,
-      "lat": 38.58,
-      "lon": -92.17,
-      "locationName": "Jefferson City, Missouri, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-MO",
-      "sources": [
-        {
-          "url": "https://www.kbia.org/missouri-news/2026-12-30/missouri-workers-wont-get-a-minimum-wage-raise-for-the-first-time-in-a-decade",
-          "domain": "kbia.org",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://abc17news.com/news/missouri/2026/12/30/missouri-minimum-wage-stays-at-15-as-labor-groups-consider-next-push/",
-          "domain": "abc17news.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        }
-      ],
-      "trustScore": 41,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-02T03:26:10.540Z",
-      "isBreaking": false
-    },
-    {
       "id": "f8c1b9c2225b",
       "headline": "Dutch Banks Hit by Cyberattacks as Amsterdam Sees New Year Unrest",
       "summary": "The Dutch central bank reported no broader payment disruption despite cyberattacks on several Dutch and Belgian banks including BNG, Ayvens and NIBC on December 28-29; ING, ABN AMRO and Rabobank were unaffected. Separately, riot police deployed to Amsterdam-Noord on December 31 after residents threw fireworks and bricks and set fires amid anger over a second consecutive ban on a traditional New Year bonfire, while a Harderwijk fire forced about 25 evacuations.",
@@ -5536,45 +6180,6 @@
       "firstSeen": "2027-01-01T06:09:09.833Z",
       "lastUpdated": "2027-01-01T06:09:09.833Z",
       "expiresAt": "2027-01-02T18:09:09.833Z",
-      "isBreaking": false
-    },
-    {
-      "id": "9fd6ab9b7aa4",
-      "headline": "Portland Man Sentenced to 16 Years for Assaulting Federal Courthouse Security Officer",
-      "summary": "Jett Avery Thomas, 42, was sentenced on December 30 to 192 months in federal prison for a July 2023 attack on a security officer at Portland's Pioneer Federal Courthouse. The assault caused the officer a concussion and jaw injury along with lasting impaired smell and taste and intermittent back pain.",
-      "category": "society",
-      "severity": 1,
-      "lat": 45.52,
-      "lon": -122.68,
-      "locationName": "Portland, Oregon, USA",
-      "countryCode": "US",
-      "scope": "us",
-      "subdivision": "US-OR",
-      "sources": [
-        {
-          "url": "https://www.justice.gov/usao-or/pr/portland-man-sentenced-16-years-federal-prison-assaulting-court-security-officer-federal",
-          "domain": "justice.gov",
-          "reliability": 85,
-          "bias": "center"
-        },
-        {
-          "url": "https://www.kptv.com/2026/12/30/portland-man-gets-16-years-assault-that-left-courthouse-officer-with-lasting-injuries/",
-          "domain": "kptv.com",
-          "reliability": 50,
-          "bias": "unknown",
-          "unrated": true
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/portland-man-gets-16-years-224803918.html",
-          "domain": "yahoo.com",
-          "reliability": 60,
-          "bias": "center"
-        }
-      ],
-      "trustScore": 65,
-      "firstSeen": "2026-12-31T15:26:10.540Z",
-      "lastUpdated": "2026-12-31T15:26:10.540Z",
-      "expiresAt": "2027-01-01T15:26:10.540Z",
       "isBreaking": false
     },
     {
@@ -5644,13 +6249,13 @@
   "stats": {
     "imagesResolved": 0,
     "sourcesWithImages": 0,
-    "multiSource": 132,
-    "carried": 71,
-    "updated": 10,
-    "expired": 22,
+    "multiSource": 147,
+    "carried": 125,
+    "updated": 0,
+    "expired": 8,
     "severityDefaulted": 0,
     "enrichment": "deferred",
-    "costUsd": 7.96,
-    "budgetUsd": 12
+    "costUsd": 4.54,
+    "budgetUsd": 8
   }
 }
